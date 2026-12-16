@@ -1,8 +1,84 @@
 {
+  "ok": true,
+  "protocol": "OBME/1.0",
   "license": "CC-BY-4.0",
-  "attribution": "ZeusAI Global AI-Readiness World Index (https://zeusai.pro/research/state-of-ai-search)",
-  "generatedAt": "2026-12-16T14:19:32.521Z",
-  "totalScanned": 313,
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "ZeusAI State of AI-Search Readiness 2026 (https://zeusai.pro/research/state-of-ai-search)",
+  "generatedAt": "2026-12-16T14:00:29.035Z",
+  "summary": {
+    "totalScanned": 313,
+    "globalAvgScore": 77,
+    "publishingLlmsTxt": 213,
+    "publishingLlmsTxtPct": 68,
+    "blockingAiCrawlers": 8,
+    "platinumBrandsCount": 117
+  },
+  "industries": [
+    {
+      "slug": "ai",
+      "name": "AI Labs & Foundation Models",
+      "count": 86,
+      "avgScore": 81.1,
+      "llmsPct": 74,
+      "blockedCount": 0
+    },
+    {
+      "slug": "saas",
+      "name": "B2B SaaS & Productivity Platforms",
+      "count": 73,
+      "avgScore": 79.7,
+      "llmsPct": 68,
+      "blockedCount": 3
+    },
+    {
+      "slug": "devtools",
+      "name": "Developer Tools & Cloud Infrastructure",
+      "count": 102,
+      "avgScore": 78.7,
+      "llmsPct": 72,
+      "blockedCount": 0
+    },
+    {
+      "slug": "enterprise",
+      "name": "Enterprise Software & Cloud",
+      "count": 16,
+      "avgScore": 72.4,
+      "llmsPct": 75,
+      "blockedCount": 0
+    },
+    {
+      "slug": "crypto",
+      "name": "Crypto, Web3 & Hardware Wallets",
+      "count": 9,
+      "avgScore": 72.3,
+      "llmsPct": 56,
+      "blockedCount": 0
+    },
+    {
+      "slug": "commerce",
+      "name": "E-Commerce & Payments Platforms",
+      "count": 14,
+      "avgScore": 60.6,
+      "llmsPct": 50,
+      "blockedCount": 2
+    },
+    {
+      "slug": "media",
+      "name": "Media, News & Publishers",
+      "count": 8,
+      "avgScore": 49,
+      "llmsPct": 13,
+      "blockedCount": 3
+    },
+    {
+      "slug": "community",
+      "name": "Community, Open-Source & Audited Sites",
+      "count": 5,
+      "avgScore": 48.4,
+      "llmsPct": 20,
+      "blockedCount": 0
+    }
+  ],
   "entries": [
     {
       "rank": 1,
@@ -15,7 +91,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T11:07:35.631Z",
       "certificateUrl": "https://zeusai.pro/cert/amplitude.com",
-      "auditUrl": "https://zeusai.pro/audit/amplitude.com"
+      "auditUrl": "https://zeusai.pro/audit/amplitude.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/amplitude.com.svg"
     },
     {
       "rank": 2,
@@ -28,7 +105,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T09:32:13.272Z",
       "certificateUrl": "https://zeusai.pro/cert/arize.com",
-      "auditUrl": "https://zeusai.pro/audit/arize.com"
+      "auditUrl": "https://zeusai.pro/audit/arize.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/arize.com.svg"
     },
     {
       "rank": 3,
@@ -41,7 +119,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T01:29:35.019Z",
       "certificateUrl": "https://zeusai.pro/cert/baseten.co",
-      "auditUrl": "https://zeusai.pro/audit/baseten.co"
+      "auditUrl": "https://zeusai.pro/audit/baseten.co",
+      "badgeSvgUrl": "https://zeusai.pro/badge/baseten.co.svg"
     },
     {
       "rank": 4,
@@ -54,7 +133,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T14:15:36.059Z",
       "certificateUrl": "https://zeusai.pro/cert/bolt.new",
-      "auditUrl": "https://zeusai.pro/audit/bolt.new"
+      "auditUrl": "https://zeusai.pro/audit/bolt.new",
+      "badgeSvgUrl": "https://zeusai.pro/badge/bolt.new.svg"
     },
     {
       "rank": 5,
@@ -67,7 +147,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T09:02:13.128Z",
       "certificateUrl": "https://zeusai.pro/cert/braintrust.dev",
-      "auditUrl": "https://zeusai.pro/audit/braintrust.dev"
+      "auditUrl": "https://zeusai.pro/audit/braintrust.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/braintrust.dev.svg"
     },
     {
       "rank": 6,
@@ -80,7 +161,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T04:32:36.909Z",
       "certificateUrl": "https://zeusai.pro/cert/brevo.com",
-      "auditUrl": "https://zeusai.pro/audit/brevo.com"
+      "auditUrl": "https://zeusai.pro/audit/brevo.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/brevo.com.svg"
     },
     {
       "rank": 7,
@@ -93,7 +175,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T07:40:00.981Z",
       "certificateUrl": "https://zeusai.pro/cert/buildkite.com",
-      "auditUrl": "https://zeusai.pro/audit/buildkite.com"
+      "auditUrl": "https://zeusai.pro/audit/buildkite.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/buildkite.com.svg"
     },
     {
       "rank": 8,
@@ -106,7 +189,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T07:39:59.905Z",
       "certificateUrl": "https://zeusai.pro/cert/circleci.com",
-      "auditUrl": "https://zeusai.pro/audit/circleci.com"
+      "auditUrl": "https://zeusai.pro/audit/circleci.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/circleci.com.svg"
     },
     {
       "rank": 9,
@@ -119,7 +203,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T04:37:31.847Z",
       "certificateUrl": "https://zeusai.pro/cert/clerk.com",
-      "auditUrl": "https://zeusai.pro/audit/clerk.com"
+      "auditUrl": "https://zeusai.pro/audit/clerk.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/clerk.com.svg"
     },
     {
       "rank": 10,
@@ -132,7 +217,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T00:02:53.923Z",
       "certificateUrl": "https://zeusai.pro/cert/close.com",
-      "auditUrl": "https://zeusai.pro/audit/close.com"
+      "auditUrl": "https://zeusai.pro/audit/close.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/close.com.svg"
     },
     {
       "rank": 11,
@@ -145,7 +231,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T15:56:12.848Z",
       "certificateUrl": "https://zeusai.pro/cert/cloudflare.com",
-      "auditUrl": "https://zeusai.pro/audit/cloudflare.com"
+      "auditUrl": "https://zeusai.pro/audit/cloudflare.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/cloudflare.com.svg"
     },
     {
       "rank": 12,
@@ -158,7 +245,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T12:32:12.323Z",
       "certificateUrl": "https://zeusai.pro/cert/codeium.com",
-      "auditUrl": "https://zeusai.pro/audit/codeium.com"
+      "auditUrl": "https://zeusai.pro/audit/codeium.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/codeium.com.svg"
     },
     {
       "rank": 13,
@@ -171,7 +259,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T03:37:34.006Z",
       "certificateUrl": "https://zeusai.pro/cert/convex.dev",
-      "auditUrl": "https://zeusai.pro/audit/convex.dev"
+      "auditUrl": "https://zeusai.pro/audit/convex.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/convex.dev.svg"
     },
     {
       "rank": 14,
@@ -184,7 +273,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T10:02:15.050Z",
       "certificateUrl": "https://zeusai.pro/cert/crewai.com",
-      "auditUrl": "https://zeusai.pro/audit/crewai.com"
+      "auditUrl": "https://zeusai.pro/audit/crewai.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/crewai.com.svg"
     },
     {
       "rank": 15,
@@ -197,7 +287,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T17:46:46.875Z",
       "certificateUrl": "https://zeusai.pro/cert/cursor.com",
-      "auditUrl": "https://zeusai.pro/audit/cursor.com"
+      "auditUrl": "https://zeusai.pro/audit/cursor.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/cursor.com.svg"
     },
     {
       "rank": 16,
@@ -210,7 +301,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T09:09:56.755Z",
       "certificateUrl": "https://zeusai.pro/cert/cursor.sh",
-      "auditUrl": "https://zeusai.pro/audit/cursor.sh"
+      "auditUrl": "https://zeusai.pro/audit/cursor.sh",
+      "badgeSvgUrl": "https://zeusai.pro/badge/cursor.sh.svg"
     },
     {
       "rank": 17,
@@ -223,7 +315,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T05:32:26.745Z",
       "certificateUrl": "https://zeusai.pro/cert/customer.io",
-      "auditUrl": "https://zeusai.pro/audit/customer.io"
+      "auditUrl": "https://zeusai.pro/audit/customer.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/customer.io.svg"
     },
     {
       "rank": 18,
@@ -236,7 +329,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T07:32:11.313Z",
       "certificateUrl": "https://zeusai.pro/cert/deepgram.com",
-      "auditUrl": "https://zeusai.pro/audit/deepgram.com"
+      "auditUrl": "https://zeusai.pro/audit/deepgram.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/deepgram.com.svg"
     },
     {
       "rank": 19,
@@ -249,7 +343,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T05:37:34.521Z",
       "certificateUrl": "https://zeusai.pro/cert/descope.com",
-      "auditUrl": "https://zeusai.pro/audit/descope.com"
+      "auditUrl": "https://zeusai.pro/audit/descope.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/descope.com.svg"
     },
     {
       "rank": 20,
@@ -262,7 +357,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T06:02:12.085Z",
       "certificateUrl": "https://zeusai.pro/cert/descript.com",
-      "auditUrl": "https://zeusai.pro/audit/descript.com"
+      "auditUrl": "https://zeusai.pro/audit/descript.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/descript.com.svg"
     },
     {
       "rank": 21,
@@ -275,7 +371,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T03:07:30.966Z",
       "certificateUrl": "https://zeusai.pro/cert/e2b.dev",
-      "auditUrl": "https://zeusai.pro/audit/e2b.dev"
+      "auditUrl": "https://zeusai.pro/audit/e2b.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/e2b.dev.svg"
     },
     {
       "rank": 22,
@@ -288,7 +385,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T23:29:23.788Z",
       "certificateUrl": "https://zeusai.pro/cert/elevenlabs.io",
-      "auditUrl": "https://zeusai.pro/audit/elevenlabs.io"
+      "auditUrl": "https://zeusai.pro/audit/elevenlabs.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/elevenlabs.io.svg"
     },
     {
       "rank": 23,
@@ -301,7 +399,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:22.718Z",
       "certificateUrl": "https://zeusai.pro/cert/ethereum.org",
-      "auditUrl": "https://zeusai.pro/audit/ethereum.org"
+      "auditUrl": "https://zeusai.pro/audit/ethereum.org",
+      "badgeSvgUrl": "https://zeusai.pro/badge/ethereum.org.svg"
     },
     {
       "rank": 24,
@@ -314,7 +413,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T15:45:38.078Z",
       "certificateUrl": "https://zeusai.pro/cert/exa.ai",
-      "auditUrl": "https://zeusai.pro/audit/exa.ai"
+      "auditUrl": "https://zeusai.pro/audit/exa.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/exa.ai.svg"
     },
     {
       "rank": 25,
@@ -327,7 +427,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T15:45:36.605Z",
       "certificateUrl": "https://zeusai.pro/cert/firecrawl.dev",
-      "auditUrl": "https://zeusai.pro/audit/firecrawl.dev"
+      "auditUrl": "https://zeusai.pro/audit/firecrawl.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/firecrawl.dev.svg"
     },
     {
       "rank": 26,
@@ -340,7 +441,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T22:34:52.959Z",
       "certificateUrl": "https://zeusai.pro/cert/fireworks.ai",
-      "auditUrl": "https://zeusai.pro/audit/fireworks.ai"
+      "auditUrl": "https://zeusai.pro/audit/fireworks.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/fireworks.ai.svg"
     },
     {
       "rank": 27,
@@ -353,7 +455,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T00:03:03.966Z",
       "certificateUrl": "https://zeusai.pro/cert/grafana.com",
-      "auditUrl": "https://zeusai.pro/audit/grafana.com"
+      "auditUrl": "https://zeusai.pro/audit/grafana.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/grafana.com.svg"
     },
     {
       "rank": 28,
@@ -366,7 +469,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T07:37:33.108Z",
       "certificateUrl": "https://zeusai.pro/cert/knock.app",
-      "auditUrl": "https://zeusai.pro/audit/knock.app"
+      "auditUrl": "https://zeusai.pro/audit/knock.app",
+      "badgeSvgUrl": "https://zeusai.pro/badge/knock.app.svg"
     },
     {
       "rank": 29,
@@ -379,7 +483,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:24.388Z",
       "certificateUrl": "https://zeusai.pro/cert/ledger.com",
-      "auditUrl": "https://zeusai.pro/audit/ledger.com"
+      "auditUrl": "https://zeusai.pro/audit/ledger.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/ledger.com.svg"
     },
     {
       "rank": 30,
@@ -392,7 +497,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T06:02:23.059Z",
       "certificateUrl": "https://zeusai.pro/cert/luma.ai",
-      "auditUrl": "https://zeusai.pro/audit/luma.ai"
+      "auditUrl": "https://zeusai.pro/audit/luma.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/luma.ai.svg"
     },
     {
       "rank": 31,
@@ -405,7 +511,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T09:39:55.303Z",
       "certificateUrl": "https://zeusai.pro/cert/mintlify.com",
-      "auditUrl": "https://zeusai.pro/audit/mintlify.com"
+      "auditUrl": "https://zeusai.pro/audit/mintlify.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/mintlify.com.svg"
     },
     {
       "rank": 32,
@@ -418,7 +525,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T15:56:10.096Z",
       "certificateUrl": "https://zeusai.pro/cert/mistral.ai",
-      "auditUrl": "https://zeusai.pro/audit/mistral.ai"
+      "auditUrl": "https://zeusai.pro/audit/mistral.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/mistral.ai.svg"
     },
     {
       "rank": 33,
@@ -431,7 +539,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T01:29:31.868Z",
       "certificateUrl": "https://zeusai.pro/cert/modal.com",
-      "auditUrl": "https://zeusai.pro/audit/modal.com"
+      "auditUrl": "https://zeusai.pro/audit/modal.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/modal.com.svg"
     },
     {
       "rank": 34,
@@ -444,7 +553,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T04:09:51.734Z",
       "certificateUrl": "https://zeusai.pro/cert/nextjs.org",
-      "auditUrl": "https://zeusai.pro/audit/nextjs.org"
+      "auditUrl": "https://zeusai.pro/audit/nextjs.org",
+      "badgeSvgUrl": "https://zeusai.pro/badge/nextjs.org.svg"
     },
     {
       "rank": 35,
@@ -457,7 +567,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T08:02:12.327Z",
       "certificateUrl": "https://zeusai.pro/cert/openrouter.ai",
-      "auditUrl": "https://zeusai.pro/audit/openrouter.ai"
+      "auditUrl": "https://zeusai.pro/audit/openrouter.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/openrouter.ai.svg"
     },
     {
       "rank": 36,
@@ -470,7 +581,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T06:32:11.482Z",
       "certificateUrl": "https://zeusai.pro/cert/pika.art",
-      "auditUrl": "https://zeusai.pro/audit/pika.art"
+      "auditUrl": "https://zeusai.pro/audit/pika.art",
+      "badgeSvgUrl": "https://zeusai.pro/badge/pika.art.svg"
     },
     {
       "rank": 37,
@@ -483,7 +595,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T21:05:10.730Z",
       "certificateUrl": "https://zeusai.pro/cert/plain.com",
-      "auditUrl": "https://zeusai.pro/audit/plain.com"
+      "auditUrl": "https://zeusai.pro/audit/plain.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/plain.com.svg"
     },
     {
       "rank": 38,
@@ -496,7 +609,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T21:43:58.703Z",
       "certificateUrl": "https://zeusai.pro/cert/postman.com",
-      "auditUrl": "https://zeusai.pro/audit/postman.com"
+      "auditUrl": "https://zeusai.pro/audit/postman.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/postman.com.svg"
     },
     {
       "rank": 39,
@@ -509,7 +623,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T04:07:27.731Z",
       "certificateUrl": "https://zeusai.pro/cert/prisma.io",
-      "auditUrl": "https://zeusai.pro/audit/prisma.io"
+      "auditUrl": "https://zeusai.pro/audit/prisma.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/prisma.io.svg"
     },
     {
       "rank": 40,
@@ -522,7 +637,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T21:38:28.076Z",
       "certificateUrl": "https://zeusai.pro/cert/prismic.io",
-      "auditUrl": "https://zeusai.pro/audit/prismic.io"
+      "auditUrl": "https://zeusai.pro/audit/prismic.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/prismic.io.svg"
     },
     {
       "rank": 41,
@@ -535,7 +651,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T11:32:13.890Z",
       "certificateUrl": "https://zeusai.pro/cert/relevanceai.com",
-      "auditUrl": "https://zeusai.pro/audit/relevanceai.com"
+      "auditUrl": "https://zeusai.pro/audit/relevanceai.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/relevanceai.com.svg"
     },
     {
       "rank": 42,
@@ -548,7 +665,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T05:37:37.692Z",
       "certificateUrl": "https://zeusai.pro/cert/resend.com",
-      "auditUrl": "https://zeusai.pro/audit/resend.com"
+      "auditUrl": "https://zeusai.pro/audit/resend.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/resend.com.svg"
     },
     {
       "rank": 43,
@@ -561,7 +679,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T16:48:20.281Z",
       "certificateUrl": "https://zeusai.pro/cert/sanity.io",
-      "auditUrl": "https://zeusai.pro/audit/sanity.io"
+      "auditUrl": "https://zeusai.pro/audit/sanity.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/sanity.io.svg"
     },
     {
       "rank": 44,
@@ -574,7 +693,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:31.009Z",
       "certificateUrl": "https://zeusai.pro/cert/semrush.com",
-      "auditUrl": "https://zeusai.pro/audit/semrush.com"
+      "auditUrl": "https://zeusai.pro/audit/semrush.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/semrush.com.svg"
     },
     {
       "rank": 45,
@@ -587,7 +707,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T16:30:32.158Z",
       "certificateUrl": "https://zeusai.pro/cert/supabase.com",
-      "auditUrl": "https://zeusai.pro/audit/supabase.com"
+      "auditUrl": "https://zeusai.pro/audit/supabase.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/supabase.com.svg"
     },
     {
       "rank": 46,
@@ -600,7 +721,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T17:25:56.286Z",
       "certificateUrl": "https://zeusai.pro/cert/tally.so",
-      "auditUrl": "https://zeusai.pro/audit/tally.so"
+      "auditUrl": "https://zeusai.pro/audit/tally.so",
+      "badgeSvgUrl": "https://zeusai.pro/badge/tally.so.svg"
     },
     {
       "rank": 47,
@@ -613,7 +735,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:24.890Z",
       "certificateUrl": "https://zeusai.pro/cert/trezor.io",
-      "auditUrl": "https://zeusai.pro/audit/trezor.io"
+      "auditUrl": "https://zeusai.pro/audit/trezor.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/trezor.io.svg"
     },
     {
       "rank": 48,
@@ -626,7 +749,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T03:37:27.623Z",
       "certificateUrl": "https://zeusai.pro/cert/turso.tech",
-      "auditUrl": "https://zeusai.pro/audit/turso.tech"
+      "auditUrl": "https://zeusai.pro/audit/turso.tech",
+      "badgeSvgUrl": "https://zeusai.pro/badge/turso.tech.svg"
     },
     {
       "rank": 49,
@@ -639,7 +763,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T11:37:34.850Z",
       "certificateUrl": "https://zeusai.pro/cert/umami.is",
-      "auditUrl": "https://zeusai.pro/audit/umami.is"
+      "auditUrl": "https://zeusai.pro/audit/umami.is",
+      "badgeSvgUrl": "https://zeusai.pro/badge/umami.is.svg"
     },
     {
       "rank": 50,
@@ -652,7 +777,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T03:07:28.744Z",
       "certificateUrl": "https://zeusai.pro/cert/unstructured.io",
-      "auditUrl": "https://zeusai.pro/audit/unstructured.io"
+      "auditUrl": "https://zeusai.pro/audit/unstructured.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/unstructured.io.svg"
     },
     {
       "rank": 51,
@@ -665,7 +791,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T03:37:32.468Z",
       "certificateUrl": "https://zeusai.pro/cert/upstash.com",
-      "auditUrl": "https://zeusai.pro/audit/upstash.com"
+      "auditUrl": "https://zeusai.pro/audit/upstash.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/upstash.com.svg"
     },
     {
       "rank": 52,
@@ -678,7 +805,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T15:56:11.625Z",
       "certificateUrl": "https://zeusai.pro/cert/vercel.com",
-      "auditUrl": "https://zeusai.pro/audit/vercel.com"
+      "auditUrl": "https://zeusai.pro/audit/vercel.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/vercel.com.svg"
     },
     {
       "rank": 53,
@@ -691,7 +819,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T09:09:49.094Z",
       "certificateUrl": "https://zeusai.pro/cert/warp.dev",
-      "auditUrl": "https://zeusai.pro/audit/warp.dev"
+      "auditUrl": "https://zeusai.pro/audit/warp.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/warp.dev.svg"
     },
     {
       "rank": 54,
@@ -704,7 +833,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T21:32:59.357Z",
       "certificateUrl": "https://zeusai.pro/cert/woocommerce.com",
-      "auditUrl": "https://zeusai.pro/audit/woocommerce.com"
+      "auditUrl": "https://zeusai.pro/audit/woocommerce.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/woocommerce.com.svg"
     },
     {
       "rank": 55,
@@ -717,7 +847,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T13:39:53.514Z",
       "certificateUrl": "https://zeusai.pro/cert/wordpress.org",
-      "auditUrl": "https://zeusai.pro/audit/wordpress.org"
+      "auditUrl": "https://zeusai.pro/audit/wordpress.org",
+      "badgeSvgUrl": "https://zeusai.pro/badge/wordpress.org.svg"
     },
     {
       "rank": 56,
@@ -730,7 +861,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T10:32:12.709Z",
       "certificateUrl": "https://zeusai.pro/cert/zapier.com",
-      "auditUrl": "https://zeusai.pro/audit/zapier.com"
+      "auditUrl": "https://zeusai.pro/audit/zapier.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/zapier.com.svg"
     },
     {
       "rank": 57,
@@ -743,7 +875,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T22:13:00.364Z",
       "certificateUrl": "https://zeusai.pro/cert/zeusai.pro",
-      "auditUrl": "https://zeusai.pro/audit/zeusai.pro"
+      "auditUrl": "https://zeusai.pro/audit/zeusai.pro",
+      "badgeSvgUrl": "https://zeusai.pro/badge/zeusai.pro.svg"
     },
     {
       "rank": 58,
@@ -756,7 +889,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T07:37:41.593Z",
       "certificateUrl": "https://zeusai.pro/cert/ably.com",
-      "auditUrl": "https://zeusai.pro/audit/ably.com"
+      "auditUrl": "https://zeusai.pro/audit/ably.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/ably.com.svg"
     },
     {
       "rank": 59,
@@ -769,7 +903,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T03:32:17.575Z",
       "certificateUrl": "https://zeusai.pro/cert/ai21.com",
-      "auditUrl": "https://zeusai.pro/audit/ai21.com"
+      "auditUrl": "https://zeusai.pro/audit/ai21.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/ai21.com.svg"
     },
     {
       "rank": 60,
@@ -782,7 +917,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T15:26:07.912Z",
       "certificateUrl": "https://zeusai.pro/cert/anthropic.com",
-      "auditUrl": "https://zeusai.pro/audit/anthropic.com"
+      "auditUrl": "https://zeusai.pro/audit/anthropic.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/anthropic.com.svg"
     },
     {
       "rank": 61,
@@ -795,7 +931,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T01:29:34.056Z",
       "certificateUrl": "https://zeusai.pro/cert/anyscale.com",
-      "auditUrl": "https://zeusai.pro/audit/anyscale.com"
+      "auditUrl": "https://zeusai.pro/audit/anyscale.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/anyscale.com.svg"
     },
     {
       "rank": 62,
@@ -808,7 +945,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T00:32:53.979Z",
       "certificateUrl": "https://zeusai.pro/cert/apollo.io",
-      "auditUrl": "https://zeusai.pro/audit/apollo.io"
+      "auditUrl": "https://zeusai.pro/audit/apollo.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/apollo.io.svg"
     },
     {
       "rank": 63,
@@ -821,7 +959,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T04:37:32.757Z",
       "certificateUrl": "https://zeusai.pro/cert/auth0.com",
-      "auditUrl": "https://zeusai.pro/audit/auth0.com"
+      "auditUrl": "https://zeusai.pro/audit/auth0.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/auth0.com.svg"
     },
     {
       "rank": 64,
@@ -834,7 +973,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T04:32:30.216Z",
       "certificateUrl": "https://zeusai.pro/cert/beehiiv.com",
-      "auditUrl": "https://zeusai.pro/audit/beehiiv.com"
+      "auditUrl": "https://zeusai.pro/audit/beehiiv.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/beehiiv.com.svg"
     },
     {
       "rank": 65,
@@ -847,7 +987,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T03:09:46.720Z",
       "certificateUrl": "https://zeusai.pro/cert/bun.sh",
-      "auditUrl": "https://zeusai.pro/audit/bun.sh"
+      "auditUrl": "https://zeusai.pro/audit/bun.sh",
+      "badgeSvgUrl": "https://zeusai.pro/badge/bun.sh.svg"
     },
     {
       "rank": 66,
@@ -860,7 +1001,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T14:36:13.226Z",
       "certificateUrl": "https://zeusai.pro/cert/cal.com",
-      "auditUrl": "https://zeusai.pro/audit/cal.com"
+      "auditUrl": "https://zeusai.pro/audit/cal.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/cal.com.svg"
     },
     {
       "rank": 67,
@@ -873,7 +1015,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T17:30:35.414Z",
       "certificateUrl": "https://zeusai.pro/cert/cohere.com",
-      "auditUrl": "https://zeusai.pro/audit/cohere.com"
+      "auditUrl": "https://zeusai.pro/audit/cohere.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/cohere.com.svg"
     },
     {
       "rank": 68,
@@ -886,7 +1029,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T11:33:55.205Z",
       "certificateUrl": "https://zeusai.pro/cert/craft.do",
-      "auditUrl": "https://zeusai.pro/audit/craft.do"
+      "auditUrl": "https://zeusai.pro/audit/craft.do",
+      "badgeSvgUrl": "https://zeusai.pro/badge/craft.do.svg"
     },
     {
       "rank": 69,
@@ -899,7 +1043,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T06:39:55.068Z",
       "certificateUrl": "https://zeusai.pro/cert/cypress.io",
-      "auditUrl": "https://zeusai.pro/audit/cypress.io"
+      "auditUrl": "https://zeusai.pro/audit/cypress.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/cypress.io.svg"
     },
     {
       "rank": 70,
@@ -912,7 +1057,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T10:02:17.092Z",
       "certificateUrl": "https://zeusai.pro/cert/dify.ai",
-      "auditUrl": "https://zeusai.pro/audit/dify.ai"
+      "auditUrl": "https://zeusai.pro/audit/dify.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/dify.ai.svg"
     },
     {
       "rank": 71,
@@ -925,7 +1071,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T13:37:33.704Z",
       "certificateUrl": "https://zeusai.pro/cert/digitalocean.com",
-      "auditUrl": "https://zeusai.pro/audit/digitalocean.com"
+      "auditUrl": "https://zeusai.pro/audit/digitalocean.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/digitalocean.com.svg"
     },
     {
       "rank": 72,
@@ -938,7 +1085,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T18:00:40.444Z",
       "certificateUrl": "https://zeusai.pro/cert/docker.com",
-      "auditUrl": "https://zeusai.pro/audit/docker.com"
+      "auditUrl": "https://zeusai.pro/audit/docker.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/docker.com.svg"
     },
     {
       "rank": 73,
@@ -951,7 +1099,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T14:36:14.302Z",
       "certificateUrl": "https://zeusai.pro/cert/doodle.com",
-      "auditUrl": "https://zeusai.pro/audit/doodle.com"
+      "auditUrl": "https://zeusai.pro/audit/doodle.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/doodle.com.svg"
     },
     {
       "rank": 74,
@@ -964,7 +1113,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T04:37:30.423Z",
       "certificateUrl": "https://zeusai.pro/cert/firebase.google.com",
-      "auditUrl": "https://zeusai.pro/audit/firebase.google.com"
+      "auditUrl": "https://zeusai.pro/audit/firebase.google.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/firebase.google.com.svg"
     },
     {
       "rank": 75,
@@ -977,7 +1127,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T12:37:35.877Z",
       "certificateUrl": "https://zeusai.pro/cert/flagsmith.com",
-      "auditUrl": "https://zeusai.pro/audit/flagsmith.com"
+      "auditUrl": "https://zeusai.pro/audit/flagsmith.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/flagsmith.com.svg"
     },
     {
       "rank": 76,
@@ -990,7 +1141,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T21:05:10.159Z",
       "certificateUrl": "https://zeusai.pro/cert/front.com",
-      "auditUrl": "https://zeusai.pro/audit/front.com"
+      "auditUrl": "https://zeusai.pro/audit/front.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/front.com.svg"
     },
     {
       "rank": 77,
@@ -1003,7 +1155,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T09:32:15.266Z",
       "certificateUrl": "https://zeusai.pro/cert/galileo.ai",
-      "auditUrl": "https://zeusai.pro/audit/galileo.ai"
+      "auditUrl": "https://zeusai.pro/audit/galileo.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/galileo.ai.svg"
     },
     {
       "rank": 78,
@@ -1016,7 +1169,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T13:39:52.034Z",
       "certificateUrl": "https://zeusai.pro/cert/ghost.org",
-      "auditUrl": "https://zeusai.pro/audit/ghost.org"
+      "auditUrl": "https://zeusai.pro/audit/ghost.org",
+      "badgeSvgUrl": "https://zeusai.pro/badge/ghost.org.svg"
     },
     {
       "rank": 79,
@@ -1029,7 +1183,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T13:37:35.247Z",
       "certificateUrl": "https://zeusai.pro/cert/hetzner.com",
-      "auditUrl": "https://zeusai.pro/audit/hetzner.com"
+      "auditUrl": "https://zeusai.pro/audit/hetzner.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/hetzner.com.svg"
     },
     {
       "rank": 80,
@@ -1042,7 +1197,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T05:32:11.508Z",
       "certificateUrl": "https://zeusai.pro/cert/heygen.com",
-      "auditUrl": "https://zeusai.pro/audit/heygen.com"
+      "auditUrl": "https://zeusai.pro/audit/heygen.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/heygen.com.svg"
     },
     {
       "rank": 81,
@@ -1055,7 +1211,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T15:26:09.367Z",
       "certificateUrl": "https://zeusai.pro/cert/huggingface.co",
-      "auditUrl": "https://zeusai.pro/audit/huggingface.co"
+      "auditUrl": "https://zeusai.pro/audit/huggingface.co",
+      "badgeSvgUrl": "https://zeusai.pro/badge/huggingface.co.svg"
     },
     {
       "rank": 82,
@@ -1068,7 +1225,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T22:38:23.601Z",
       "certificateUrl": "https://zeusai.pro/cert/hygraph.com",
-      "auditUrl": "https://zeusai.pro/audit/hygraph.com"
+      "auditUrl": "https://zeusai.pro/audit/hygraph.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/hygraph.com.svg"
     },
     {
       "rank": 83,
@@ -1081,7 +1239,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T08:39:56.324Z",
       "certificateUrl": "https://zeusai.pro/cert/jetbrains.com",
-      "auditUrl": "https://zeusai.pro/audit/jetbrains.com"
+      "auditUrl": "https://zeusai.pro/audit/jetbrains.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/jetbrains.com.svg"
     },
     {
       "rank": 84,
@@ -1094,7 +1253,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T04:02:36.320Z",
       "certificateUrl": "https://zeusai.pro/cert/klaviyo.com",
-      "auditUrl": "https://zeusai.pro/audit/klaviyo.com"
+      "auditUrl": "https://zeusai.pro/audit/klaviyo.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/klaviyo.com.svg"
     },
     {
       "rank": 85,
@@ -1107,7 +1267,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T09:02:11.568Z",
       "certificateUrl": "https://zeusai.pro/cert/langfuse.com",
-      "auditUrl": "https://zeusai.pro/audit/langfuse.com"
+      "auditUrl": "https://zeusai.pro/audit/langfuse.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/langfuse.com.svg"
     },
     {
       "rank": 86,
@@ -1120,7 +1281,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T16:30:33.351Z",
       "certificateUrl": "https://zeusai.pro/cert/linear.app",
-      "auditUrl": "https://zeusai.pro/audit/linear.app"
+      "auditUrl": "https://zeusai.pro/audit/linear.app",
+      "badgeSvgUrl": "https://zeusai.pro/badge/linear.app.svg"
     },
     {
       "rank": 87,
@@ -1133,7 +1295,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T07:37:36.878Z",
       "certificateUrl": "https://zeusai.pro/cert/liveblocks.io",
-      "auditUrl": "https://zeusai.pro/audit/liveblocks.io"
+      "auditUrl": "https://zeusai.pro/audit/liveblocks.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/liveblocks.io.svg"
     },
     {
       "rank": 88,
@@ -1146,7 +1309,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T04:02:35.271Z",
       "certificateUrl": "https://zeusai.pro/cert/mailchimp.com",
-      "auditUrl": "https://zeusai.pro/audit/mailchimp.com"
+      "auditUrl": "https://zeusai.pro/audit/mailchimp.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/mailchimp.com.svg"
     },
     {
       "rank": 89,
@@ -1159,7 +1323,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T11:07:33.505Z",
       "certificateUrl": "https://zeusai.pro/cert/mixpanel.com",
-      "auditUrl": "https://zeusai.pro/audit/mixpanel.com"
+      "auditUrl": "https://zeusai.pro/audit/mixpanel.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/mixpanel.com.svg"
     },
     {
       "rank": 90,
@@ -1172,7 +1337,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T03:07:31.871Z",
       "certificateUrl": "https://zeusai.pro/cert/neon.tech",
-      "auditUrl": "https://zeusai.pro/audit/neon.tech"
+      "auditUrl": "https://zeusai.pro/audit/neon.tech",
+      "badgeSvgUrl": "https://zeusai.pro/badge/neon.tech.svg"
     },
     {
       "rank": 91,
@@ -1185,7 +1351,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T16:31:06.191Z",
       "certificateUrl": "https://zeusai.pro/cert/notion.so",
-      "auditUrl": "https://zeusai.pro/audit/notion.so"
+      "auditUrl": "https://zeusai.pro/audit/notion.so",
+      "badgeSvgUrl": "https://zeusai.pro/badge/notion.so.svg"
     },
     {
       "rank": 92,
@@ -1198,7 +1365,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T02:03:04.287Z",
       "certificateUrl": "https://zeusai.pro/cert/nowpayments.io",
-      "auditUrl": "https://zeusai.pro/audit/nowpayments.io"
+      "auditUrl": "https://zeusai.pro/audit/nowpayments.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/nowpayments.io.svg"
     },
     {
       "rank": 93,
@@ -1211,7 +1379,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T03:02:30.064Z",
       "certificateUrl": "https://zeusai.pro/cert/outreach.io",
-      "auditUrl": "https://zeusai.pro/audit/outreach.io"
+      "auditUrl": "https://zeusai.pro/audit/outreach.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/outreach.io.svg"
     },
     {
       "rank": 94,
@@ -1224,7 +1393,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T14:45:34.541Z",
       "certificateUrl": "https://zeusai.pro/cert/phidata.com",
-      "auditUrl": "https://zeusai.pro/audit/phidata.com"
+      "auditUrl": "https://zeusai.pro/audit/phidata.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/phidata.com.svg"
     },
     {
       "rank": 95,
@@ -1237,7 +1407,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T00:29:34.166Z",
       "certificateUrl": "https://zeusai.pro/cert/pinecone.io",
-      "auditUrl": "https://zeusai.pro/audit/pinecone.io"
+      "auditUrl": "https://zeusai.pro/audit/pinecone.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/pinecone.io.svg"
     },
     {
       "rank": 96,
@@ -1250,7 +1421,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T03:37:26.996Z",
       "certificateUrl": "https://zeusai.pro/cert/planetscale.com",
-      "auditUrl": "https://zeusai.pro/audit/planetscale.com"
+      "auditUrl": "https://zeusai.pro/audit/planetscale.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/planetscale.com.svg"
     },
     {
       "rank": 97,
@@ -1263,7 +1435,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T06:37:30.941Z",
       "certificateUrl": "https://zeusai.pro/cert/postmarkapp.com",
-      "auditUrl": "https://zeusai.pro/audit/postmarkapp.com"
+      "auditUrl": "https://zeusai.pro/audit/postmarkapp.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/postmarkapp.com.svg"
     },
     {
       "rank": 98,
@@ -1276,7 +1449,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T18:26:02.743Z",
       "certificateUrl": "https://zeusai.pro/cert/railway.com",
-      "auditUrl": "https://zeusai.pro/audit/railway.com"
+      "auditUrl": "https://zeusai.pro/audit/railway.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/railway.com.svg"
     },
     {
       "rank": 99,
@@ -1289,7 +1463,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T08:39:57.474Z",
       "certificateUrl": "https://zeusai.pro/cert/raycast.com",
-      "auditUrl": "https://zeusai.pro/audit/raycast.com"
+      "auditUrl": "https://zeusai.pro/audit/raycast.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/raycast.com.svg"
     },
     {
       "rank": 100,
@@ -1302,7 +1477,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T19:51:52.490Z",
       "certificateUrl": "https://zeusai.pro/cert/render.com",
-      "auditUrl": "https://zeusai.pro/audit/render.com"
+      "auditUrl": "https://zeusai.pro/audit/render.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/render.com.svg"
     },
     {
       "rank": 101,
@@ -1315,7 +1491,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T14:15:33.282Z",
       "certificateUrl": "https://zeusai.pro/cert/replit.com",
-      "auditUrl": "https://zeusai.pro/audit/replit.com"
+      "auditUrl": "https://zeusai.pro/audit/replit.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/replit.com.svg"
     },
     {
       "rank": 102,
@@ -1328,7 +1505,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T10:02:13.860Z",
       "certificateUrl": "https://zeusai.pro/cert/retellai.com",
-      "auditUrl": "https://zeusai.pro/audit/retellai.com"
+      "auditUrl": "https://zeusai.pro/audit/retellai.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/retellai.com.svg"
     },
     {
       "rank": 103,
@@ -1341,7 +1519,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T09:07:35.396Z",
       "certificateUrl": "https://zeusai.pro/cert/rollbar.com",
-      "auditUrl": "https://zeusai.pro/audit/rollbar.com"
+      "auditUrl": "https://zeusai.pro/audit/rollbar.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/rollbar.com.svg"
     },
     {
       "rank": 104,
@@ -1354,7 +1533,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T22:03:04.425Z",
       "certificateUrl": "https://zeusai.pro/cert/salesforce.com",
-      "auditUrl": "https://zeusai.pro/audit/salesforce.com"
+      "auditUrl": "https://zeusai.pro/audit/salesforce.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/salesforce.com.svg"
     },
     {
       "rank": 105,
@@ -1367,7 +1547,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T03:32:12.765Z",
       "certificateUrl": "https://zeusai.pro/cert/sambanova.ai",
-      "auditUrl": "https://zeusai.pro/audit/sambanova.ai"
+      "auditUrl": "https://zeusai.pro/audit/sambanova.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/sambanova.ai.svg"
     },
     {
       "rank": 106,
@@ -1380,7 +1561,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T16:31:09.112Z",
       "certificateUrl": "https://zeusai.pro/cert/slack.com",
-      "auditUrl": "https://zeusai.pro/audit/slack.com"
+      "auditUrl": "https://zeusai.pro/audit/slack.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/slack.com.svg"
     },
     {
       "rank": 107,
@@ -1393,7 +1575,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:19.856Z",
       "certificateUrl": "https://zeusai.pro/cert/snyk.io",
-      "auditUrl": "https://zeusai.pro/audit/snyk.io"
+      "auditUrl": "https://zeusai.pro/audit/snyk.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/snyk.io.svg"
     },
     {
       "rank": 108,
@@ -1406,7 +1589,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T06:02:12.874Z",
       "certificateUrl": "https://zeusai.pro/cert/suno.com",
-      "auditUrl": "https://zeusai.pro/audit/suno.com"
+      "auditUrl": "https://zeusai.pro/audit/suno.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/suno.com.svg"
     },
     {
       "rank": 109,
@@ -1419,7 +1603,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T18:06:51.013Z",
       "certificateUrl": "https://zeusai.pro/cert/surveymonkey.com",
-      "auditUrl": "https://zeusai.pro/audit/surveymonkey.com"
+      "auditUrl": "https://zeusai.pro/audit/surveymonkey.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/surveymonkey.com.svg"
     },
     {
       "rank": 110,
@@ -1432,7 +1617,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T15:45:41.098Z",
       "certificateUrl": "https://zeusai.pro/cert/tavily.com",
-      "auditUrl": "https://zeusai.pro/audit/tavily.com"
+      "auditUrl": "https://zeusai.pro/audit/tavily.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/tavily.com.svg"
     },
     {
       "rank": 111,
@@ -1445,7 +1631,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T00:03:00.902Z",
       "certificateUrl": "https://zeusai.pro/cert/twilio.com",
-      "auditUrl": "https://zeusai.pro/audit/twilio.com"
+      "auditUrl": "https://zeusai.pro/audit/twilio.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/twilio.com.svg"
     },
     {
       "rank": 112,
@@ -1458,7 +1645,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T14:15:39.239Z",
       "certificateUrl": "https://zeusai.pro/cert/v0.dev",
-      "auditUrl": "https://zeusai.pro/audit/v0.dev"
+      "auditUrl": "https://zeusai.pro/audit/v0.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/v0.dev.svg"
     },
     {
       "rank": 113,
@@ -1471,7 +1659,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T09:32:18.921Z",
       "certificateUrl": "https://zeusai.pro/cert/vapi.ai",
-      "auditUrl": "https://zeusai.pro/audit/vapi.ai"
+      "auditUrl": "https://zeusai.pro/audit/vapi.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/vapi.ai.svg"
     },
     {
       "rank": 114,
@@ -1484,7 +1673,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T04:32:15.361Z",
       "certificateUrl": "https://zeusai.pro/cert/writesonic.com",
-      "auditUrl": "https://zeusai.pro/audit/writesonic.com"
+      "auditUrl": "https://zeusai.pro/audit/writesonic.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/writesonic.com.svg"
     },
     {
       "rank": 115,
@@ -1497,7 +1687,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T23:29:27.344Z",
       "certificateUrl": "https://zeusai.pro/cert/you.com",
-      "auditUrl": "https://zeusai.pro/audit/you.com"
+      "auditUrl": "https://zeusai.pro/audit/you.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/you.com.svg"
     },
     {
       "rank": 116,
@@ -1510,7 +1701,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T18:32:57.609Z",
       "certificateUrl": "https://zeusai.pro/cert/zoom.us",
-      "auditUrl": "https://zeusai.pro/audit/zoom.us"
+      "auditUrl": "https://zeusai.pro/audit/zoom.us",
+      "badgeSvgUrl": "https://zeusai.pro/badge/zoom.us.svg"
     },
     {
       "rank": 117,
@@ -1523,7 +1715,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T01:02:57.248Z",
       "certificateUrl": "https://zeusai.pro/cert/zoominfo.com",
-      "auditUrl": "https://zeusai.pro/audit/zoominfo.com"
+      "auditUrl": "https://zeusai.pro/audit/zoominfo.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/zoominfo.com.svg"
     },
     {
       "rank": 118,
@@ -1536,7 +1729,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:29.305Z",
       "certificateUrl": "https://zeusai.pro/cert/ahrefs.com",
-      "auditUrl": "https://zeusai.pro/audit/ahrefs.com"
+      "auditUrl": "https://zeusai.pro/audit/ahrefs.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/ahrefs.com.svg"
     },
     {
       "rank": 119,
@@ -1549,7 +1743,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T05:39:53.874Z",
       "certificateUrl": "https://zeusai.pro/cert/angular.dev",
-      "auditUrl": "https://zeusai.pro/audit/angular.dev"
+      "auditUrl": "https://zeusai.pro/audit/angular.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/angular.dev.svg"
     },
     {
       "rank": 120,
@@ -1562,7 +1757,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T20:53:22.408Z",
       "certificateUrl": "https://zeusai.pro/cert/apple.com",
-      "auditUrl": "https://zeusai.pro/audit/apple.com"
+      "auditUrl": "https://zeusai.pro/audit/apple.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/apple.com.svg"
     },
     {
       "rank": 121,
@@ -1575,7 +1771,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T04:07:37.535Z",
       "certificateUrl": "https://zeusai.pro/cert/appwrite.io",
-      "auditUrl": "https://zeusai.pro/audit/appwrite.io"
+      "auditUrl": "https://zeusai.pro/audit/appwrite.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/appwrite.io.svg"
     },
     {
       "rank": 122,
@@ -1588,7 +1785,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T03:33:45.419Z",
       "certificateUrl": "https://zeusai.pro/cert/asana.com",
-      "auditUrl": "https://zeusai.pro/audit/asana.com"
+      "auditUrl": "https://zeusai.pro/audit/asana.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/asana.com.svg"
     },
     {
       "rank": 123,
@@ -1601,7 +1799,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T06:32:12.611Z",
       "certificateUrl": "https://zeusai.pro/cert/assemblyai.com",
-      "auditUrl": "https://zeusai.pro/audit/assemblyai.com"
+      "auditUrl": "https://zeusai.pro/audit/assemblyai.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/assemblyai.com.svg"
     },
     {
       "rank": 124,
@@ -1614,7 +1813,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T00:02:54.888Z",
       "certificateUrl": "https://zeusai.pro/cert/attio.com",
-      "auditUrl": "https://zeusai.pro/audit/attio.com"
+      "auditUrl": "https://zeusai.pro/audit/attio.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/attio.com.svg"
     },
     {
       "rank": 125,
@@ -1627,7 +1827,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T04:03:42.025Z",
       "certificateUrl": "https://zeusai.pro/cert/basecamp.com",
-      "auditUrl": "https://zeusai.pro/audit/basecamp.com"
+      "auditUrl": "https://zeusai.pro/audit/basecamp.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/basecamp.com.svg"
     },
     {
       "rank": 126,
@@ -1640,7 +1841,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T14:00:29.035Z",
       "certificateUrl": "https://zeusai.pro/cert/braze.com",
-      "auditUrl": "https://zeusai.pro/audit/braze.com"
+      "auditUrl": "https://zeusai.pro/audit/braze.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/braze.com.svg"
     },
     {
       "rank": 127,
@@ -1653,7 +1855,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T03:07:30.070Z",
       "certificateUrl": "https://zeusai.pro/cert/browserbase.com",
-      "auditUrl": "https://zeusai.pro/audit/browserbase.com"
+      "auditUrl": "https://zeusai.pro/audit/browserbase.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/browserbase.com.svg"
     },
     {
       "rank": 128,
@@ -1666,7 +1869,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T21:38:28.817Z",
       "certificateUrl": "https://zeusai.pro/cert/builder.io",
-      "auditUrl": "https://zeusai.pro/audit/builder.io"
+      "auditUrl": "https://zeusai.pro/audit/builder.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/builder.io.svg"
     },
     {
       "rank": 129,
@@ -1679,7 +1883,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T14:36:11.033Z",
       "certificateUrl": "https://zeusai.pro/cert/calendly.com",
-      "auditUrl": "https://zeusai.pro/audit/calendly.com"
+      "auditUrl": "https://zeusai.pro/audit/calendly.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/calendly.com.svg"
     },
     {
       "rank": 130,
@@ -1692,7 +1897,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T01:02:54.454Z",
       "certificateUrl": "https://zeusai.pro/cert/clay.com",
-      "auditUrl": "https://zeusai.pro/audit/clay.com"
+      "auditUrl": "https://zeusai.pro/audit/clay.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/clay.com.svg"
     },
     {
       "rank": 131,
@@ -1705,7 +1911,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T01:02:55.417Z",
       "certificateUrl": "https://zeusai.pro/cert/clearbit.com",
-      "auditUrl": "https://zeusai.pro/audit/clearbit.com"
+      "auditUrl": "https://zeusai.pro/audit/clearbit.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/clearbit.com.svg"
     },
     {
       "rank": 132,
@@ -1718,7 +1925,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T21:05:01.527Z",
       "certificateUrl": "https://zeusai.pro/cert/crisp.chat",
-      "auditUrl": "https://zeusai.pro/audit/crisp.chat"
+      "auditUrl": "https://zeusai.pro/audit/crisp.chat",
+      "badgeSvgUrl": "https://zeusai.pro/badge/crisp.chat.svg"
     },
     {
       "rank": 133,
@@ -1731,7 +1939,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T22:03:05.988Z",
       "certificateUrl": "https://zeusai.pro/cert/datadoghq.com",
-      "auditUrl": "https://zeusai.pro/audit/datadoghq.com"
+      "auditUrl": "https://zeusai.pro/audit/datadoghq.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/datadoghq.com.svg"
     },
     {
       "rank": 134,
@@ -1744,7 +1953,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T21:05:05.569Z",
       "certificateUrl": "https://zeusai.pro/cert/drift.com",
-      "auditUrl": "https://zeusai.pro/audit/drift.com"
+      "auditUrl": "https://zeusai.pro/audit/drift.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/drift.com.svg"
     },
     {
       "rank": 135,
@@ -1757,7 +1967,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T00:03:03.378Z",
       "certificateUrl": "https://zeusai.pro/cert/elastic.co",
-      "auditUrl": "https://zeusai.pro/audit/elastic.co"
+      "auditUrl": "https://zeusai.pro/audit/elastic.co",
+      "badgeSvgUrl": "https://zeusai.pro/badge/elastic.co.svg"
     },
     {
       "rank": 136,
@@ -1770,7 +1981,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T12:37:36.888Z",
       "certificateUrl": "https://zeusai.pro/cert/fastly.com",
-      "auditUrl": "https://zeusai.pro/audit/fastly.com"
+      "auditUrl": "https://zeusai.pro/audit/fastly.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/fastly.com.svg"
     },
     {
       "rank": 137,
@@ -1783,7 +1995,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T20:21:48.975Z",
       "certificateUrl": "https://zeusai.pro/cert/fly.io",
-      "auditUrl": "https://zeusai.pro/audit/fly.io"
+      "auditUrl": "https://zeusai.pro/audit/fly.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/fly.io.svg"
     },
     {
       "rank": 138,
@@ -1796,7 +2009,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T00:02:56.436Z",
       "certificateUrl": "https://zeusai.pro/cert/folk.app",
-      "auditUrl": "https://zeusai.pro/audit/folk.app"
+      "auditUrl": "https://zeusai.pro/audit/folk.app",
+      "badgeSvgUrl": "https://zeusai.pro/badge/folk.app.svg"
     },
     {
       "rank": 139,
@@ -1809,7 +2023,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T13:09:52.307Z",
       "certificateUrl": "https://zeusai.pro/cert/framer.com",
-      "auditUrl": "https://zeusai.pro/audit/framer.com"
+      "auditUrl": "https://zeusai.pro/audit/framer.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/framer.com.svg"
     },
     {
       "rank": 140,
@@ -1822,7 +2037,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T08:02:11.499Z",
       "certificateUrl": "https://zeusai.pro/cert/gladia.io",
-      "auditUrl": "https://zeusai.pro/audit/gladia.io"
+      "auditUrl": "https://zeusai.pro/audit/gladia.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/gladia.io.svg"
     },
     {
       "rank": 141,
@@ -1835,7 +2051,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T01:03:00.976Z",
       "certificateUrl": "https://zeusai.pro/cert/gong.io",
-      "auditUrl": "https://zeusai.pro/audit/gong.io"
+      "auditUrl": "https://zeusai.pro/audit/gong.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/gong.io.svg"
     },
     {
       "rank": 142,
@@ -1848,7 +2065,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T04:07:35.953Z",
       "certificateUrl": "https://zeusai.pro/cert/hasura.io",
-      "auditUrl": "https://zeusai.pro/audit/hasura.io"
+      "auditUrl": "https://zeusai.pro/audit/hasura.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/hasura.io.svg"
     },
     {
       "rank": 143,
@@ -1861,7 +2079,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T14:20:11.874Z",
       "certificateUrl": "https://zeusai.pro/cert/heroku.com",
-      "auditUrl": "https://zeusai.pro/audit/heroku.com"
+      "auditUrl": "https://zeusai.pro/audit/heroku.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/heroku.com.svg"
     },
     {
       "rank": 144,
@@ -1874,7 +2093,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T03:32:19.489Z",
       "certificateUrl": "https://zeusai.pro/cert/jasper.ai",
-      "auditUrl": "https://zeusai.pro/audit/jasper.ai"
+      "auditUrl": "https://zeusai.pro/audit/jasper.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/jasper.ai.svg"
     },
     {
       "rank": 145,
@@ -1887,7 +2107,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T18:06:46.770Z",
       "certificateUrl": "https://zeusai.pro/cert/jotform.com",
-      "auditUrl": "https://zeusai.pro/audit/jotform.com"
+      "auditUrl": "https://zeusai.pro/audit/jotform.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/jotform.com.svg"
     },
     {
       "rank": 146,
@@ -1900,7 +2121,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T02:02:58.088Z",
       "certificateUrl": "https://zeusai.pro/cert/kraken.com",
-      "auditUrl": "https://zeusai.pro/audit/kraken.com"
+      "auditUrl": "https://zeusai.pro/audit/kraken.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/kraken.com.svg"
     },
     {
       "rank": 147,
@@ -1913,7 +2135,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T12:37:32.787Z",
       "certificateUrl": "https://zeusai.pro/cert/launchdarkly.com",
-      "auditUrl": "https://zeusai.pro/audit/launchdarkly.com"
+      "auditUrl": "https://zeusai.pro/audit/launchdarkly.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/launchdarkly.com.svg"
     },
     {
       "rank": 148,
@@ -1926,7 +2149,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T14:20:08.646Z",
       "certificateUrl": "https://zeusai.pro/cert/linode.com",
-      "auditUrl": "https://zeusai.pro/audit/linode.com"
+      "auditUrl": "https://zeusai.pro/audit/linode.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/linode.com.svg"
     },
     {
       "rank": 149,
@@ -1939,7 +2163,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T00:29:33.081Z",
       "certificateUrl": "https://zeusai.pro/cert/llamaindex.ai",
-      "auditUrl": "https://zeusai.pro/audit/llamaindex.ai"
+      "auditUrl": "https://zeusai.pro/audit/llamaindex.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/llamaindex.ai.svg"
     },
     {
       "rank": 150,
@@ -1952,7 +2177,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T06:37:40.019Z",
       "certificateUrl": "https://zeusai.pro/cert/loops.so",
-      "auditUrl": "https://zeusai.pro/audit/loops.so"
+      "auditUrl": "https://zeusai.pro/audit/loops.so",
+      "badgeSvgUrl": "https://zeusai.pro/badge/loops.so.svg"
     },
     {
       "rank": 151,
@@ -1965,7 +2191,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T06:37:38.858Z",
       "certificateUrl": "https://zeusai.pro/cert/mailgun.com",
-      "auditUrl": "https://zeusai.pro/audit/mailgun.com"
+      "auditUrl": "https://zeusai.pro/audit/mailgun.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/mailgun.com.svg"
     },
     {
       "rank": 152,
@@ -1978,7 +2205,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T11:02:12.115Z",
       "certificateUrl": "https://zeusai.pro/cert/make.com",
-      "auditUrl": "https://zeusai.pro/audit/make.com"
+      "auditUrl": "https://zeusai.pro/audit/make.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/make.com.svg"
     },
     {
       "rank": 153,
@@ -1991,7 +2219,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T23:32:59.090Z",
       "certificateUrl": "https://zeusai.pro/cert/mongodb.com",
-      "auditUrl": "https://zeusai.pro/audit/mongodb.com"
+      "auditUrl": "https://zeusai.pro/audit/mongodb.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/mongodb.com.svg"
     },
     {
       "rank": 154,
@@ -2004,7 +2233,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T16:30:35.221Z",
       "certificateUrl": "https://zeusai.pro/cert/netlify.com",
-      "auditUrl": "https://zeusai.pro/audit/netlify.com"
+      "auditUrl": "https://zeusai.pro/audit/netlify.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/netlify.com.svg"
     },
     {
       "rank": 155,
@@ -2017,7 +2247,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T04:09:48.394Z",
       "certificateUrl": "https://zeusai.pro/cert/nodejs.org",
-      "auditUrl": "https://zeusai.pro/audit/nodejs.org"
+      "auditUrl": "https://zeusai.pro/audit/nodejs.org",
+      "badgeSvgUrl": "https://zeusai.pro/badge/nodejs.org.svg"
     },
     {
       "rank": 156,
@@ -2030,7 +2261,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T07:37:34.233Z",
       "certificateUrl": "https://zeusai.pro/cert/novu.co",
-      "auditUrl": "https://zeusai.pro/audit/novu.co"
+      "auditUrl": "https://zeusai.pro/audit/novu.co",
+      "badgeSvgUrl": "https://zeusai.pro/badge/novu.co.svg"
     },
     {
       "rank": 157,
@@ -2043,7 +2275,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T05:39:54.766Z",
       "certificateUrl": "https://zeusai.pro/cert/nuxt.com",
-      "auditUrl": "https://zeusai.pro/audit/nuxt.com"
+      "auditUrl": "https://zeusai.pro/audit/nuxt.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/nuxt.com.svg"
     },
     {
       "rank": 158,
@@ -2056,7 +2289,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T01:02:59.520Z",
       "certificateUrl": "https://zeusai.pro/cert/okta.com",
-      "auditUrl": "https://zeusai.pro/audit/okta.com"
+      "auditUrl": "https://zeusai.pro/audit/okta.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/okta.com.svg"
     },
     {
       "rank": 159,
@@ -2069,7 +2303,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T18:54:53.414Z",
       "certificateUrl": "https://zeusai.pro/cert/openai.com",
-      "auditUrl": "https://zeusai.pro/audit/openai.com"
+      "auditUrl": "https://zeusai.pro/audit/openai.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/openai.com.svg"
     },
     {
       "rank": 160,
@@ -2082,7 +2317,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:25.647Z",
       "certificateUrl": "https://zeusai.pro/cert/paddle.com",
-      "auditUrl": "https://zeusai.pro/audit/paddle.com"
+      "auditUrl": "https://zeusai.pro/audit/paddle.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/paddle.com.svg"
     },
     {
       "rank": 161,
@@ -2095,7 +2331,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T00:02:53.192Z",
       "certificateUrl": "https://zeusai.pro/cert/pipedrive.com",
-      "auditUrl": "https://zeusai.pro/audit/pipedrive.com"
+      "auditUrl": "https://zeusai.pro/audit/pipedrive.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/pipedrive.com.svg"
     },
     {
       "rank": 162,
@@ -2108,7 +2345,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T11:37:31.657Z",
       "certificateUrl": "https://zeusai.pro/cert/plausible.io",
-      "auditUrl": "https://zeusai.pro/audit/plausible.io"
+      "auditUrl": "https://zeusai.pro/audit/plausible.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/plausible.io.svg"
     },
     {
       "rank": 163,
@@ -2121,7 +2359,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T01:29:28.230Z",
       "certificateUrl": "https://zeusai.pro/cert/qdrant.tech",
-      "auditUrl": "https://zeusai.pro/audit/qdrant.tech"
+      "auditUrl": "https://zeusai.pro/audit/qdrant.tech",
+      "badgeSvgUrl": "https://zeusai.pro/badge/qdrant.tech.svg"
     },
     {
       "rank": 164,
@@ -2134,7 +2373,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T06:09:50.379Z",
       "certificateUrl": "https://zeusai.pro/cert/remix.run",
-      "auditUrl": "https://zeusai.pro/audit/remix.run"
+      "auditUrl": "https://zeusai.pro/audit/remix.run",
+      "badgeSvgUrl": "https://zeusai.pro/badge/remix.run.svg"
     },
     {
       "rank": 165,
@@ -2147,7 +2387,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:28.913Z",
       "certificateUrl": "https://zeusai.pro/cert/remote.com",
-      "auditUrl": "https://zeusai.pro/audit/remote.com"
+      "auditUrl": "https://zeusai.pro/audit/remote.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/remote.com.svg"
     },
     {
       "rank": 166,
@@ -2160,7 +2401,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T17:30:37.100Z",
       "certificateUrl": "https://zeusai.pro/cert/replicate.com",
-      "auditUrl": "https://zeusai.pro/audit/replicate.com"
+      "auditUrl": "https://zeusai.pro/audit/replicate.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/replicate.com.svg"
     },
     {
       "rank": 167,
@@ -2173,7 +2415,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T04:02:29.966Z",
       "certificateUrl": "https://zeusai.pro/cert/salesloft.com",
-      "auditUrl": "https://zeusai.pro/audit/salesloft.com"
+      "auditUrl": "https://zeusai.pro/audit/salesloft.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/salesloft.com.svg"
     },
     {
       "rank": 168,
@@ -2186,7 +2429,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T16:06:52.734Z",
       "certificateUrl": "https://zeusai.pro/cert/shopify.com",
-      "auditUrl": "https://zeusai.pro/audit/shopify.com"
+      "auditUrl": "https://zeusai.pro/audit/shopify.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/shopify.com.svg"
     },
     {
       "rank": 169,
@@ -2199,7 +2443,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T11:03:46.546Z",
       "certificateUrl": "https://zeusai.pro/cert/smartsheet.com",
-      "auditUrl": "https://zeusai.pro/audit/smartsheet.com"
+      "auditUrl": "https://zeusai.pro/audit/smartsheet.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/smartsheet.com.svg"
     },
     {
       "rank": 170,
@@ -2212,7 +2457,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T13:39:50.591Z",
       "certificateUrl": "https://zeusai.pro/cert/squarespace.com",
-      "auditUrl": "https://zeusai.pro/audit/squarespace.com"
+      "auditUrl": "https://zeusai.pro/audit/squarespace.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/squarespace.com.svg"
     },
     {
       "rank": 171,
@@ -2225,7 +2471,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T23:29:24.533Z",
       "certificateUrl": "https://zeusai.pro/cert/stability.ai",
-      "auditUrl": "https://zeusai.pro/audit/stability.ai"
+      "auditUrl": "https://zeusai.pro/audit/stability.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/stability.ai.svg"
     },
     {
       "rank": 172,
@@ -2238,7 +2485,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T21:38:26.504Z",
       "certificateUrl": "https://zeusai.pro/cert/storyblok.com",
-      "auditUrl": "https://zeusai.pro/audit/storyblok.com"
+      "auditUrl": "https://zeusai.pro/audit/storyblok.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/storyblok.com.svg"
     },
     {
       "rank": 173,
@@ -2251,7 +2499,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T21:38:24.460Z",
       "certificateUrl": "https://zeusai.pro/cert/strapi.io",
-      "auditUrl": "https://zeusai.pro/audit/strapi.io"
+      "auditUrl": "https://zeusai.pro/audit/strapi.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/strapi.io.svg"
     },
     {
       "rank": 174,
@@ -2264,7 +2513,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T20:52:53.778Z",
       "certificateUrl": "https://zeusai.pro/cert/stripe.com",
-      "auditUrl": "https://zeusai.pro/audit/stripe.com"
+      "auditUrl": "https://zeusai.pro/audit/stripe.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/stripe.com.svg"
     },
     {
       "rank": 175,
@@ -2277,7 +2527,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T05:37:33.468Z",
       "certificateUrl": "https://zeusai.pro/cert/stytch.com",
-      "auditUrl": "https://zeusai.pro/audit/stytch.com"
+      "auditUrl": "https://zeusai.pro/audit/stytch.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/stytch.com.svg"
     },
     {
       "rank": 176,
@@ -2290,7 +2541,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T04:32:36.040Z",
       "certificateUrl": "https://zeusai.pro/cert/substack.com",
-      "auditUrl": "https://zeusai.pro/audit/substack.com"
+      "auditUrl": "https://zeusai.pro/audit/substack.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/substack.com.svg"
     },
     {
       "rank": 177,
@@ -2303,7 +2555,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T06:09:54.339Z",
       "certificateUrl": "https://zeusai.pro/cert/vitejs.dev",
-      "auditUrl": "https://zeusai.pro/audit/vitejs.dev"
+      "auditUrl": "https://zeusai.pro/audit/vitejs.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/vitejs.dev.svg"
     },
     {
       "rank": 178,
@@ -2316,7 +2569,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T05:39:50.682Z",
       "certificateUrl": "https://zeusai.pro/cert/vuejs.org",
-      "auditUrl": "https://zeusai.pro/audit/vuejs.org"
+      "auditUrl": "https://zeusai.pro/audit/vuejs.org",
+      "badgeSvgUrl": "https://zeusai.pro/badge/vuejs.org.svg"
     },
     {
       "rank": 179,
@@ -2329,7 +2583,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T00:59:25.552Z",
       "certificateUrl": "https://zeusai.pro/cert/weaviate.io",
-      "auditUrl": "https://zeusai.pro/audit/weaviate.io"
+      "auditUrl": "https://zeusai.pro/audit/weaviate.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/weaviate.io.svg"
     },
     {
       "rank": 180,
@@ -2342,7 +2597,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:18.922Z",
       "certificateUrl": "https://zeusai.pro/cert/wiz.io",
-      "auditUrl": "https://zeusai.pro/audit/wiz.io"
+      "auditUrl": "https://zeusai.pro/audit/wiz.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/wiz.io.svg"
     },
     {
       "rank": 181,
@@ -2355,7 +2611,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T18:06:54.857Z",
       "certificateUrl": "https://zeusai.pro/cert/zendesk.com",
-      "auditUrl": "https://zeusai.pro/audit/zendesk.com"
+      "auditUrl": "https://zeusai.pro/audit/zendesk.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/zendesk.com.svg"
     },
     {
       "rank": 182,
@@ -2368,7 +2625,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T04:32:39.642Z",
       "certificateUrl": "https://zeusai.pro/cert/activecampaign.com",
-      "auditUrl": "https://zeusai.pro/audit/activecampaign.com"
+      "auditUrl": "https://zeusai.pro/audit/activecampaign.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/activecampaign.com.svg"
     },
     {
       "rank": 183,
@@ -2381,7 +2639,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T19:32:59.603Z",
       "certificateUrl": "https://zeusai.pro/cert/airtable.com",
-      "auditUrl": "https://zeusai.pro/audit/airtable.com"
+      "auditUrl": "https://zeusai.pro/audit/airtable.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/airtable.com.svg"
     },
     {
       "rank": 184,
@@ -2394,7 +2653,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T22:02:59.970Z",
       "certificateUrl": "https://zeusai.pro/cert/bigcommerce.com",
-      "auditUrl": "https://zeusai.pro/audit/bigcommerce.com"
+      "auditUrl": "https://zeusai.pro/audit/bigcommerce.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/bigcommerce.com.svg"
     },
     {
       "rank": 185,
@@ -2407,7 +2667,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T01:32:58.836Z",
       "certificateUrl": "https://zeusai.pro/cert/bitcoin.org",
-      "auditUrl": "https://zeusai.pro/audit/bitcoin.org"
+      "auditUrl": "https://zeusai.pro/audit/bitcoin.org",
+      "badgeSvgUrl": "https://zeusai.pro/badge/bitcoin.org.svg"
     },
     {
       "rank": 186,
@@ -2420,7 +2681,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T08:39:51.763Z",
       "certificateUrl": "https://zeusai.pro/cert/chromatic.com",
-      "auditUrl": "https://zeusai.pro/audit/chromatic.com"
+      "auditUrl": "https://zeusai.pro/audit/chromatic.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/chromatic.com.svg"
     },
     {
       "rank": 187,
@@ -2433,7 +2695,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T04:03:45.027Z",
       "certificateUrl": "https://zeusai.pro/cert/coda.io",
-      "auditUrl": "https://zeusai.pro/audit/coda.io"
+      "auditUrl": "https://zeusai.pro/audit/coda.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/coda.io.svg"
     },
     {
       "rank": 188,
@@ -2446,7 +2709,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T00:32:58.481Z",
       "certificateUrl": "https://zeusai.pro/cert/confluent.io",
-      "auditUrl": "https://zeusai.pro/audit/confluent.io"
+      "auditUrl": "https://zeusai.pro/audit/confluent.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/confluent.io.svg"
     },
     {
       "rank": 189,
@@ -2459,7 +2723,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T04:32:13.109Z",
       "certificateUrl": "https://zeusai.pro/cert/copy.ai",
-      "auditUrl": "https://zeusai.pro/audit/copy.ai"
+      "auditUrl": "https://zeusai.pro/audit/copy.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/copy.ai.svg"
     },
     {
       "rank": 190,
@@ -2472,7 +2737,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T15:19:59.210Z",
       "certificateUrl": "https://zeusai.pro/cert/deno.com",
-      "auditUrl": "https://zeusai.pro/audit/deno.com"
+      "auditUrl": "https://zeusai.pro/audit/deno.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/deno.com.svg"
     },
     {
       "rank": 191,
@@ -2485,7 +2751,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T11:37:33.622Z",
       "certificateUrl": "https://zeusai.pro/cert/fathom.video",
-      "auditUrl": "https://zeusai.pro/audit/fathom.video"
+      "auditUrl": "https://zeusai.pro/audit/fathom.video",
+      "badgeSvgUrl": "https://zeusai.pro/badge/fathom.video.svg"
     },
     {
       "rank": 192,
@@ -2498,7 +2765,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T13:09:48.859Z",
       "certificateUrl": "https://zeusai.pro/cert/gitbook.com",
-      "auditUrl": "https://zeusai.pro/audit/gitbook.com"
+      "auditUrl": "https://zeusai.pro/audit/gitbook.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/gitbook.com.svg"
     },
     {
       "rank": 193,
@@ -2511,7 +2779,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T20:52:31.806Z",
       "certificateUrl": "https://zeusai.pro/cert/github.com",
-      "auditUrl": "https://zeusai.pro/audit/github.com"
+      "auditUrl": "https://zeusai.pro/audit/github.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/github.com.svg"
     },
     {
       "rank": 194,
@@ -2524,7 +2793,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T18:00:38.893Z",
       "certificateUrl": "https://zeusai.pro/cert/gitlab.com",
-      "auditUrl": "https://zeusai.pro/audit/gitlab.com"
+      "auditUrl": "https://zeusai.pro/audit/gitlab.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/gitlab.com.svg"
     },
     {
       "rank": 195,
@@ -2537,7 +2807,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T22:34:51.957Z",
       "certificateUrl": "https://zeusai.pro/cert/groq.com",
-      "auditUrl": "https://zeusai.pro/audit/groq.com"
+      "auditUrl": "https://zeusai.pro/audit/groq.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/groq.com.svg"
     },
     {
       "rank": 196,
@@ -2550,7 +2821,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T21:02:57.018Z",
       "certificateUrl": "https://zeusai.pro/cert/gumroad.com",
-      "auditUrl": "https://zeusai.pro/audit/gumroad.com"
+      "auditUrl": "https://zeusai.pro/audit/gumroad.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/gumroad.com.svg"
     },
     {
       "rank": 197,
@@ -2563,7 +2835,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T08:32:12.650Z",
       "certificateUrl": "https://zeusai.pro/cert/helicone.ai",
-      "auditUrl": "https://zeusai.pro/audit/helicone.ai"
+      "auditUrl": "https://zeusai.pro/audit/helicone.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/helicone.ai.svg"
     },
     {
       "rank": 198,
@@ -2576,7 +2849,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T09:32:15.979Z",
       "certificateUrl": "https://zeusai.pro/cert/humanloop.com",
-      "auditUrl": "https://zeusai.pro/audit/humanloop.com"
+      "auditUrl": "https://zeusai.pro/audit/humanloop.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/humanloop.com.svg"
     },
     {
       "rank": 199,
@@ -2589,7 +2863,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T03:32:15.852Z",
       "certificateUrl": "https://zeusai.pro/cert/inflection.ai",
-      "auditUrl": "https://zeusai.pro/audit/inflection.ai"
+      "auditUrl": "https://zeusai.pro/audit/inflection.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/inflection.ai.svg"
     },
     {
       "rank": 200,
@@ -2602,7 +2877,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:26.472Z",
       "certificateUrl": "https://zeusai.pro/cert/lemonsqueezy.com",
-      "auditUrl": "https://zeusai.pro/audit/lemonsqueezy.com"
+      "auditUrl": "https://zeusai.pro/audit/lemonsqueezy.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/lemonsqueezy.com.svg"
     },
     {
       "rank": 201,
@@ -2615,7 +2891,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T10:07:30.997Z",
       "certificateUrl": "https://zeusai.pro/cert/logrocket.com",
-      "auditUrl": "https://zeusai.pro/audit/logrocket.com"
+      "auditUrl": "https://zeusai.pro/audit/logrocket.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/logrocket.com.svg"
     },
     {
       "rank": 202,
@@ -2630,7 +2907,8 @@
       ],
       "scannedAt": "2026-12-15T11:33:55.961Z",
       "certificateUrl": "https://zeusai.pro/cert/loom.com",
-      "auditUrl": "https://zeusai.pro/audit/loom.com"
+      "auditUrl": "https://zeusai.pro/audit/loom.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/loom.com.svg"
     },
     {
       "rank": 203,
@@ -2643,7 +2921,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T01:29:30.452Z",
       "certificateUrl": "https://zeusai.pro/cert/milvus.io",
-      "auditUrl": "https://zeusai.pro/audit/milvus.io"
+      "auditUrl": "https://zeusai.pro/audit/milvus.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/milvus.io.svg"
     },
     {
       "rank": 204,
@@ -2656,7 +2935,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T20:02:59.075Z",
       "certificateUrl": "https://zeusai.pro/cert/miro.com",
-      "auditUrl": "https://zeusai.pro/audit/miro.com"
+      "auditUrl": "https://zeusai.pro/audit/miro.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/miro.com.svg"
     },
     {
       "rank": 205,
@@ -2669,7 +2949,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T03:33:47.078Z",
       "certificateUrl": "https://zeusai.pro/cert/monday.com",
-      "auditUrl": "https://zeusai.pro/audit/monday.com"
+      "auditUrl": "https://zeusai.pro/audit/monday.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/monday.com.svg"
     },
     {
       "rank": 206,
@@ -2682,7 +2963,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T20:52:38.746Z",
       "certificateUrl": "https://zeusai.pro/cert/mozilla.org",
-      "auditUrl": "https://zeusai.pro/audit/mozilla.org"
+      "auditUrl": "https://zeusai.pro/audit/mozilla.org",
+      "badgeSvgUrl": "https://zeusai.pro/badge/mozilla.org.svg"
     },
     {
       "rank": 207,
@@ -2695,7 +2977,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T11:32:13.293Z",
       "certificateUrl": "https://zeusai.pro/cert/pipedream.com",
-      "auditUrl": "https://zeusai.pro/audit/pipedream.com"
+      "auditUrl": "https://zeusai.pro/audit/pipedream.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/pipedream.com.svg"
     },
     {
       "rank": 208,
@@ -2708,7 +2991,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T23:59:25.385Z",
       "certificateUrl": "https://zeusai.pro/cert/scale.com",
-      "auditUrl": "https://zeusai.pro/audit/scale.com"
+      "auditUrl": "https://zeusai.pro/audit/scale.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/scale.com.svg"
     },
     {
       "rank": 209,
@@ -2721,7 +3005,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T13:02:13.409Z",
       "certificateUrl": "https://zeusai.pro/cert/sourcegraph.com",
-      "auditUrl": "https://zeusai.pro/audit/sourcegraph.com"
+      "auditUrl": "https://zeusai.pro/audit/sourcegraph.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/sourcegraph.com.svg"
     },
     {
       "rank": 210,
@@ -2734,7 +3019,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T11:37:37.439Z",
       "certificateUrl": "https://zeusai.pro/cert/statsig.com",
-      "auditUrl": "https://zeusai.pro/audit/statsig.com"
+      "auditUrl": "https://zeusai.pro/audit/statsig.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/statsig.com.svg"
     },
     {
       "rank": 211,
@@ -2747,7 +3033,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T07:39:50.696Z",
       "certificateUrl": "https://zeusai.pro/cert/storybook.js.org",
-      "auditUrl": "https://zeusai.pro/audit/storybook.js.org"
+      "auditUrl": "https://zeusai.pro/audit/storybook.js.org",
+      "badgeSvgUrl": "https://zeusai.pro/badge/storybook.js.org.svg"
     },
     {
       "rank": 212,
@@ -2763,7 +3050,8 @@
       ],
       "scannedAt": "2026-12-11T02:35:32.787Z",
       "certificateUrl": "https://zeusai.pro/cert/techcrunch.com",
-      "auditUrl": "https://zeusai.pro/audit/techcrunch.com"
+      "auditUrl": "https://zeusai.pro/audit/techcrunch.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/techcrunch.com.svg"
     },
     {
       "rank": 213,
@@ -2776,7 +3064,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T11:03:50.616Z",
       "certificateUrl": "https://zeusai.pro/cert/todoist.com",
-      "auditUrl": "https://zeusai.pro/audit/todoist.com"
+      "auditUrl": "https://zeusai.pro/audit/todoist.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/todoist.com.svg"
     },
     {
       "rank": 214,
@@ -2789,7 +3078,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T17:46:46.099Z",
       "certificateUrl": "https://zeusai.pro/cert/together.ai",
-      "auditUrl": "https://zeusai.pro/audit/together.ai"
+      "auditUrl": "https://zeusai.pro/audit/together.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/together.ai.svg"
     },
     {
       "rank": 215,
@@ -2802,7 +3092,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T06:02:14.175Z",
       "certificateUrl": "https://zeusai.pro/cert/udio.com",
-      "auditUrl": "https://zeusai.pro/audit/udio.com"
+      "auditUrl": "https://zeusai.pro/audit/udio.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/udio.com.svg"
     },
     {
       "rank": 216,
@@ -2815,7 +3106,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T06:39:56.439Z",
       "certificateUrl": "https://zeusai.pro/cert/vitest.dev",
-      "auditUrl": "https://zeusai.pro/audit/vitest.dev"
+      "auditUrl": "https://zeusai.pro/audit/vitest.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/vitest.dev.svg"
     },
     {
       "rank": 217,
@@ -2828,7 +3120,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T00:29:30.405Z",
       "certificateUrl": "https://zeusai.pro/cert/wandb.ai",
-      "auditUrl": "https://zeusai.pro/audit/wandb.ai"
+      "auditUrl": "https://zeusai.pro/audit/wandb.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/wandb.ai.svg"
     },
     {
       "rank": 218,
@@ -2841,7 +3134,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T20:03:01.223Z",
       "certificateUrl": "https://zeusai.pro/cert/webflow.com",
-      "auditUrl": "https://zeusai.pro/audit/webflow.com"
+      "auditUrl": "https://zeusai.pro/audit/webflow.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/webflow.com.svg"
     },
     {
       "rank": 219,
@@ -2854,7 +3148,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T06:09:54.901Z",
       "certificateUrl": "https://zeusai.pro/cert/webpack.js.org",
-      "auditUrl": "https://zeusai.pro/audit/webpack.js.org"
+      "auditUrl": "https://zeusai.pro/audit/webpack.js.org",
+      "badgeSvgUrl": "https://zeusai.pro/badge/webpack.js.org.svg"
     },
     {
       "rank": 220,
@@ -2867,7 +3162,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T00:29:27.959Z",
       "certificateUrl": "https://zeusai.pro/cert/weights.gg",
-      "auditUrl": "https://zeusai.pro/audit/weights.gg"
+      "auditUrl": "https://zeusai.pro/audit/weights.gg",
+      "badgeSvgUrl": "https://zeusai.pro/badge/weights.gg.svg"
     },
     {
       "rank": 221,
@@ -2880,7 +3176,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T02:35:35.831Z",
       "certificateUrl": "https://zeusai.pro/cert/wired.com",
-      "auditUrl": "https://zeusai.pro/audit/wired.com"
+      "auditUrl": "https://zeusai.pro/audit/wired.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/wired.com.svg"
     },
     {
       "rank": 222,
@@ -2893,7 +3190,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:27.138Z",
       "certificateUrl": "https://zeusai.pro/cert/wise.com",
-      "auditUrl": "https://zeusai.pro/audit/wise.com"
+      "auditUrl": "https://zeusai.pro/audit/wise.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/wise.com.svg"
     },
     {
       "rank": 223,
@@ -2906,7 +3204,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T05:37:30.269Z",
       "certificateUrl": "https://zeusai.pro/cert/workos.com",
-      "auditUrl": "https://zeusai.pro/audit/workos.com"
+      "auditUrl": "https://zeusai.pro/audit/workos.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/workos.com.svg"
     },
     {
       "rank": 224,
@@ -2919,7 +3218,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T09:09:52.468Z",
       "certificateUrl": "https://zeusai.pro/cert/zed.dev",
-      "auditUrl": "https://zeusai.pro/audit/zed.dev"
+      "auditUrl": "https://zeusai.pro/audit/zed.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/zed.dev.svg"
     },
     {
       "rank": 225,
@@ -2932,7 +3232,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T21:44:02.460Z",
       "certificateUrl": "https://zeusai.pro/cert/atlassian.com",
-      "auditUrl": "https://zeusai.pro/audit/atlassian.com"
+      "auditUrl": "https://zeusai.pro/audit/atlassian.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/atlassian.com.svg"
     },
     {
       "rank": 226,
@@ -2945,7 +3246,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T06:39:52.255Z",
       "certificateUrl": "https://zeusai.pro/cert/biomejs.dev",
-      "auditUrl": "https://zeusai.pro/audit/biomejs.dev"
+      "auditUrl": "https://zeusai.pro/audit/biomejs.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/biomejs.dev.svg"
     },
     {
       "rank": 227,
@@ -2958,7 +3260,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T09:07:33.952Z",
       "certificateUrl": "https://zeusai.pro/cert/bugsnag.com",
-      "auditUrl": "https://zeusai.pro/audit/bugsnag.com"
+      "auditUrl": "https://zeusai.pro/audit/bugsnag.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/bugsnag.com.svg"
     },
     {
       "rank": 228,
@@ -2971,7 +3274,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T02:32:14.481Z",
       "certificateUrl": "https://zeusai.pro/cert/cerebras.ai",
-      "auditUrl": "https://zeusai.pro/audit/cerebras.ai"
+      "auditUrl": "https://zeusai.pro/audit/cerebras.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/cerebras.ai.svg"
     },
     {
       "rank": 229,
@@ -2984,7 +3288,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T03:33:43.294Z",
       "certificateUrl": "https://zeusai.pro/cert/clickup.com",
-      "auditUrl": "https://zeusai.pro/audit/clickup.com"
+      "auditUrl": "https://zeusai.pro/audit/clickup.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/clickup.com.svg"
     },
     {
       "rank": 230,
@@ -2997,7 +3302,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T14:20:12.656Z",
       "certificateUrl": "https://zeusai.pro/cert/coolify.io",
-      "auditUrl": "https://zeusai.pro/audit/coolify.io"
+      "auditUrl": "https://zeusai.pro/audit/coolify.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/coolify.io.svg"
     },
     {
       "rank": 231,
@@ -3010,7 +3316,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:20.823Z",
       "certificateUrl": "https://zeusai.pro/cert/crowdstrike.com",
-      "auditUrl": "https://zeusai.pro/audit/crowdstrike.com"
+      "auditUrl": "https://zeusai.pro/audit/crowdstrike.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/crowdstrike.com.svg"
     },
     {
       "rank": 232,
@@ -3023,7 +3330,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:21.840Z",
       "certificateUrl": "https://zeusai.pro/cert/databricks.com",
-      "auditUrl": "https://zeusai.pro/audit/databricks.com"
+      "auditUrl": "https://zeusai.pro/audit/databricks.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/databricks.com.svg"
     },
     {
       "rank": 233,
@@ -3036,7 +3344,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T17:00:31.723Z",
       "certificateUrl": "https://zeusai.pro/cert/deepmind.google",
-      "auditUrl": "https://zeusai.pro/audit/deepmind.google"
+      "auditUrl": "https://zeusai.pro/audit/deepmind.google",
+      "badgeSvgUrl": "https://zeusai.pro/badge/deepmind.google.svg"
     },
     {
       "rank": 234,
@@ -3049,7 +3358,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T22:34:51.206Z",
       "certificateUrl": "https://zeusai.pro/cert/deepseek.com",
-      "auditUrl": "https://zeusai.pro/audit/deepseek.com"
+      "auditUrl": "https://zeusai.pro/audit/deepseek.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/deepseek.com.svg"
     },
     {
       "rank": 235,
@@ -3065,7 +3375,8 @@
       ],
       "scannedAt": "2026-12-11T16:31:08.268Z",
       "certificateUrl": "https://zeusai.pro/cert/figma.com",
-      "auditUrl": "https://zeusai.pro/audit/figma.com"
+      "auditUrl": "https://zeusai.pro/audit/figma.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/figma.com.svg"
     },
     {
       "rank": 236,
@@ -3078,7 +3389,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T13:09:50.784Z",
       "certificateUrl": "https://zeusai.pro/cert/fumadocs.vercel.app",
-      "auditUrl": "https://zeusai.pro/audit/fumadocs.vercel.app"
+      "auditUrl": "https://zeusai.pro/audit/fumadocs.vercel.app",
+      "badgeSvgUrl": "https://zeusai.pro/badge/fumadocs.vercel.app.svg"
     },
     {
       "rank": 237,
@@ -3091,7 +3403,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T19:06:51.117Z",
       "certificateUrl": "https://zeusai.pro/cert/helpscout.com",
-      "auditUrl": "https://zeusai.pro/audit/helpscout.com"
+      "auditUrl": "https://zeusai.pro/audit/helpscout.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/helpscout.com.svg"
     },
     {
       "rank": 238,
@@ -3104,7 +3417,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T09:39:49.278Z",
       "certificateUrl": "https://zeusai.pro/cert/hoppscotch.io",
-      "auditUrl": "https://zeusai.pro/audit/hoppscotch.io"
+      "auditUrl": "https://zeusai.pro/audit/hoppscotch.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/hoppscotch.io.svg"
     },
     {
       "rank": 239,
@@ -3117,7 +3431,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T21:44:00.355Z",
       "certificateUrl": "https://zeusai.pro/cert/hubspot.com",
-      "auditUrl": "https://zeusai.pro/audit/hubspot.com"
+      "auditUrl": "https://zeusai.pro/audit/hubspot.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/hubspot.com.svg"
     },
     {
       "rank": 240,
@@ -3130,7 +3445,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T09:39:48.653Z",
       "certificateUrl": "https://zeusai.pro/cert/insomnia.rest",
-      "auditUrl": "https://zeusai.pro/audit/insomnia.rest"
+      "auditUrl": "https://zeusai.pro/audit/insomnia.rest",
+      "badgeSvgUrl": "https://zeusai.pro/badge/insomnia.rest.svg"
     },
     {
       "rank": 241,
@@ -3143,7 +3459,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T15:45:41.960Z",
       "certificateUrl": "https://zeusai.pro/cert/jina.ai",
-      "auditUrl": "https://zeusai.pro/audit/jina.ai"
+      "auditUrl": "https://zeusai.pro/audit/jina.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/jina.ai.svg"
     },
     {
       "rank": 242,
@@ -3156,7 +3473,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T00:29:32.162Z",
       "certificateUrl": "https://zeusai.pro/cert/langchain.com",
-      "auditUrl": "https://zeusai.pro/audit/langchain.com"
+      "auditUrl": "https://zeusai.pro/audit/langchain.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/langchain.com.svg"
     },
     {
       "rank": 243,
@@ -3169,7 +3487,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T09:09:55.759Z",
       "certificateUrl": "https://zeusai.pro/cert/neovim.io",
-      "auditUrl": "https://zeusai.pro/audit/neovim.io"
+      "auditUrl": "https://zeusai.pro/audit/neovim.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/neovim.io.svg"
     },
     {
       "rank": 244,
@@ -3182,7 +3501,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T11:33:52.602Z",
       "certificateUrl": "https://zeusai.pro/cert/obsidian.md",
-      "auditUrl": "https://zeusai.pro/audit/obsidian.md"
+      "auditUrl": "https://zeusai.pro/audit/obsidian.md",
+      "badgeSvgUrl": "https://zeusai.pro/badge/obsidian.md.svg"
     },
     {
       "rank": 245,
@@ -3195,7 +3515,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T10:09:48.672Z",
       "certificateUrl": "https://zeusai.pro/cert/readme.com",
-      "auditUrl": "https://zeusai.pro/audit/readme.com"
+      "auditUrl": "https://zeusai.pro/audit/readme.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/readme.com.svg"
     },
     {
       "rank": 246,
@@ -3208,7 +3529,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T11:33:53.166Z",
       "certificateUrl": "https://zeusai.pro/cert/roamresearch.com",
-      "auditUrl": "https://zeusai.pro/audit/roamresearch.com"
+      "auditUrl": "https://zeusai.pro/audit/roamresearch.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/roamresearch.com.svg"
     },
     {
       "rank": 247,
@@ -3221,7 +3543,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T09:07:32.492Z",
       "certificateUrl": "https://zeusai.pro/cert/sentry.io",
-      "auditUrl": "https://zeusai.pro/audit/sentry.io"
+      "auditUrl": "https://zeusai.pro/audit/sentry.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/sentry.io.svg"
     },
     {
       "rank": 248,
@@ -3234,7 +3557,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T12:37:34.056Z",
       "certificateUrl": "https://zeusai.pro/cert/split.io",
-      "auditUrl": "https://zeusai.pro/audit/split.io"
+      "auditUrl": "https://zeusai.pro/audit/split.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/split.io.svg"
     },
     {
       "rank": 249,
@@ -3247,7 +3571,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T09:39:52.594Z",
       "certificateUrl": "https://zeusai.pro/cert/swagger.io",
-      "auditUrl": "https://zeusai.pro/audit/swagger.io"
+      "auditUrl": "https://zeusai.pro/audit/swagger.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/swagger.io.svg"
     },
     {
       "rank": 250,
@@ -3260,7 +3585,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T05:02:14.883Z",
       "certificateUrl": "https://zeusai.pro/cert/synthesia.io",
-      "auditUrl": "https://zeusai.pro/audit/synthesia.io"
+      "auditUrl": "https://zeusai.pro/audit/synthesia.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/synthesia.io.svg"
     },
     {
       "rank": 251,
@@ -3277,7 +3603,8 @@
       ],
       "scannedAt": "2026-12-11T04:05:28.763Z",
       "certificateUrl": "https://zeusai.pro/cert/theverge.com",
-      "auditUrl": "https://zeusai.pro/audit/theverge.com"
+      "auditUrl": "https://zeusai.pro/audit/theverge.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/theverge.com.svg"
     },
     {
       "rank": 252,
@@ -3290,7 +3617,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T11:03:53.717Z",
       "certificateUrl": "https://zeusai.pro/cert/ticktick.com",
-      "auditUrl": "https://zeusai.pro/audit/ticktick.com"
+      "auditUrl": "https://zeusai.pro/audit/ticktick.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/ticktick.com.svg"
     },
     {
       "rank": 253,
@@ -3303,7 +3631,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T03:33:47.709Z",
       "certificateUrl": "https://zeusai.pro/cert/trello.com",
-      "auditUrl": "https://zeusai.pro/audit/trello.com"
+      "auditUrl": "https://zeusai.pro/audit/trello.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/trello.com.svg"
     },
     {
       "rank": 254,
@@ -3316,7 +3645,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T14:36:16.581Z",
       "certificateUrl": "https://zeusai.pro/cert/typeform.com",
-      "auditUrl": "https://zeusai.pro/audit/typeform.com"
+      "auditUrl": "https://zeusai.pro/audit/typeform.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/typeform.com.svg"
     },
     {
       "rank": 255,
@@ -3329,7 +3659,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T04:09:52.757Z",
       "certificateUrl": "https://zeusai.pro/cert/astro.build",
-      "auditUrl": "https://zeusai.pro/audit/astro.build"
+      "auditUrl": "https://zeusai.pro/audit/astro.build",
+      "badgeSvgUrl": "https://zeusai.pro/badge/astro.build.svg"
     },
     {
       "rank": 256,
@@ -3342,7 +3673,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T13:09:49.975Z",
       "certificateUrl": "https://zeusai.pro/cert/docusaurus.io",
-      "auditUrl": "https://zeusai.pro/audit/docusaurus.io"
+      "auditUrl": "https://zeusai.pro/audit/docusaurus.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/docusaurus.io.svg"
     },
     {
       "rank": 257,
@@ -3355,7 +3687,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T10:02:18.420Z",
       "certificateUrl": "https://zeusai.pro/cert/flowiseai.com",
-      "auditUrl": "https://zeusai.pro/audit/flowiseai.com"
+      "auditUrl": "https://zeusai.pro/audit/flowiseai.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/flowiseai.com.svg"
     },
     {
       "rank": 258,
@@ -3368,7 +3701,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T10:32:11.815Z",
       "certificateUrl": "https://zeusai.pro/cert/n8n.io",
-      "auditUrl": "https://zeusai.pro/audit/n8n.io"
+      "auditUrl": "https://zeusai.pro/audit/n8n.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/n8n.io.svg"
     },
     {
       "rank": 259,
@@ -3381,7 +3715,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T11:07:31.288Z",
       "certificateUrl": "https://zeusai.pro/cert/posthog.com",
-      "auditUrl": "https://zeusai.pro/audit/posthog.com"
+      "auditUrl": "https://zeusai.pro/audit/posthog.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/posthog.com.svg"
     },
     {
       "rank": 260,
@@ -3394,7 +3729,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T05:39:53.299Z",
       "certificateUrl": "https://zeusai.pro/cert/react.dev",
-      "auditUrl": "https://zeusai.pro/audit/react.dev"
+      "auditUrl": "https://zeusai.pro/audit/react.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/react.dev.svg"
     },
     {
       "rank": 261,
@@ -3407,7 +3743,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T11:07:37.689Z",
       "certificateUrl": "https://zeusai.pro/cert/segment.com",
-      "auditUrl": "https://zeusai.pro/audit/segment.com"
+      "auditUrl": "https://zeusai.pro/audit/segment.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/segment.com.svg"
     },
     {
       "rank": 262,
@@ -3420,7 +3757,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T06:37:34.415Z",
       "certificateUrl": "https://zeusai.pro/cert/sendgrid.com",
-      "auditUrl": "https://zeusai.pro/audit/sendgrid.com"
+      "auditUrl": "https://zeusai.pro/audit/sendgrid.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/sendgrid.com.svg"
     },
     {
       "rank": 263,
@@ -3433,7 +3771,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T06:09:53.243Z",
       "certificateUrl": "https://zeusai.pro/cert/tailwindcss.com",
-      "auditUrl": "https://zeusai.pro/audit/tailwindcss.com"
+      "auditUrl": "https://zeusai.pro/audit/tailwindcss.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/tailwindcss.com.svg"
     },
     {
       "rank": 264,
@@ -3446,7 +3785,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T11:03:47.994Z",
       "certificateUrl": "https://zeusai.pro/cert/wrike.com",
-      "auditUrl": "https://zeusai.pro/audit/wrike.com"
+      "auditUrl": "https://zeusai.pro/audit/wrike.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/wrike.com.svg"
     },
     {
       "rank": 265,
@@ -3459,7 +3799,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T02:35:30.793Z",
       "certificateUrl": "https://zeusai.pro/cert/ycombinator.com",
-      "auditUrl": "https://zeusai.pro/audit/ycombinator.com"
+      "auditUrl": "https://zeusai.pro/audit/ycombinator.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/ycombinator.com.svg"
     },
     {
       "rank": 266,
@@ -3477,7 +3818,8 @@
       ],
       "scannedAt": "2026-12-10T20:54:04.143Z",
       "certificateUrl": "https://zeusai.pro/cert/amazon.com",
-      "auditUrl": "https://zeusai.pro/audit/amazon.com"
+      "auditUrl": "https://zeusai.pro/audit/amazon.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/amazon.com.svg"
     },
     {
       "rank": 267,
@@ -3490,7 +3832,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T08:39:55.180Z",
       "certificateUrl": "https://zeusai.pro/cert/bitbucket.org",
-      "auditUrl": "https://zeusai.pro/audit/bitbucket.org"
+      "auditUrl": "https://zeusai.pro/audit/bitbucket.org",
+      "badgeSvgUrl": "https://zeusai.pro/badge/bitbucket.org.svg"
     },
     {
       "rank": 268,
@@ -3503,7 +3846,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T09:32:21.730Z",
       "certificateUrl": "https://zeusai.pro/cert/bland.ai",
-      "auditUrl": "https://zeusai.pro/audit/bland.ai"
+      "auditUrl": "https://zeusai.pro/audit/bland.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/bland.ai.svg"
     },
     {
       "rank": 269,
@@ -3516,7 +3860,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T13:37:32.633Z",
       "certificateUrl": "https://zeusai.pro/cert/bunny.net",
-      "auditUrl": "https://zeusai.pro/audit/bunny.net"
+      "auditUrl": "https://zeusai.pro/audit/bunny.net",
+      "badgeSvgUrl": "https://zeusai.pro/badge/bunny.net.svg"
     },
     {
       "rank": 270,
@@ -3529,7 +3874,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:28.293Z",
       "certificateUrl": "https://zeusai.pro/cert/deel.com",
-      "auditUrl": "https://zeusai.pro/audit/deel.com"
+      "auditUrl": "https://zeusai.pro/audit/deel.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/deel.com.svg"
     },
     {
       "rank": 271,
@@ -3542,7 +3888,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T18:06:53.357Z",
       "certificateUrl": "https://zeusai.pro/cert/intercom.com",
-      "auditUrl": "https://zeusai.pro/audit/intercom.com"
+      "auditUrl": "https://zeusai.pro/audit/intercom.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/intercom.com.svg"
     },
     {
       "rank": 272,
@@ -3555,7 +3902,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T14:15:36.778Z",
       "certificateUrl": "https://zeusai.pro/cert/lovable.dev",
-      "auditUrl": "https://zeusai.pro/audit/lovable.dev"
+      "auditUrl": "https://zeusai.pro/audit/lovable.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/lovable.dev.svg"
     },
     {
       "rank": 273,
@@ -3568,7 +3916,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T04:37:30.935Z",
       "certificateUrl": "https://zeusai.pro/cert/pocketbase.io",
-      "auditUrl": "https://zeusai.pro/audit/pocketbase.io"
+      "auditUrl": "https://zeusai.pro/audit/pocketbase.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/pocketbase.io.svg"
     },
     {
       "rank": 274,
@@ -3581,7 +3930,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T08:07:30.926Z",
       "certificateUrl": "https://zeusai.pro/cert/pusher.com",
-      "auditUrl": "https://zeusai.pro/audit/pusher.com"
+      "auditUrl": "https://zeusai.pro/audit/pusher.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/pusher.com.svg"
     },
     {
       "rank": 275,
@@ -3594,7 +3944,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T22:34:53.839Z",
       "certificateUrl": "https://zeusai.pro/cert/runwayml.com",
-      "auditUrl": "https://zeusai.pro/audit/runwayml.com"
+      "auditUrl": "https://zeusai.pro/audit/runwayml.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/runwayml.com.svg"
     },
     {
       "rank": 276,
@@ -3607,7 +3958,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T04:39:47.513Z",
       "certificateUrl": "https://zeusai.pro/cert/svelte.dev",
-      "auditUrl": "https://zeusai.pro/audit/svelte.dev"
+      "auditUrl": "https://zeusai.pro/audit/svelte.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/svelte.dev.svg"
     },
     {
       "rank": 277,
@@ -3620,7 +3972,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T04:09:51.030Z",
       "certificateUrl": "https://zeusai.pro/cert/typescriptlang.org",
-      "auditUrl": "https://zeusai.pro/audit/typescriptlang.org"
+      "auditUrl": "https://zeusai.pro/audit/typescriptlang.org",
+      "badgeSvgUrl": "https://zeusai.pro/badge/typescriptlang.org.svg"
     },
     {
       "rank": 278,
@@ -3633,7 +3986,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T17:30:34.308Z",
       "certificateUrl": "https://zeusai.pro/cert/x.ai",
-      "auditUrl": "https://zeusai.pro/audit/x.ai"
+      "auditUrl": "https://zeusai.pro/audit/x.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/x.ai.svg"
     },
     {
       "rank": 279,
@@ -3646,7 +4000,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T13:07:32.610Z",
       "certificateUrl": "https://zeusai.pro/cert/akamai.com",
-      "auditUrl": "https://zeusai.pro/audit/akamai.com"
+      "auditUrl": "https://zeusai.pro/audit/akamai.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/akamai.com.svg"
     },
     {
       "rank": 280,
@@ -3659,7 +4014,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T23:29:25.232Z",
       "certificateUrl": "https://zeusai.pro/cert/character.ai",
-      "auditUrl": "https://zeusai.pro/audit/character.ai"
+      "auditUrl": "https://zeusai.pro/audit/character.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/character.ai.svg"
     },
     {
       "rank": 281,
@@ -3672,7 +4028,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T01:33:04.421Z",
       "certificateUrl": "https://zeusai.pro/cert/coinbase.com",
-      "auditUrl": "https://zeusai.pro/audit/coinbase.com"
+      "auditUrl": "https://zeusai.pro/audit/coinbase.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/coinbase.com.svg"
     },
     {
       "rank": 282,
@@ -3685,7 +4042,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T02:03:01.268Z",
       "certificateUrl": "https://zeusai.pro/cert/coingecko.com",
-      "auditUrl": "https://zeusai.pro/audit/coingecko.com"
+      "auditUrl": "https://zeusai.pro/audit/coingecko.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/coingecko.com.svg"
     },
     {
       "rank": 283,
@@ -3698,7 +4056,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T18:36:50.240Z",
       "certificateUrl": "https://zeusai.pro/cert/freshworks.com",
-      "auditUrl": "https://zeusai.pro/audit/freshworks.com"
+      "auditUrl": "https://zeusai.pro/audit/freshworks.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/freshworks.com.svg"
     },
     {
       "rank": 284,
@@ -3711,7 +4070,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T20:53:15.896Z",
       "certificateUrl": "https://zeusai.pro/cert/news.ycombinator.com",
-      "auditUrl": "https://zeusai.pro/audit/news.ycombinator.com"
+      "auditUrl": "https://zeusai.pro/audit/news.ycombinator.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/news.ycombinator.com.svg"
     },
     {
       "rank": 285,
@@ -3724,7 +4084,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T15:26:08.735Z",
       "certificateUrl": "https://zeusai.pro/cert/perplexity.ai",
-      "auditUrl": "https://zeusai.pro/audit/perplexity.ai"
+      "auditUrl": "https://zeusai.pro/audit/perplexity.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/perplexity.ai.svg"
     },
     {
       "rank": 286,
@@ -3737,7 +4098,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T06:39:53.986Z",
       "certificateUrl": "https://zeusai.pro/cert/playwright.dev",
-      "auditUrl": "https://zeusai.pro/audit/playwright.dev"
+      "auditUrl": "https://zeusai.pro/audit/playwright.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/playwright.dev.svg"
     },
     {
       "rank": 287,
@@ -3750,7 +4112,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T03:35:31.367Z",
       "certificateUrl": "https://zeusai.pro/cert/producthunt.com",
-      "auditUrl": "https://zeusai.pro/audit/producthunt.com"
+      "auditUrl": "https://zeusai.pro/audit/producthunt.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/producthunt.com.svg"
     },
     {
       "rank": 288,
@@ -3763,7 +4126,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T13:39:49.275Z",
       "certificateUrl": "https://zeusai.pro/cert/wix.com",
-      "auditUrl": "https://zeusai.pro/audit/wix.com"
+      "auditUrl": "https://zeusai.pro/audit/wix.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/wix.com.svg"
     },
     {
       "rank": 289,
@@ -3776,7 +4140,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T10:02:16.295Z",
       "certificateUrl": "https://zeusai.pro/cert/autogen.dev",
-      "auditUrl": "https://zeusai.pro/audit/autogen.dev"
+      "auditUrl": "https://zeusai.pro/audit/autogen.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/autogen.dev.svg"
     },
     {
       "rank": 290,
@@ -3792,7 +4157,8 @@
       ],
       "scannedAt": "2026-12-10T18:32:59.569Z",
       "certificateUrl": "https://zeusai.pro/cert/canva.com",
-      "auditUrl": "https://zeusai.pro/audit/canva.com"
+      "auditUrl": "https://zeusai.pro/audit/canva.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/canva.com.svg"
     },
     {
       "rank": 291,
@@ -3805,7 +4171,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T04:07:28.978Z",
       "certificateUrl": "https://zeusai.pro/cert/drizzle.team",
-      "auditUrl": "https://zeusai.pro/audit/drizzle.team"
+      "auditUrl": "https://zeusai.pro/audit/drizzle.team",
+      "badgeSvgUrl": "https://zeusai.pro/badge/drizzle.team.svg"
     },
     {
       "rank": 292,
@@ -3818,7 +4185,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T09:07:30.768Z",
       "certificateUrl": "https://zeusai.pro/cert/partykit.io",
-      "auditUrl": "https://zeusai.pro/audit/partykit.io"
+      "auditUrl": "https://zeusai.pro/audit/partykit.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/partykit.io.svg"
     },
     {
       "rank": 293,
@@ -3831,7 +4199,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T20:33:01.490Z",
       "certificateUrl": "https://zeusai.pro/cert/paypal.com",
-      "auditUrl": "https://zeusai.pro/audit/paypal.com"
+      "auditUrl": "https://zeusai.pro/audit/paypal.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/paypal.com.svg"
     },
     {
       "rank": 294,
@@ -3844,7 +4213,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T23:29:26.124Z",
       "certificateUrl": "https://zeusai.pro/cert/poe.com",
-      "auditUrl": "https://zeusai.pro/audit/poe.com"
+      "auditUrl": "https://zeusai.pro/audit/poe.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/poe.com.svg"
     },
     {
       "rank": 295,
@@ -3857,7 +4227,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-12T03:32:13.911Z",
       "certificateUrl": "https://zeusai.pro/cert/adept.ai",
-      "auditUrl": "https://zeusai.pro/audit/adept.ai"
+      "auditUrl": "https://zeusai.pro/audit/adept.ai",
+      "badgeSvgUrl": "https://zeusai.pro/badge/adept.ai.svg"
     },
     {
       "rank": 296,
@@ -3870,7 +4241,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T20:53:27.659Z",
       "certificateUrl": "https://zeusai.pro/cert/cnn.com",
-      "auditUrl": "https://zeusai.pro/audit/cnn.com"
+      "auditUrl": "https://zeusai.pro/audit/cnn.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/cnn.com.svg"
     },
     {
       "rank": 297,
@@ -3883,7 +4255,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T04:02:38.559Z",
       "certificateUrl": "https://zeusai.pro/cert/convertkit.com",
-      "auditUrl": "https://zeusai.pro/audit/convertkit.com"
+      "auditUrl": "https://zeusai.pro/audit/convertkit.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/convertkit.com.svg"
     },
     {
       "rank": 298,
@@ -3896,7 +4269,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T21:02:57.759Z",
       "certificateUrl": "https://zeusai.pro/cert/etsy.com",
-      "auditUrl": "https://zeusai.pro/audit/etsy.com"
+      "auditUrl": "https://zeusai.pro/audit/etsy.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/etsy.com.svg"
     },
     {
       "rank": 299,
@@ -3909,7 +4283,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-15T14:51:42.886Z",
       "certificateUrl": "https://zeusai.pro/cert/example.com",
-      "auditUrl": "https://zeusai.pro/audit/example.com"
+      "auditUrl": "https://zeusai.pro/audit/example.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/example.com.svg"
     },
     {
       "rank": 300,
@@ -3922,7 +4297,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T01:02:58.192Z",
       "certificateUrl": "https://zeusai.pro/cert/hashicorp.com",
-      "auditUrl": "https://zeusai.pro/audit/hashicorp.com"
+      "auditUrl": "https://zeusai.pro/audit/hashicorp.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/hashicorp.com.svg"
     },
     {
       "rank": 301,
@@ -3935,7 +4311,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T22:34:54.446Z",
       "certificateUrl": "https://zeusai.pro/cert/midjourney.com",
-      "auditUrl": "https://zeusai.pro/audit/midjourney.com"
+      "auditUrl": "https://zeusai.pro/audit/midjourney.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/midjourney.com.svg"
     },
     {
       "rank": 302,
@@ -3953,7 +4330,8 @@
       ],
       "scannedAt": "2026-12-10T20:53:43.117Z",
       "certificateUrl": "https://zeusai.pro/cert/nytimes.com",
-      "auditUrl": "https://zeusai.pro/audit/nytimes.com"
+      "auditUrl": "https://zeusai.pro/audit/nytimes.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/nytimes.com.svg"
     },
     {
       "rank": 303,
@@ -3966,7 +4344,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T23:59:24.652Z",
       "certificateUrl": "https://zeusai.pro/cert/phind.com",
-      "auditUrl": "https://zeusai.pro/audit/phind.com"
+      "auditUrl": "https://zeusai.pro/audit/phind.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/phind.com.svg"
     },
     {
       "rank": 304,
@@ -3979,7 +4358,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:27.515Z",
       "certificateUrl": "https://zeusai.pro/cert/revolut.com",
-      "auditUrl": "https://zeusai.pro/audit/revolut.com"
+      "auditUrl": "https://zeusai.pro/audit/revolut.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/revolut.com.svg"
     },
     {
       "rank": 305,
@@ -3992,7 +4372,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:21.241Z",
       "certificateUrl": "https://zeusai.pro/cert/sentinelone.com",
-      "auditUrl": "https://zeusai.pro/audit/sentinelone.com"
+      "auditUrl": "https://zeusai.pro/audit/sentinelone.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/sentinelone.com.svg"
     },
     {
       "rank": 306,
@@ -4005,7 +4386,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-10T22:32:59.145Z",
       "certificateUrl": "https://zeusai.pro/cert/snowflake.com",
-      "auditUrl": "https://zeusai.pro/audit/snowflake.com"
+      "auditUrl": "https://zeusai.pro/audit/snowflake.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/snowflake.com.svg"
     },
     {
       "rank": 307,
@@ -4018,7 +4400,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T03:35:29.763Z",
       "certificateUrl": "https://zeusai.pro/cert/stackoverflow.com",
-      "auditUrl": "https://zeusai.pro/audit/stackoverflow.com"
+      "auditUrl": "https://zeusai.pro/audit/stackoverflow.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/stackoverflow.com.svg"
     },
     {
       "rank": 308,
@@ -4031,7 +4414,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T13:37:36.558Z",
       "certificateUrl": "https://zeusai.pro/cert/vultr.com",
-      "auditUrl": "https://zeusai.pro/audit/vultr.com"
+      "auditUrl": "https://zeusai.pro/audit/vultr.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/vultr.com.svg"
     },
     {
       "rank": 309,
@@ -4044,7 +4428,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-11T02:39:03.188Z",
       "certificateUrl": "https://zeusai.pro/cert/38.242.241.144",
-      "auditUrl": "https://zeusai.pro/audit/38.242.241.144"
+      "auditUrl": "https://zeusai.pro/audit/38.242.241.144",
+      "badgeSvgUrl": "https://zeusai.pro/badge/38.242.241.144.svg"
     },
     {
       "rank": 310,
@@ -4057,7 +4442,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-14T14:09:48.378Z",
       "certificateUrl": "https://zeusai.pro/cert/contentful.com",
-      "auditUrl": "https://zeusai.pro/audit/contentful.com"
+      "auditUrl": "https://zeusai.pro/audit/contentful.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/contentful.com.svg"
     },
     {
       "rank": 311,
@@ -4072,7 +4458,8 @@
       ],
       "scannedAt": "2026-12-10T21:03:06.723Z",
       "certificateUrl": "https://zeusai.pro/cert/ebay.com",
-      "auditUrl": "https://zeusai.pro/audit/ebay.com"
+      "auditUrl": "https://zeusai.pro/audit/ebay.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/ebay.com.svg"
     },
     {
       "rank": 312,
@@ -4085,7 +4472,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-13T14:20:10.493Z",
       "certificateUrl": "https://zeusai.pro/cert/scaleway.com",
-      "auditUrl": "https://zeusai.pro/audit/scaleway.com"
+      "auditUrl": "https://zeusai.pro/audit/scaleway.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/scaleway.com.svg"
     },
     {
       "rank": 313,
@@ -4098,7 +4486,8 @@
       "aiBotsBlocked": [],
       "scannedAt": "2026-12-16T12:34:22.012Z",
       "certificateUrl": "https://zeusai.pro/cert/solana.com",
-      "auditUrl": "https://zeusai.pro/audit/solana.com"
+      "auditUrl": "https://zeusai.pro/audit/solana.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/solana.com.svg"
     }
   ]
 }

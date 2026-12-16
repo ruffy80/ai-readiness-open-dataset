@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI-Readiness Open Dataset (CC-BY-4.0) · ZeusAI Mirror</title>
+    <link>https://ruffy80.github.io/ai-readiness-open-dataset/</link>
+    <atom:link href="https://ruffy80.github.io/ai-readiness-open-dataset/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Daily open-data benchmark of global websites for ChatGPT Search, Perplexity, Claude &amp; Google AI Overviews. Source: https://zeusai.pro/research/state-of-ai-search</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 16 Dec 2026 14:00:29 GMT</lastBuildDate>
+    <item>
+      <title>State of AI-Search Readiness 2026 Snapshot (313 Live Domains · Mean 77/100)</title>
+      <link>https://zeusai.pro/research/state-of-ai-search</link>
+      <guid isPermaLink="true">https://zeusai.pro/research/state-of-ai-search</guid>
+      <description>CC-BY-4.0 empirical dataset covering 313 live websites: 68% publish /llms.txt, 117 brands reach Platinum (90-100/100).</description>
+      <pubDate>Wed, 16 Dec 2026 14:00:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>AI Labs &amp; Foundation Models AI-Readiness Benchmark (86 Sites · Avg 81.1/100)</title>
+      <link>https://zeusai.pro/index/category/ai</link>
+      <guid isPermaLink="true">https://zeusai.pro/index/category/ai</guid>
+      <description>74% publish /llms.txt across 86 audited AI Labs &amp; Foundation Models domains.</description>
+      <pubDate>Wed, 16 Dec 2026 14:00:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>B2B SaaS &amp; Productivity Platforms AI-Readiness Benchmark (73 Sites · Avg 79.7/100)</title>
+      <link>https://zeusai.pro/index/category/saas</link>
+      <guid isPermaLink="true">https://zeusai.pro/index/category/saas</guid>
+      <description>68% publish /llms.txt across 73 audited B2B SaaS &amp; Productivity Platforms domains.</description>
+      <pubDate>Wed, 16 Dec 2026 14:00:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>Developer Tools &amp; Cloud Infrastructure AI-Readiness Benchmark (102 Sites · Avg 78.7/100)</title>
+      <link>https://zeusai.pro/index/category/devtools</link>
+      <guid isPermaLink="true">https://zeusai.pro/index/category/devtools</guid>
+      <description>72% publish /llms.txt across 102 audited Developer Tools &amp; Cloud Infrastructure domains.</description>
+      <pubDate>Wed, 16 Dec 2026 14:00:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>Enterprise Software &amp; Cloud AI-Readiness Benchmark (16 Sites · Avg 72.4/100)</title>
+      <link>https://zeusai.pro/index/category/enterprise</link>
+      <guid isPermaLink="true">https://zeusai.pro/index/category/enterprise</guid>
+      <description>75% publish /llms.txt across 16 audited Enterprise Software &amp; Cloud domains.</description>
+      <pubDate>Wed, 16 Dec 2026 14:00:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>Crypto, Web3 &amp; Hardware Wallets AI-Readiness Benchmark (9 Sites · Avg 72.3/100)</title>
+      <link>https://zeusai.pro/index/category/crypto</link>
+      <guid isPermaLink="true">https://zeusai.pro/index/category/crypto</guid>
+      <description>56% publish /llms.txt across 9 audited Crypto, Web3 &amp; Hardware Wallets domains.</description>
+      <pubDate>Wed, 16 Dec 2026 14:00:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>E-Commerce &amp; Payments Platforms AI-Readiness Benchmark (14 Sites · Avg 60.6/100)</title>
+      <link>https://zeusai.pro/index/category/commerce</link>
+      <guid isPermaLink="true">https://zeusai.pro/index/category/commerce</guid>
+      <description>50% publish /llms.txt across 14 audited E-Commerce &amp; Payments Platforms domains.</description>
+      <pubDate>Wed, 16 Dec 2026 14:00:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>Media, News &amp; Publishers AI-Readiness Benchmark (8 Sites · Avg 49/100)</title>
+      <link>https://zeusai.pro/index/category/media</link>
+      <guid isPermaLink="true">https://zeusai.pro/index/category/media</guid>
+      <description>13% publish /llms.txt across 8 audited Media, News &amp; Publishers domains.</description>
+      <pubDate>Wed, 16 Dec 2026 14:00:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>Community, Open-Source &amp; Audited Sites AI-Readiness Benchmark (5 Sites · Avg 48.4/100)</title>
+      <link>https://zeusai.pro/index/category/community</link>
+      <guid isPermaLink="true">https://zeusai.pro/index/category/community</guid>
+      <description>20% publish /llms.txt across 5 audited Community, Open-Source &amp; Audited Sites domains.</description>
+      <pubDate>Wed, 16 Dec 2026 14:00:29 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

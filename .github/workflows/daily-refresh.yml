@@ -1,10 +1,13 @@
-name: Daily Live AI-Readiness Dataset Refresh
+name: Daily Open Dataset & RSS Mirror Refresh
+
 on:
   schedule:
-    - cron: '0 6 * * *'
+    - cron: '17 6 * * *'
   workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -13,36 +16,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Pull latest live AI-Readiness benchmark from zeusai.pro
+      - name: Refresh live CC-BY-4.0 dataset & feed.xml from zeusai.pro
+        run: node scripts/refresh.mjs
+      - name: Commit & push if changed
         run: |
-          node -e '
-          const fs = require("fs");
-          (async () => {
-            const res = await fetch("https://zeusai.pro/api/aiwi/index?limit=500");
-            if (!res.ok) process.exit(0);
-            const d = await res.json();
-            const scanned = (d.entries || []).filter(e => e.status === "scanned").sort((a,b) => (b.score - a.score) || a.host.localeCompare(b.host));
-            if (scanned.length < 50) process.exit(0);
-            fs.writeFileSync("data/ai-readiness-index.json", JSON.stringify({
-              license: "CC-BY-4.0",
-              attribution: "ZeusAI Global AI-Readiness World Index (https://zeusai.pro/research/state-of-ai-search)",
-              generatedAt: new Date().toISOString(),
-              totalScanned: scanned.length,
-              entries: scanned.map((e, i) => ({
-                rank: i + 1, host: e.host, category: e.category || "community",
-                score: e.score, passedCount: e.passedCount, checksTotal: e.checksTotal || 12,
-                hasLlmsTxt: Boolean(e.hasLlmsTxt), aiBotsBlocked: e.aiBotsBlocked || [],
-                scannedAt: e.scannedAt, certificateUrl: "https://zeusai.pro/cert/" + encodeURIComponent(e.host)
-              }))
-            }, null, 2));
-            const csv = ["rank,host,category,score,passed,total,has_llms_txt,ai_bots_blocked,scanned_at,certificate_url"];
-            scanned.forEach((e, i) => csv.push([i+1, e.host, e.category||"community", e.score, e.passedCount||0, e.checksTotal||12, Boolean(e.hasLlmsTxt), "\""+(e.aiBotsBlocked||[]).join(";")+"\"", e.scannedAt||"", "https://zeusai.pro/cert/"+encodeURIComponent(e.host)].join(",")));
-            fs.writeFileSync("data/ai-readiness-index.csv", csv.join("\n") + "\n");
-          })();
-          '
-      - name: Commit updated dataset if changed
-        run: |
-          git config user.name "zeusai-bot"
+          git config user.name "zeusai-dataset-bot"
           git config user.email "bot@zeusai.pro"
-          git add data/
-          git diff --cached --quiet || (git commit -m "data: daily live AI-Readiness benchmark refresh" && git push)
+          git add data/ai-readiness-index.json data/ai-readiness-index.csv feed.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): daily CC-BY-4.0 benchmark & RSS feed sync"
+            git push
+          else
+            echo "No changes to commit"
+          fi
