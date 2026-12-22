@@ -4,14 +4,14 @@
   "license": "CC-BY-4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "ZeusAI State of AI-Search Readiness 2026 (https://zeusai.pro/research/state-of-ai-search)",
-  "generatedAt": "2026-12-21T05:56:23.418Z",
+  "generatedAt": "2026-12-22T07:00:10.199Z",
   "summary": {
-    "totalScanned": 451,
-    "globalAvgScore": 73.9,
-    "publishingLlmsTxt": 277,
-    "publishingLlmsTxtPct": 61,
+    "totalScanned": 477,
+    "globalAvgScore": 74.6,
+    "publishingLlmsTxt": 296,
+    "publishingLlmsTxtPct": 62,
     "blockingAiCrawlers": 20,
-    "platinumBrandsCount": 149
+    "platinumBrandsCount": 162
   },
   "industries": [
     {
@@ -39,6 +39,14 @@
       "blockedCount": 3
     },
     {
+      "slug": "enterprise",
+      "name": "Enterprise Software & Cloud",
+      "count": 61,
+      "avgScore": 76.1,
+      "llmsPct": 66,
+      "blockedCount": 0
+    },
+    {
       "slug": "crypto",
       "name": "Crypto, Web3 & Hardware Wallets",
       "count": 9,
@@ -47,18 +55,10 @@
       "blockedCount": 0
     },
     {
-      "slug": "enterprise",
-      "name": "Enterprise Software & Cloud",
-      "count": 37,
-      "avgScore": 71.4,
-      "llmsPct": 59,
-      "blockedCount": 0
-    },
-    {
       "slug": "community",
       "name": "Community, Open-Source & Audited Sites",
-      "count": 45,
-      "avgScore": 70.8,
+      "count": 47,
+      "avgScore": 71.7,
       "llmsPct": 40,
       "blockedCount": 3
     },
@@ -66,7 +66,7 @@
       "slug": "commerce",
       "name": "E-Commerce & Payments Platforms",
       "count": 67,
-      "avgScore": 57.8,
+      "avgScore": 58.5,
       "llmsPct": 46,
       "blockedCount": 10
     },
@@ -418,6 +418,20 @@
     },
     {
       "rank": 25,
+      "host": "dynatrace.com",
+      "category": "enterprise",
+      "score": 100,
+      "passedCount": 12,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T00:05:54.900Z",
+      "certificateUrl": "https://zeusai.pro/cert/dynatrace.com",
+      "auditUrl": "https://zeusai.pro/audit/dynatrace.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/dynatrace.com.svg"
+    },
+    {
+      "rank": 26,
       "host": "e2b.dev",
       "category": "ai",
       "score": 100,
@@ -431,7 +445,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/e2b.dev.svg"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "host": "elevenlabs.io",
       "category": "ai",
       "score": 100,
@@ -445,7 +459,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/elevenlabs.io.svg"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "host": "ethereum.org",
       "category": "crypto",
       "score": 100,
@@ -459,7 +473,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/ethereum.org.svg"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "host": "exa.ai",
       "category": "ai",
       "score": 100,
@@ -473,7 +487,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/exa.ai.svg"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "host": "fastspring.com",
       "category": "commerce",
       "score": 100,
@@ -487,7 +501,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/fastspring.com.svg"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "host": "firecrawl.dev",
       "category": "ai",
       "score": 100,
@@ -501,7 +515,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/firecrawl.dev.svg"
     },
     {
-      "rank": 31,
+      "rank": 32,
       "host": "fireworks.ai",
       "category": "ai",
       "score": 100,
@@ -515,7 +529,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/fireworks.ai.svg"
     },
     {
-      "rank": 32,
+      "rank": 33,
       "host": "frase.io",
       "category": "saas",
       "score": 100,
@@ -529,7 +543,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/frase.io.svg"
     },
     {
-      "rank": 33,
+      "rank": 34,
       "host": "gainsight.com",
       "category": "saas",
       "score": 100,
@@ -543,7 +557,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/gainsight.com.svg"
     },
     {
-      "rank": 34,
+      "rank": 35,
       "host": "grafana.com",
       "category": "enterprise",
       "score": 100,
@@ -557,7 +571,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/grafana.com.svg"
     },
     {
-      "rank": 35,
+      "rank": 36,
+      "host": "jfrog.com",
+      "category": "enterprise",
+      "score": 100,
+      "passedCount": 12,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T04:00:09.570Z",
+      "certificateUrl": "https://zeusai.pro/cert/jfrog.com",
+      "auditUrl": "https://zeusai.pro/audit/jfrog.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/jfrog.com.svg"
+    },
+    {
+      "rank": 37,
       "host": "knock.app",
       "category": "devtools",
       "score": 100,
@@ -571,7 +599,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/knock.app.svg"
     },
     {
-      "rank": 36,
+      "rank": 38,
       "host": "ledger.com",
       "category": "crypto",
       "score": 100,
@@ -585,7 +613,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/ledger.com.svg"
     },
     {
-      "rank": 37,
+      "rank": 39,
       "host": "lucentdigital.co.uk",
       "category": "community",
       "score": 100,
@@ -599,7 +627,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/lucentdigital.co.uk.svg"
     },
     {
-      "rank": 38,
+      "rank": 40,
       "host": "luma.ai",
       "category": "ai",
       "score": 100,
@@ -613,7 +641,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/luma.ai.svg"
     },
     {
-      "rank": 39,
+      "rank": 41,
       "host": "mintlify.com",
       "category": "devtools",
       "score": 100,
@@ -627,7 +655,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/mintlify.com.svg"
     },
     {
-      "rank": 40,
+      "rank": 42,
       "host": "mistral.ai",
       "category": "ai",
       "score": 100,
@@ -641,7 +669,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/mistral.ai.svg"
     },
     {
-      "rank": 41,
+      "rank": 43,
       "host": "modal.com",
       "category": "ai",
       "score": 100,
@@ -655,7 +683,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/modal.com.svg"
     },
     {
-      "rank": 42,
+      "rank": 44,
       "host": "nextjs.org",
       "category": "devtools",
       "score": 100,
@@ -669,7 +697,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/nextjs.org.svg"
     },
     {
-      "rank": 43,
+      "rank": 45,
       "host": "openrouter.ai",
       "category": "ai",
       "score": 100,
@@ -683,7 +711,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/openrouter.ai.svg"
     },
     {
-      "rank": 44,
+      "rank": 46,
       "host": "pika.art",
       "category": "ai",
       "score": 100,
@@ -697,7 +725,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/pika.art.svg"
     },
     {
-      "rank": 45,
+      "rank": 47,
+      "host": "pingidentity.com",
+      "category": "enterprise",
+      "score": 100,
+      "passedCount": 12,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T07:00:10.199Z",
+      "certificateUrl": "https://zeusai.pro/cert/pingidentity.com",
+      "auditUrl": "https://zeusai.pro/audit/pingidentity.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/pingidentity.com.svg"
+    },
+    {
+      "rank": 48,
       "host": "plain.com",
       "category": "saas",
       "score": 100,
@@ -711,7 +753,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/plain.com.svg"
     },
     {
-      "rank": 46,
+      "rank": 49,
       "host": "postman.com",
       "category": "devtools",
       "score": 100,
@@ -725,7 +767,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/postman.com.svg"
     },
     {
-      "rank": 47,
+      "rank": 50,
       "host": "prisma.io",
       "category": "devtools",
       "score": 100,
@@ -739,7 +781,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/prisma.io.svg"
     },
     {
-      "rank": 48,
+      "rank": 51,
       "host": "prismic.io",
       "category": "saas",
       "score": 100,
@@ -753,7 +795,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/prismic.io.svg"
     },
     {
-      "rank": 49,
+      "rank": 52,
+      "host": "pulumi.com",
+      "category": "enterprise",
+      "score": 100,
+      "passedCount": 12,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T06:00:05.539Z",
+      "certificateUrl": "https://zeusai.pro/cert/pulumi.com",
+      "auditUrl": "https://zeusai.pro/audit/pulumi.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/pulumi.com.svg"
+    },
+    {
+      "rank": 53,
       "host": "recurly.com",
       "category": "commerce",
       "score": 100,
@@ -767,7 +823,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/recurly.com.svg"
     },
     {
-      "rank": 50,
+      "rank": 54,
       "host": "relevanceai.com",
       "category": "ai",
       "score": 100,
@@ -781,7 +837,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/relevanceai.com.svg"
     },
     {
-      "rank": 51,
+      "rank": 55,
       "host": "resend.com",
       "category": "devtools",
       "score": 100,
@@ -795,7 +851,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/resend.com.svg"
     },
     {
-      "rank": 52,
+      "rank": 56,
       "host": "sandbanksdigital.com",
       "category": "community",
       "score": 100,
@@ -809,7 +865,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/sandbanksdigital.com.svg"
     },
     {
-      "rank": 53,
+      "rank": 57,
       "host": "sanity.io",
       "category": "saas",
       "score": 100,
@@ -823,7 +879,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/sanity.io.svg"
     },
     {
-      "rank": 54,
+      "rank": 58,
       "host": "semrush.com",
       "category": "saas",
       "score": 100,
@@ -837,7 +893,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/semrush.com.svg"
     },
     {
-      "rank": 55,
+      "rank": 59,
       "host": "seosyrup.co.uk",
       "category": "community",
       "score": 100,
@@ -851,7 +907,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/seosyrup.co.uk.svg"
     },
     {
-      "rank": 56,
+      "rank": 60,
       "host": "supabase.com",
       "category": "devtools",
       "score": 100,
@@ -865,7 +921,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/supabase.com.svg"
     },
     {
-      "rank": 57,
+      "rank": 61,
       "host": "tally.so",
       "category": "saas",
       "score": 100,
@@ -879,7 +935,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/tally.so.svg"
     },
     {
-      "rank": 58,
+      "rank": 62,
       "host": "thinkific.com",
       "category": "commerce",
       "score": 100,
@@ -893,7 +949,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/thinkific.com.svg"
     },
     {
-      "rank": 59,
+      "rank": 63,
       "host": "trezor.io",
       "category": "crypto",
       "score": 100,
@@ -907,7 +963,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/trezor.io.svg"
     },
     {
-      "rank": 60,
+      "rank": 64,
       "host": "turso.tech",
       "category": "devtools",
       "score": 100,
@@ -921,7 +977,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/turso.tech.svg"
     },
     {
-      "rank": 61,
+      "rank": 65,
       "host": "umami.is",
       "category": "devtools",
       "score": 100,
@@ -935,7 +991,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/umami.is.svg"
     },
     {
-      "rank": 62,
+      "rank": 66,
       "host": "unstructured.io",
       "category": "ai",
       "score": 100,
@@ -949,7 +1005,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/unstructured.io.svg"
     },
     {
-      "rank": 63,
+      "rank": 67,
       "host": "upstash.com",
       "category": "devtools",
       "score": 100,
@@ -963,7 +1019,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/upstash.com.svg"
     },
     {
-      "rank": 64,
+      "rank": 68,
       "host": "vercel.com",
       "category": "devtools",
       "score": 100,
@@ -977,7 +1033,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/vercel.com.svg"
     },
     {
-      "rank": 65,
+      "rank": 69,
       "host": "warp.dev",
       "category": "devtools",
       "score": 100,
@@ -991,7 +1047,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/warp.dev.svg"
     },
     {
-      "rank": 66,
+      "rank": 70,
       "host": "webelev8.co.uk",
       "category": "community",
       "score": 100,
@@ -1005,7 +1061,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/webelev8.co.uk.svg"
     },
     {
-      "rank": 67,
+      "rank": 71,
       "host": "woocommerce.com",
       "category": "commerce",
       "score": 100,
@@ -1019,7 +1075,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/woocommerce.com.svg"
     },
     {
-      "rank": 68,
+      "rank": 72,
       "host": "wordpress.org",
       "category": "saas",
       "score": 100,
@@ -1033,7 +1089,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/wordpress.org.svg"
     },
     {
-      "rank": 69,
+      "rank": 73,
+      "host": "www.zeusai.pro",
+      "category": "community",
+      "score": 100,
+      "passedCount": 12,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-21T18:42:02.827Z",
+      "certificateUrl": "https://zeusai.pro/cert/www.zeusai.pro",
+      "auditUrl": "https://zeusai.pro/audit/www.zeusai.pro",
+      "badgeSvgUrl": "https://zeusai.pro/badge/www.zeusai.pro.svg"
+    },
+    {
+      "rank": 74,
       "host": "zapier.com",
       "category": "ai",
       "score": 100,
@@ -1047,7 +1117,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/zapier.com.svg"
     },
     {
-      "rank": 70,
+      "rank": 75,
       "host": "zeusai.pro",
       "category": "ai",
       "score": 100,
@@ -1055,13 +1125,13 @@
       "checksTotal": 12,
       "hasLlmsTxt": true,
       "aiBotsBlocked": [],
-      "scannedAt": "2026-12-19T19:54:03.332Z",
+      "scannedAt": "2026-12-21T23:07:28.831Z",
       "certificateUrl": "https://zeusai.pro/cert/zeusai.pro",
       "auditUrl": "https://zeusai.pro/audit/zeusai.pro",
       "badgeSvgUrl": "https://zeusai.pro/badge/zeusai.pro.svg"
     },
     {
-      "rank": 71,
+      "rank": 76,
       "host": "1418.co.uk",
       "category": "community",
       "score": 92,
@@ -1075,7 +1145,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/1418.co.uk.svg"
     },
     {
-      "rank": 72,
+      "rank": 77,
       "host": "ably.com",
       "category": "devtools",
       "score": 92,
@@ -1089,7 +1159,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/ably.com.svg"
     },
     {
-      "rank": 73,
+      "rank": 78,
       "host": "ai21.com",
       "category": "ai",
       "score": 92,
@@ -1103,7 +1173,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/ai21.com.svg"
     },
     {
-      "rank": 74,
+      "rank": 79,
       "host": "anyscale.com",
       "category": "ai",
       "score": 92,
@@ -1117,7 +1187,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/anyscale.com.svg"
     },
     {
-      "rank": 75,
+      "rank": 80,
       "host": "apollo.io",
       "category": "saas",
       "score": 92,
@@ -1131,7 +1201,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/apollo.io.svg"
     },
     {
-      "rank": 76,
+      "rank": 81,
       "host": "auth0.com",
       "category": "devtools",
       "score": 92,
@@ -1145,7 +1215,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/auth0.com.svg"
     },
     {
-      "rank": 77,
+      "rank": 82,
       "host": "beehiiv.com",
       "category": "saas",
       "score": 92,
@@ -1159,7 +1229,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/beehiiv.com.svg"
     },
     {
-      "rank": 78,
+      "rank": 83,
       "host": "bun.sh",
       "category": "devtools",
       "score": 92,
@@ -1173,7 +1243,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/bun.sh.svg"
     },
     {
-      "rank": 79,
+      "rank": 84,
       "host": "cal.com",
       "category": "saas",
       "score": 92,
@@ -1187,7 +1257,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/cal.com.svg"
     },
     {
-      "rank": 80,
+      "rank": 85,
+      "host": "checkmarx.com",
+      "category": "enterprise",
+      "score": 92,
+      "passedCount": 11,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T03:00:16.911Z",
+      "certificateUrl": "https://zeusai.pro/cert/checkmarx.com",
+      "auditUrl": "https://zeusai.pro/audit/checkmarx.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/checkmarx.com.svg"
+    },
+    {
+      "rank": 86,
       "host": "cisco.com",
       "category": "enterprise",
       "score": 92,
@@ -1201,7 +1285,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/cisco.com.svg"
     },
     {
-      "rank": 81,
+      "rank": 87,
       "host": "cloudera.com",
       "category": "enterprise",
       "score": 92,
@@ -1215,7 +1299,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/cloudera.com.svg"
     },
     {
-      "rank": 82,
+      "rank": 88,
       "host": "cohere.com",
       "category": "ai",
       "score": 92,
@@ -1229,7 +1313,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/cohere.com.svg"
     },
     {
-      "rank": 83,
+      "rank": 89,
       "host": "craft.do",
       "category": "saas",
       "score": 92,
@@ -1243,7 +1327,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/craft.do.svg"
     },
     {
-      "rank": 84,
+      "rank": 90,
       "host": "cypress.io",
       "category": "devtools",
       "score": 92,
@@ -1257,7 +1341,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/cypress.io.svg"
     },
     {
-      "rank": 85,
+      "rank": 91,
       "host": "dify.ai",
       "category": "ai",
       "score": 92,
@@ -1271,7 +1355,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/dify.ai.svg"
     },
     {
-      "rank": 86,
+      "rank": 92,
       "host": "digitalocean.com",
       "category": "devtools",
       "score": 92,
@@ -1285,7 +1369,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/digitalocean.com.svg"
     },
     {
-      "rank": 87,
+      "rank": 93,
       "host": "digitalstudiousa.com",
       "category": "community",
       "score": 92,
@@ -1299,7 +1383,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/digitalstudiousa.com.svg"
     },
     {
-      "rank": 88,
+      "rank": 94,
       "host": "docker.com",
       "category": "devtools",
       "score": 92,
@@ -1313,7 +1397,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/docker.com.svg"
     },
     {
-      "rank": 89,
+      "rank": 95,
       "host": "doodle.com",
       "category": "saas",
       "score": 92,
@@ -1327,7 +1411,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/doodle.com.svg"
     },
     {
-      "rank": 90,
+      "rank": 96,
       "host": "firebase.google.com",
       "category": "devtools",
       "score": 92,
@@ -1341,7 +1425,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/firebase.google.com.svg"
     },
     {
-      "rank": 91,
+      "rank": 97,
       "host": "flagsmith.com",
       "category": "devtools",
       "score": 92,
@@ -1355,7 +1439,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/flagsmith.com.svg"
     },
     {
-      "rank": 92,
+      "rank": 98,
       "host": "flexport.com",
       "category": "commerce",
       "score": 92,
@@ -1369,7 +1453,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/flexport.com.svg"
     },
     {
-      "rank": 93,
+      "rank": 99,
+      "host": "fortinet.com",
+      "category": "enterprise",
+      "score": 92,
+      "passedCount": 11,
+      "checksTotal": 12,
+      "hasLlmsTxt": false,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T02:30:18.187Z",
+      "certificateUrl": "https://zeusai.pro/cert/fortinet.com",
+      "auditUrl": "https://zeusai.pro/audit/fortinet.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/fortinet.com.svg"
+    },
+    {
+      "rank": 100,
       "host": "front.com",
       "category": "saas",
       "score": 92,
@@ -1383,7 +1481,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/front.com.svg"
     },
     {
-      "rank": 94,
+      "rank": 101,
       "host": "galileo.ai",
       "category": "ai",
       "score": 92,
@@ -1397,7 +1495,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/galileo.ai.svg"
     },
     {
-      "rank": 95,
+      "rank": 102,
       "host": "ghost.org",
       "category": "saas",
       "score": 92,
@@ -1411,7 +1509,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/ghost.org.svg"
     },
     {
-      "rank": 96,
+      "rank": 103,
+      "host": "gitlab.io",
+      "category": "enterprise",
+      "score": 92,
+      "passedCount": 11,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T05:00:07.057Z",
+      "certificateUrl": "https://zeusai.pro/cert/gitlab.io",
+      "auditUrl": "https://zeusai.pro/audit/gitlab.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/gitlab.io.svg"
+    },
+    {
+      "rank": 104,
       "host": "happywebs.co.uk",
       "category": "community",
       "score": 92,
@@ -1425,7 +1537,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/happywebs.co.uk.svg"
     },
     {
-      "rank": 97,
+      "rank": 105,
       "host": "hetzner.com",
       "category": "devtools",
       "score": 92,
@@ -1439,7 +1551,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/hetzner.com.svg"
     },
     {
-      "rank": 98,
+      "rank": 106,
       "host": "heygen.com",
       "category": "ai",
       "score": 92,
@@ -1453,7 +1565,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/heygen.com.svg"
     },
     {
-      "rank": 99,
+      "rank": 107,
       "host": "hotjar.com",
       "category": "saas",
       "score": 92,
@@ -1467,7 +1579,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/hotjar.com.svg"
     },
     {
-      "rank": 100,
+      "rank": 108,
       "host": "huggingface.co",
       "category": "ai",
       "score": 92,
@@ -1481,7 +1593,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/huggingface.co.svg"
     },
     {
-      "rank": 101,
+      "rank": 109,
       "host": "hygraph.com",
       "category": "saas",
       "score": 92,
@@ -1495,7 +1607,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/hygraph.com.svg"
     },
     {
-      "rank": 102,
+      "rank": 110,
       "host": "intel.com",
       "category": "enterprise",
       "score": 92,
@@ -1509,7 +1621,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/intel.com.svg"
     },
     {
-      "rank": 103,
+      "rank": 111,
       "host": "jetbrains.com",
       "category": "devtools",
       "score": 92,
@@ -1523,7 +1635,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/jetbrains.com.svg"
     },
     {
-      "rank": 104,
+      "rank": 112,
       "host": "klaviyo.com",
       "category": "saas",
       "score": 92,
@@ -1537,7 +1649,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/klaviyo.com.svg"
     },
     {
-      "rank": 105,
+      "rank": 113,
       "host": "langfuse.com",
       "category": "ai",
       "score": 92,
@@ -1551,7 +1663,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/langfuse.com.svg"
     },
     {
-      "rank": 106,
+      "rank": 114,
       "host": "linear.app",
       "category": "devtools",
       "score": 92,
@@ -1565,7 +1677,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/linear.app.svg"
     },
     {
-      "rank": 107,
+      "rank": 115,
       "host": "liveblocks.io",
       "category": "devtools",
       "score": 92,
@@ -1579,7 +1691,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/liveblocks.io.svg"
     },
     {
-      "rank": 108,
+      "rank": 116,
       "host": "mailchimp.com",
       "category": "saas",
       "score": 92,
@@ -1593,7 +1705,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/mailchimp.com.svg"
     },
     {
-      "rank": 109,
+      "rank": 117,
       "host": "mixpanel.com",
       "category": "devtools",
       "score": 92,
@@ -1607,7 +1719,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/mixpanel.com.svg"
     },
     {
-      "rank": 110,
+      "rank": 118,
       "host": "moz.com",
       "category": "saas",
       "score": 92,
@@ -1621,7 +1733,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/moz.com.svg"
     },
     {
-      "rank": 111,
+      "rank": 119,
       "host": "neon.tech",
       "category": "devtools",
       "score": 92,
@@ -1635,7 +1747,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/neon.tech.svg"
     },
     {
-      "rank": 112,
+      "rank": 120,
+      "host": "newrelic.com",
+      "category": "enterprise",
+      "score": 92,
+      "passedCount": 11,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-21T21:10:43.940Z",
+      "certificateUrl": "https://zeusai.pro/cert/newrelic.com",
+      "auditUrl": "https://zeusai.pro/audit/newrelic.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/newrelic.com.svg"
+    },
+    {
+      "rank": 121,
       "host": "notion.so",
       "category": "saas",
       "score": 92,
@@ -1649,7 +1775,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/notion.so.svg"
     },
     {
-      "rank": 113,
+      "rank": 122,
       "host": "nowpayments.io",
       "category": "crypto",
       "score": 92,
@@ -1663,7 +1789,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/nowpayments.io.svg"
     },
     {
-      "rank": 114,
+      "rank": 123,
       "host": "outreach.io",
       "category": "saas",
       "score": 92,
@@ -1677,7 +1803,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/outreach.io.svg"
     },
     {
-      "rank": 115,
+      "rank": 124,
+      "host": "pagerduty.com",
+      "category": "enterprise",
+      "score": 92,
+      "passedCount": 11,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T00:35:54.395Z",
+      "certificateUrl": "https://zeusai.pro/cert/pagerduty.com",
+      "auditUrl": "https://zeusai.pro/audit/pagerduty.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/pagerduty.com.svg"
+    },
+    {
+      "rank": 125,
       "host": "pendo.io",
       "category": "saas",
       "score": 92,
@@ -1691,7 +1831,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/pendo.io.svg"
     },
     {
-      "rank": 116,
+      "rank": 126,
       "host": "phidata.com",
       "category": "ai",
       "score": 92,
@@ -1705,7 +1845,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/phidata.com.svg"
     },
     {
-      "rank": 117,
+      "rank": 127,
       "host": "pinecone.io",
       "category": "ai",
       "score": 92,
@@ -1719,7 +1859,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/pinecone.io.svg"
     },
     {
-      "rank": 118,
+      "rank": 128,
       "host": "planetscale.com",
       "category": "devtools",
       "score": 92,
@@ -1733,7 +1873,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/planetscale.com.svg"
     },
     {
-      "rank": 119,
+      "rank": 129,
       "host": "postmarkapp.com",
       "category": "devtools",
       "score": 92,
@@ -1747,7 +1887,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/postmarkapp.com.svg"
     },
     {
-      "rank": 120,
+      "rank": 130,
       "host": "railway.com",
       "category": "devtools",
       "score": 92,
@@ -1761,7 +1901,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/railway.com.svg"
     },
     {
-      "rank": 121,
+      "rank": 131,
       "host": "ramp.com",
       "category": "commerce",
       "score": 92,
@@ -1775,7 +1915,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/ramp.com.svg"
     },
     {
-      "rank": 122,
+      "rank": 132,
       "host": "raycast.com",
       "category": "devtools",
       "score": 92,
@@ -1789,7 +1929,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/raycast.com.svg"
     },
     {
-      "rank": 123,
+      "rank": 133,
       "host": "render.com",
       "category": "devtools",
       "score": 92,
@@ -1803,7 +1943,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/render.com.svg"
     },
     {
-      "rank": 124,
+      "rank": 134,
       "host": "replit.com",
       "category": "ai",
       "score": 92,
@@ -1817,7 +1957,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/replit.com.svg"
     },
     {
-      "rank": 125,
+      "rank": 135,
       "host": "retellai.com",
       "category": "ai",
       "score": 92,
@@ -1831,7 +1971,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/retellai.com.svg"
     },
     {
-      "rank": 126,
+      "rank": 136,
       "host": "rippling.com",
       "category": "commerce",
       "score": 92,
@@ -1845,7 +1985,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/rippling.com.svg"
     },
     {
-      "rank": 127,
+      "rank": 137,
       "host": "rollbar.com",
       "category": "devtools",
       "score": 92,
@@ -1859,7 +1999,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/rollbar.com.svg"
     },
     {
-      "rank": 128,
+      "rank": 138,
       "host": "salesforce.com",
       "category": "enterprise",
       "score": 92,
@@ -1873,7 +2013,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/salesforce.com.svg"
     },
     {
-      "rank": 129,
+      "rank": 139,
       "host": "sambanova.ai",
       "category": "ai",
       "score": 92,
@@ -1887,7 +2027,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/sambanova.ai.svg"
     },
     {
-      "rank": 130,
+      "rank": 140,
       "host": "searchenginesolutions.com",
       "category": "community",
       "score": 92,
@@ -1901,7 +2041,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/searchenginesolutions.com.svg"
     },
     {
-      "rank": 131,
+      "rank": 141,
       "host": "shahroz.co.uk",
       "category": "community",
       "score": 92,
@@ -1915,7 +2055,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/shahroz.co.uk.svg"
     },
     {
-      "rank": 132,
+      "rank": 142,
       "host": "slack.com",
       "category": "saas",
       "score": 92,
@@ -1929,7 +2069,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/slack.com.svg"
     },
     {
-      "rank": 133,
+      "rank": 143,
       "host": "snyk.io",
       "category": "enterprise",
       "score": 92,
@@ -1943,7 +2083,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/snyk.io.svg"
     },
     {
-      "rank": 134,
+      "rank": 144,
       "host": "sokate.co.uk",
       "category": "community",
       "score": 92,
@@ -1957,7 +2097,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/sokate.co.uk.svg"
     },
     {
-      "rank": 135,
+      "rank": 145,
+      "host": "sonarsource.com",
+      "category": "enterprise",
+      "score": 92,
+      "passedCount": 11,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T04:00:08.535Z",
+      "certificateUrl": "https://zeusai.pro/cert/sonarsource.com",
+      "auditUrl": "https://zeusai.pro/audit/sonarsource.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/sonarsource.com.svg"
+    },
+    {
+      "rank": 146,
       "host": "sproutsocial.com",
       "category": "saas",
       "score": 92,
@@ -1971,7 +2125,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/sproutsocial.com.svg"
     },
     {
-      "rank": 136,
+      "rank": 147,
       "host": "suno.com",
       "category": "ai",
       "score": 92,
@@ -1985,7 +2139,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/suno.com.svg"
     },
     {
-      "rank": 137,
+      "rank": 148,
       "host": "surveymonkey.com",
       "category": "saas",
       "score": 92,
@@ -1999,7 +2153,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/surveymonkey.com.svg"
     },
     {
-      "rank": 138,
+      "rank": 149,
       "host": "suse.com",
       "category": "enterprise",
       "score": 92,
@@ -2013,7 +2167,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/suse.com.svg"
     },
     {
-      "rank": 139,
+      "rank": 150,
+      "host": "tailscale.com",
+      "category": "enterprise",
+      "score": 92,
+      "passedCount": 11,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T06:00:08.753Z",
+      "certificateUrl": "https://zeusai.pro/cert/tailscale.com",
+      "auditUrl": "https://zeusai.pro/audit/tailscale.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/tailscale.com.svg"
+    },
+    {
+      "rank": 151,
       "host": "tavily.com",
       "category": "ai",
       "score": 92,
@@ -2027,7 +2195,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/tavily.com.svg"
     },
     {
-      "rank": 140,
+      "rank": 152,
       "host": "teachable.com",
       "category": "commerce",
       "score": 92,
@@ -2041,7 +2209,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/teachable.com.svg"
     },
     {
-      "rank": 141,
+      "rank": 153,
       "host": "twilio.com",
       "category": "enterprise",
       "score": 92,
@@ -2055,7 +2223,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/twilio.com.svg"
     },
     {
-      "rank": 142,
+      "rank": 154,
       "host": "v0.dev",
       "category": "ai",
       "score": 92,
@@ -2069,7 +2237,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/v0.dev.svg"
     },
     {
-      "rank": 143,
+      "rank": 155,
       "host": "vapi.ai",
       "category": "ai",
       "score": 92,
@@ -2083,7 +2251,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/vapi.ai.svg"
     },
     {
-      "rank": 144,
+      "rank": 156,
+      "host": "veracode.com",
+      "category": "enterprise",
+      "score": 92,
+      "passedCount": 11,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T03:00:12.986Z",
+      "certificateUrl": "https://zeusai.pro/cert/veracode.com",
+      "auditUrl": "https://zeusai.pro/audit/veracode.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/veracode.com.svg"
+    },
+    {
+      "rank": 157,
       "host": "wrappstudio.com",
       "category": "community",
       "score": 92,
@@ -2097,7 +2279,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/wrappstudio.com.svg"
     },
     {
-      "rank": 145,
+      "rank": 158,
       "host": "writesonic.com",
       "category": "ai",
       "score": 92,
@@ -2111,7 +2293,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/writesonic.com.svg"
     },
     {
-      "rank": 146,
+      "rank": 159,
       "host": "www.digitalstudiousa.com",
       "category": "community",
       "score": 92,
@@ -2125,7 +2307,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/www.digitalstudiousa.com.svg"
     },
     {
-      "rank": 147,
+      "rank": 160,
       "host": "you.com",
       "category": "ai",
       "score": 92,
@@ -2139,7 +2321,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/you.com.svg"
     },
     {
-      "rank": 148,
+      "rank": 161,
       "host": "zoom.us",
       "category": "saas",
       "score": 92,
@@ -2153,7 +2335,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/zoom.us.svg"
     },
     {
-      "rank": 149,
+      "rank": 162,
       "host": "zoominfo.com",
       "category": "saas",
       "score": 92,
@@ -2167,7 +2349,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/zoominfo.com.svg"
     },
     {
-      "rank": 150,
+      "rank": 163,
       "host": "360digitalpromotions.com",
       "category": "community",
       "score": 83,
@@ -2181,7 +2363,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/360digitalpromotions.com.svg"
     },
     {
-      "rank": 151,
+      "rank": 164,
+      "host": "agentprobe.org",
+      "category": "community",
+      "score": 83,
+      "passedCount": 10,
+      "checksTotal": 12,
+      "hasLlmsTxt": false,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T01:23:26.398Z",
+      "certificateUrl": "https://zeusai.pro/cert/agentprobe.org",
+      "auditUrl": "https://zeusai.pro/audit/agentprobe.org",
+      "badgeSvgUrl": "https://zeusai.pro/badge/agentprobe.org.svg"
+    },
+    {
+      "rank": 165,
       "host": "ahrefs.com",
       "category": "saas",
       "score": 83,
@@ -2195,7 +2391,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/ahrefs.com.svg"
     },
     {
-      "rank": 152,
+      "rank": 166,
       "host": "angular.dev",
       "category": "devtools",
       "score": 83,
@@ -2209,7 +2405,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/angular.dev.svg"
     },
     {
-      "rank": 153,
+      "rank": 167,
       "host": "anthropic.com",
       "category": "ai",
       "score": 83,
@@ -2223,7 +2419,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/anthropic.com.svg"
     },
     {
-      "rank": 154,
+      "rank": 168,
       "host": "apple.com",
       "category": "enterprise",
       "score": 83,
@@ -2237,7 +2433,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/apple.com.svg"
     },
     {
-      "rank": 155,
+      "rank": 169,
       "host": "appwrite.io",
       "category": "devtools",
       "score": 83,
@@ -2251,7 +2447,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/appwrite.io.svg"
     },
     {
-      "rank": 156,
+      "rank": 170,
       "host": "asana.com",
       "category": "saas",
       "score": 83,
@@ -2265,7 +2461,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/asana.com.svg"
     },
     {
-      "rank": 157,
+      "rank": 171,
       "host": "assemblyai.com",
       "category": "ai",
       "score": 83,
@@ -2279,7 +2475,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/assemblyai.com.svg"
     },
     {
-      "rank": 158,
+      "rank": 172,
       "host": "attio.com",
       "category": "saas",
       "score": 83,
@@ -2293,7 +2489,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/attio.com.svg"
     },
     {
-      "rank": 159,
+      "rank": 173,
       "host": "basecamp.com",
       "category": "saas",
       "score": 83,
@@ -2307,7 +2503,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/basecamp.com.svg"
     },
     {
-      "rank": 160,
+      "rank": 174,
       "host": "bitwarden.com",
       "category": "saas",
       "score": 83,
@@ -2321,7 +2517,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/bitwarden.com.svg"
     },
     {
-      "rank": 161,
+      "rank": 175,
       "host": "braze.com",
       "category": "saas",
       "score": 83,
@@ -2335,7 +2531,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/braze.com.svg"
     },
     {
-      "rank": 162,
+      "rank": 176,
       "host": "brex.com",
       "category": "commerce",
       "score": 83,
@@ -2349,7 +2545,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/brex.com.svg"
     },
     {
-      "rank": 163,
+      "rank": 177,
       "host": "browserbase.com",
       "category": "ai",
       "score": 83,
@@ -2363,7 +2559,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/browserbase.com.svg"
     },
     {
-      "rank": 164,
+      "rank": 178,
       "host": "builder.io",
       "category": "saas",
       "score": 83,
@@ -2377,7 +2573,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/builder.io.svg"
     },
     {
-      "rank": 165,
+      "rank": 179,
       "host": "calendly.com",
       "category": "saas",
       "score": 83,
@@ -2391,7 +2587,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/calendly.com.svg"
     },
     {
-      "rank": 166,
+      "rank": 180,
       "host": "checkout.com",
       "category": "commerce",
       "score": 83,
@@ -2405,7 +2601,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/checkout.com.svg"
     },
     {
-      "rank": 167,
+      "rank": 181,
+      "host": "chronosphere.io",
+      "category": "enterprise",
+      "score": 83,
+      "passedCount": 10,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T00:35:48.673Z",
+      "certificateUrl": "https://zeusai.pro/cert/chronosphere.io",
+      "auditUrl": "https://zeusai.pro/audit/chronosphere.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/chronosphere.io.svg"
+    },
+    {
+      "rank": 182,
       "host": "clay.com",
       "category": "saas",
       "score": 83,
@@ -2419,7 +2629,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/clay.com.svg"
     },
     {
-      "rank": 168,
+      "rank": 183,
       "host": "clearbit.com",
       "category": "saas",
       "score": 83,
@@ -2433,7 +2643,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/clearbit.com.svg"
     },
     {
-      "rank": 169,
+      "rank": 184,
       "host": "crisp.chat",
       "category": "saas",
       "score": 83,
@@ -2447,7 +2657,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/crisp.chat.svg"
     },
     {
-      "rank": 170,
+      "rank": 185,
       "host": "datadoghq.com",
       "category": "enterprise",
       "score": 83,
@@ -2461,7 +2671,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/datadoghq.com.svg"
     },
     {
-      "rank": 171,
+      "rank": 186,
       "host": "drift.com",
       "category": "saas",
       "score": 83,
@@ -2475,7 +2685,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/drift.com.svg"
     },
     {
-      "rank": 172,
+      "rank": 187,
       "host": "elastic.co",
       "category": "enterprise",
       "score": 83,
@@ -2489,7 +2699,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/elastic.co.svg"
     },
     {
-      "rank": 173,
+      "rank": 188,
       "host": "essexseo.co.uk",
       "category": "community",
       "score": 83,
@@ -2503,7 +2713,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/essexseo.co.uk.svg"
     },
     {
-      "rank": 174,
+      "rank": 189,
       "host": "fastly.com",
       "category": "devtools",
       "score": 83,
@@ -2517,7 +2727,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/fastly.com.svg"
     },
     {
-      "rank": 175,
+      "rank": 190,
       "host": "fly.io",
       "category": "devtools",
       "score": 83,
@@ -2531,7 +2741,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/fly.io.svg"
     },
     {
-      "rank": 176,
+      "rank": 191,
       "host": "folk.app",
       "category": "saas",
       "score": 83,
@@ -2545,7 +2755,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/folk.app.svg"
     },
     {
-      "rank": 177,
+      "rank": 192,
       "host": "framer.com",
       "category": "saas",
       "score": 83,
@@ -2559,7 +2769,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/framer.com.svg"
     },
     {
-      "rank": 178,
+      "rank": 193,
       "host": "getaipicked.co.uk",
       "category": "community",
       "score": 83,
@@ -2573,7 +2783,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/getaipicked.co.uk.svg"
     },
     {
-      "rank": 179,
+      "rank": 194,
       "host": "gladia.io",
       "category": "ai",
       "score": 83,
@@ -2587,7 +2797,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/gladia.io.svg"
     },
     {
-      "rank": 180,
+      "rank": 195,
       "host": "gong.io",
       "category": "saas",
       "score": 83,
@@ -2601,7 +2811,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/gong.io.svg"
     },
     {
-      "rank": 181,
+      "rank": 196,
       "host": "hasura.io",
       "category": "devtools",
       "score": 83,
@@ -2615,7 +2825,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/hasura.io.svg"
     },
     {
-      "rank": 182,
+      "rank": 197,
       "host": "heap.io",
       "category": "saas",
       "score": 83,
@@ -2629,7 +2839,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/heap.io.svg"
     },
     {
-      "rank": 183,
+      "rank": 198,
       "host": "heroku.com",
       "category": "devtools",
       "score": 83,
@@ -2643,7 +2853,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/heroku.com.svg"
     },
     {
-      "rank": 184,
+      "rank": 199,
+      "host": "honeycomb.io",
+      "category": "enterprise",
+      "score": 83,
+      "passedCount": 10,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T00:05:56.530Z",
+      "certificateUrl": "https://zeusai.pro/cert/honeycomb.io",
+      "auditUrl": "https://zeusai.pro/audit/honeycomb.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/honeycomb.io.svg"
+    },
+    {
+      "rank": 200,
       "host": "hootsuite.com",
       "category": "saas",
       "score": 83,
@@ -2657,7 +2881,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/hootsuite.com.svg"
     },
     {
-      "rank": 185,
+      "rank": 201,
       "host": "iterable.com",
       "category": "saas",
       "score": 83,
@@ -2671,7 +2895,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/iterable.com.svg"
     },
     {
-      "rank": 186,
+      "rank": 202,
       "host": "jasper.ai",
       "category": "ai",
       "score": 83,
@@ -2685,7 +2909,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/jasper.ai.svg"
     },
     {
-      "rank": 187,
+      "rank": 203,
       "host": "jotform.com",
       "category": "saas",
       "score": 83,
@@ -2699,7 +2923,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/jotform.com.svg"
     },
     {
-      "rank": 188,
+      "rank": 204,
       "host": "kajabi.com",
       "category": "commerce",
       "score": 83,
@@ -2715,7 +2939,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/kajabi.com.svg"
     },
     {
-      "rank": 189,
+      "rank": 205,
       "host": "kraken.com",
       "category": "crypto",
       "score": 83,
@@ -2729,7 +2953,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/kraken.com.svg"
     },
     {
-      "rank": 190,
+      "rank": 206,
       "host": "launchdarkly.com",
       "category": "devtools",
       "score": 83,
@@ -2743,7 +2967,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/launchdarkly.com.svg"
     },
     {
-      "rank": 191,
+      "rank": 207,
       "host": "linode.com",
       "category": "devtools",
       "score": 83,
@@ -2757,7 +2981,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/linode.com.svg"
     },
     {
-      "rank": 192,
+      "rank": 208,
       "host": "llamaindex.ai",
       "category": "ai",
       "score": 83,
@@ -2771,7 +2995,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/llamaindex.ai.svg"
     },
     {
-      "rank": 193,
+      "rank": 209,
       "host": "loops.so",
       "category": "devtools",
       "score": 83,
@@ -2785,7 +3009,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/loops.so.svg"
     },
     {
-      "rank": 194,
+      "rank": 210,
       "host": "mailgun.com",
       "category": "devtools",
       "score": 83,
@@ -2799,7 +3023,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/mailgun.com.svg"
     },
     {
-      "rank": 195,
+      "rank": 211,
       "host": "make.com",
       "category": "ai",
       "score": 83,
@@ -2813,7 +3037,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/make.com.svg"
     },
     {
-      "rank": 196,
+      "rank": 212,
       "host": "manchesterwebagency.com",
       "category": "community",
       "score": 83,
@@ -2827,7 +3051,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/manchesterwebagency.com.svg"
     },
     {
-      "rank": 197,
+      "rank": 213,
       "host": "mercury.com",
       "category": "commerce",
       "score": 83,
@@ -2841,7 +3065,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/mercury.com.svg"
     },
     {
-      "rank": 198,
+      "rank": 214,
       "host": "mollie.com",
       "category": "commerce",
       "score": 83,
@@ -2855,7 +3079,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/mollie.com.svg"
     },
     {
-      "rank": 199,
+      "rank": 215,
       "host": "mongodb.com",
       "category": "enterprise",
       "score": 83,
@@ -2869,7 +3093,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/mongodb.com.svg"
     },
     {
-      "rank": 200,
+      "rank": 216,
       "host": "netlify.com",
       "category": "devtools",
       "score": 83,
@@ -2883,7 +3107,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/netlify.com.svg"
     },
     {
-      "rank": 201,
+      "rank": 217,
       "host": "nodejs.org",
       "category": "devtools",
       "score": 83,
@@ -2897,7 +3121,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/nodejs.org.svg"
     },
     {
-      "rank": 202,
+      "rank": 218,
       "host": "novu.co",
       "category": "devtools",
       "score": 83,
@@ -2911,7 +3135,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/novu.co.svg"
     },
     {
-      "rank": 203,
+      "rank": 219,
       "host": "nuxt.com",
       "category": "devtools",
       "score": 83,
@@ -2925,7 +3149,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/nuxt.com.svg"
     },
     {
-      "rank": 204,
+      "rank": 220,
       "host": "okta.com",
       "category": "enterprise",
       "score": 83,
@@ -2939,7 +3163,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/okta.com.svg"
     },
     {
-      "rank": 205,
+      "rank": 221,
       "host": "openai.com",
       "category": "ai",
       "score": 83,
@@ -2953,7 +3177,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/openai.com.svg"
     },
     {
-      "rank": 206,
+      "rank": 222,
       "host": "paddle.com",
       "category": "commerce",
       "score": 83,
@@ -2967,7 +3191,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/paddle.com.svg"
     },
     {
-      "rank": 207,
+      "rank": 223,
       "host": "palantir.com",
       "category": "enterprise",
       "score": 83,
@@ -2981,7 +3205,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/palantir.com.svg"
     },
     {
-      "rank": 208,
+      "rank": 224,
+      "host": "paloaltonetworks.com",
+      "category": "enterprise",
+      "score": 83,
+      "passedCount": 10,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T02:00:01.981Z",
+      "certificateUrl": "https://zeusai.pro/cert/paloaltonetworks.com",
+      "auditUrl": "https://zeusai.pro/audit/paloaltonetworks.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/paloaltonetworks.com.svg"
+    },
+    {
+      "rank": 225,
       "host": "pipedrive.com",
       "category": "saas",
       "score": 83,
@@ -2995,7 +3233,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/pipedrive.com.svg"
     },
     {
-      "rank": 209,
+      "rank": 226,
       "host": "plausible.io",
       "category": "devtools",
       "score": 83,
@@ -3009,7 +3247,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/plausible.io.svg"
     },
     {
-      "rank": 210,
+      "rank": 227,
       "host": "printful.com",
       "category": "commerce",
       "score": 83,
@@ -3023,7 +3261,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/printful.com.svg"
     },
     {
-      "rank": 211,
+      "rank": 228,
       "host": "qdrant.tech",
       "category": "ai",
       "score": 83,
@@ -3037,7 +3275,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/qdrant.tech.svg"
     },
     {
-      "rank": 212,
+      "rank": 229,
       "host": "qualcomm.com",
       "category": "enterprise",
       "score": 83,
@@ -3051,7 +3289,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/qualcomm.com.svg"
     },
     {
-      "rank": 213,
+      "rank": 230,
       "host": "redhat.com",
       "category": "enterprise",
       "score": 83,
@@ -3065,7 +3303,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/redhat.com.svg"
     },
     {
-      "rank": 214,
+      "rank": 231,
       "host": "remix.run",
       "category": "devtools",
       "score": 83,
@@ -3079,7 +3317,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/remix.run.svg"
     },
     {
-      "rank": 215,
+      "rank": 232,
       "host": "remote.com",
       "category": "commerce",
       "score": 83,
@@ -3093,7 +3331,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/remote.com.svg"
     },
     {
-      "rank": 216,
+      "rank": 233,
       "host": "replicate.com",
       "category": "ai",
       "score": 83,
@@ -3107,7 +3345,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/replicate.com.svg"
     },
     {
-      "rank": 217,
+      "rank": 234,
       "host": "salesloft.com",
       "category": "saas",
       "score": 83,
@@ -3121,7 +3359,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/salesloft.com.svg"
     },
     {
-      "rank": 218,
+      "rank": 235,
       "host": "shipstation.com",
       "category": "commerce",
       "score": 83,
@@ -3135,7 +3373,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/shipstation.com.svg"
     },
     {
-      "rank": 219,
+      "rank": 236,
       "host": "shopify.com",
       "category": "commerce",
       "score": 83,
@@ -3149,7 +3387,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/shopify.com.svg"
     },
     {
-      "rank": 220,
+      "rank": 237,
       "host": "similarweb.com",
       "category": "saas",
       "score": 83,
@@ -3163,7 +3401,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/similarweb.com.svg"
     },
     {
-      "rank": 221,
+      "rank": 238,
       "host": "smartsheet.com",
       "category": "saas",
       "score": 83,
@@ -3177,7 +3415,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/smartsheet.com.svg"
     },
     {
-      "rank": 222,
+      "rank": 239,
       "host": "spidersandmilk.com",
       "category": "community",
       "score": 83,
@@ -3191,7 +3429,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/spidersandmilk.com.svg"
     },
     {
-      "rank": 223,
+      "rank": 240,
       "host": "squarespace.com",
       "category": "saas",
       "score": 83,
@@ -3205,7 +3443,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/squarespace.com.svg"
     },
     {
-      "rank": 224,
+      "rank": 241,
       "host": "stability.ai",
       "category": "ai",
       "score": 83,
@@ -3219,7 +3457,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/stability.ai.svg"
     },
     {
-      "rank": 225,
+      "rank": 242,
       "host": "stan.store",
       "category": "commerce",
       "score": 83,
@@ -3229,13 +3467,13 @@
       "aiBotsBlocked": [
         "gptbot"
       ],
-      "scannedAt": "2026-12-20T02:59:02.723Z",
+      "scannedAt": "2026-12-21T09:29:02.471Z",
       "certificateUrl": "https://zeusai.pro/cert/stan.store",
       "auditUrl": "https://zeusai.pro/audit/stan.store",
       "badgeSvgUrl": "https://zeusai.pro/badge/stan.store.svg"
     },
     {
-      "rank": 226,
+      "rank": 243,
       "host": "storyblok.com",
       "category": "saas",
       "score": 83,
@@ -3249,7 +3487,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/storyblok.com.svg"
     },
     {
-      "rank": 227,
+      "rank": 244,
       "host": "strapi.io",
       "category": "saas",
       "score": 83,
@@ -3263,7 +3501,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/strapi.io.svg"
     },
     {
-      "rank": 228,
+      "rank": 245,
       "host": "stytch.com",
       "category": "devtools",
       "score": 83,
@@ -3277,7 +3515,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/stytch.com.svg"
     },
     {
-      "rank": 229,
+      "rank": 246,
       "host": "substack.com",
       "category": "saas",
       "score": 83,
@@ -3291,7 +3529,35 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/substack.com.svg"
     },
     {
-      "rank": 230,
+      "rank": 247,
+      "host": "teleport.dev",
+      "category": "enterprise",
+      "score": 83,
+      "passedCount": 10,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T06:30:04.665Z",
+      "certificateUrl": "https://zeusai.pro/cert/teleport.dev",
+      "auditUrl": "https://zeusai.pro/audit/teleport.dev",
+      "badgeSvgUrl": "https://zeusai.pro/badge/teleport.dev.svg"
+    },
+    {
+      "rank": 248,
+      "host": "terraform.io",
+      "category": "enterprise",
+      "score": 83,
+      "passedCount": 10,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T05:00:08.140Z",
+      "certificateUrl": "https://zeusai.pro/cert/terraform.io",
+      "auditUrl": "https://zeusai.pro/audit/terraform.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/terraform.io.svg"
+    },
+    {
+      "rank": 249,
       "host": "turnupagency.com",
       "category": "community",
       "score": 83,
@@ -3305,7 +3571,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/turnupagency.com.svg"
     },
     {
-      "rank": 231,
+      "rank": 250,
       "host": "vitejs.dev",
       "category": "devtools",
       "score": 83,
@@ -3319,7 +3585,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/vitejs.dev.svg"
     },
     {
-      "rank": 232,
+      "rank": 251,
       "host": "vuejs.org",
       "category": "devtools",
       "score": 83,
@@ -3333,7 +3599,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/vuejs.org.svg"
     },
     {
-      "rank": 233,
+      "rank": 252,
       "host": "walmart.com",
       "category": "commerce",
       "score": 83,
@@ -3347,7 +3613,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/walmart.com.svg"
     },
     {
-      "rank": 234,
+      "rank": 253,
       "host": "weaviate.io",
       "category": "ai",
       "score": 83,
@@ -3361,7 +3627,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/weaviate.io.svg"
     },
     {
-      "rank": 235,
+      "rank": 254,
       "host": "whop.com",
       "category": "commerce",
       "score": 83,
@@ -3375,7 +3641,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/whop.com.svg"
     },
     {
-      "rank": 236,
+      "rank": 255,
       "host": "wiz.io",
       "category": "enterprise",
       "score": 83,
@@ -3389,7 +3655,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/wiz.io.svg"
     },
     {
-      "rank": 237,
+      "rank": 256,
       "host": "zendesk.com",
       "category": "saas",
       "score": 83,
@@ -3403,7 +3669,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/zendesk.com.svg"
     },
     {
-      "rank": 238,
+      "rank": 257,
+      "host": "zscaler.com",
+      "category": "enterprise",
+      "score": 83,
+      "passedCount": 10,
+      "checksTotal": 12,
+      "hasLlmsTxt": false,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T02:30:22.558Z",
+      "certificateUrl": "https://zeusai.pro/cert/zscaler.com",
+      "auditUrl": "https://zeusai.pro/audit/zscaler.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/zscaler.com.svg"
+    },
+    {
+      "rank": 258,
       "host": "1password.com",
       "category": "saas",
       "score": 75,
@@ -3417,7 +3697,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/1password.com.svg"
     },
     {
-      "rank": 239,
+      "rank": 259,
       "host": "activecampaign.com",
       "category": "saas",
       "score": 75,
@@ -3431,7 +3711,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/activecampaign.com.svg"
     },
     {
-      "rank": 240,
+      "rank": 260,
       "host": "airbnb.com",
       "category": "commerce",
       "score": 75,
@@ -3448,7 +3728,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/airbnb.com.svg"
     },
     {
-      "rank": 241,
+      "rank": 261,
       "host": "airtable.com",
       "category": "saas",
       "score": 75,
@@ -3462,7 +3742,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/airtable.com.svg"
     },
     {
-      "rank": 242,
+      "rank": 262,
       "host": "alibaba.com",
       "category": "commerce",
       "score": 75,
@@ -3478,7 +3758,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/alibaba.com.svg"
     },
     {
-      "rank": 243,
+      "rank": 263,
+      "host": "amd.com",
+      "category": "enterprise",
+      "score": 75,
+      "passedCount": 9,
+      "checksTotal": 12,
+      "hasLlmsTxt": false,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-21T21:10:35.616Z",
+      "certificateUrl": "https://zeusai.pro/cert/amd.com",
+      "auditUrl": "https://zeusai.pro/audit/amd.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/amd.com.svg"
+    },
+    {
+      "rank": 264,
       "host": "amplifio.agency",
       "category": "community",
       "score": 75,
@@ -3492,7 +3786,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/amplifio.agency.svg"
     },
     {
-      "rank": 244,
+      "rank": 265,
       "host": "arm.com",
       "category": "enterprise",
       "score": 75,
@@ -3506,7 +3800,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/arm.com.svg"
     },
     {
-      "rank": 245,
+      "rank": 266,
       "host": "bigcommerce.com",
       "category": "commerce",
       "score": 75,
@@ -3520,7 +3814,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/bigcommerce.com.svg"
     },
     {
-      "rank": 246,
+      "rank": 267,
       "host": "bitcoin.org",
       "category": "crypto",
       "score": 75,
@@ -3534,7 +3828,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/bitcoin.org.svg"
     },
     {
-      "rank": 247,
+      "rank": 268,
       "host": "broadcom.com",
       "category": "enterprise",
       "score": 75,
@@ -3548,7 +3842,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/broadcom.com.svg"
     },
     {
-      "rank": 248,
+      "rank": 269,
       "host": "chromatic.com",
       "category": "devtools",
       "score": 75,
@@ -3562,7 +3856,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/chromatic.com.svg"
     },
     {
-      "rank": 249,
+      "rank": 270,
       "host": "clickvisionmedia.co.uk",
       "category": "community",
       "score": 75,
@@ -3576,7 +3870,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/clickvisionmedia.co.uk.svg"
     },
     {
-      "rank": 250,
+      "rank": 271,
       "host": "coda.io",
       "category": "saas",
       "score": 75,
@@ -3590,7 +3884,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/coda.io.svg"
     },
     {
-      "rank": 251,
+      "rank": 272,
       "host": "confluent.io",
       "category": "enterprise",
       "score": 75,
@@ -3604,7 +3898,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/confluent.io.svg"
     },
     {
-      "rank": 252,
+      "rank": 273,
       "host": "copy.ai",
       "category": "ai",
       "score": 75,
@@ -3618,7 +3912,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/copy.ai.svg"
     },
     {
-      "rank": 253,
+      "rank": 274,
       "host": "deno.com",
       "category": "devtools",
       "score": 75,
@@ -3632,7 +3926,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/deno.com.svg"
     },
     {
-      "rank": 254,
+      "rank": 275,
       "host": "eternalwebstudio.com",
       "category": "community",
       "score": 75,
@@ -3646,7 +3940,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/eternalwebstudio.com.svg"
     },
     {
-      "rank": 255,
+      "rank": 276,
       "host": "fathom.video",
       "category": "devtools",
       "score": 75,
@@ -3660,7 +3954,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/fathom.video.svg"
     },
     {
-      "rank": 256,
+      "rank": 277,
       "host": "gitbook.com",
       "category": "devtools",
       "score": 75,
@@ -3674,7 +3968,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/gitbook.com.svg"
     },
     {
-      "rank": 257,
+      "rank": 278,
       "host": "github.com",
       "category": "devtools",
       "score": 75,
@@ -3688,7 +3982,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/github.com.svg"
     },
     {
-      "rank": 258,
+      "rank": 279,
       "host": "gitlab.com",
       "category": "devtools",
       "score": 75,
@@ -3702,7 +3996,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/gitlab.com.svg"
     },
     {
-      "rank": 259,
+      "rank": 280,
       "host": "groq.com",
       "category": "ai",
       "score": 75,
@@ -3716,7 +4010,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/groq.com.svg"
     },
     {
-      "rank": 260,
+      "rank": 281,
       "host": "gumroad.com",
       "category": "commerce",
       "score": 75,
@@ -3730,7 +4024,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/gumroad.com.svg"
     },
     {
-      "rank": 261,
+      "rank": 282,
       "host": "helicone.ai",
       "category": "ai",
       "score": 75,
@@ -3744,7 +4038,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/helicone.ai.svg"
     },
     {
-      "rank": 262,
+      "rank": 283,
       "host": "humanloop.com",
       "category": "ai",
       "score": 75,
@@ -3758,7 +4052,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/humanloop.com.svg"
     },
     {
-      "rank": 263,
+      "rank": 284,
       "host": "inflection.ai",
       "category": "ai",
       "score": 75,
@@ -3772,7 +4066,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/inflection.ai.svg"
     },
     {
-      "rank": 264,
+      "rank": 285,
       "host": "lemonsqueezy.com",
       "category": "commerce",
       "score": 75,
@@ -3786,7 +4080,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/lemonsqueezy.com.svg"
     },
     {
-      "rank": 265,
+      "rank": 286,
       "host": "logrocket.com",
       "category": "devtools",
       "score": 75,
@@ -3800,7 +4094,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/logrocket.com.svg"
     },
     {
-      "rank": 266,
+      "rank": 287,
       "host": "loom.com",
       "category": "saas",
       "score": 75,
@@ -3816,7 +4110,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/loom.com.svg"
     },
     {
-      "rank": 267,
+      "rank": 288,
       "host": "marino.co.uk",
       "category": "community",
       "score": 75,
@@ -3830,7 +4124,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/marino.co.uk.svg"
     },
     {
-      "rank": 268,
+      "rank": 289,
       "host": "milvus.io",
       "category": "ai",
       "score": 75,
@@ -3844,7 +4138,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/milvus.io.svg"
     },
     {
-      "rank": 269,
+      "rank": 290,
       "host": "miro.com",
       "category": "saas",
       "score": 75,
@@ -3858,7 +4152,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/miro.com.svg"
     },
     {
-      "rank": 270,
+      "rank": 291,
       "host": "monday.com",
       "category": "saas",
       "score": 75,
@@ -3872,7 +4166,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/monday.com.svg"
     },
     {
-      "rank": 271,
+      "rank": 292,
       "host": "mozilla.org",
       "category": "community",
       "score": 75,
@@ -3886,7 +4180,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/mozilla.org.svg"
     },
     {
-      "rank": 272,
+      "rank": 293,
       "host": "nvidia.com",
       "category": "enterprise",
       "score": 75,
@@ -3900,7 +4194,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/nvidia.com.svg"
     },
     {
-      "rank": 273,
+      "rank": 294,
       "host": "pipedream.com",
       "category": "ai",
       "score": 75,
@@ -3914,7 +4208,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/pipedream.com.svg"
     },
     {
-      "rank": 274,
+      "rank": 295,
       "host": "poshmark.com",
       "category": "commerce",
       "score": 75,
@@ -3928,7 +4222,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/poshmark.com.svg"
     },
     {
-      "rank": 275,
+      "rank": 296,
       "host": "printify.com",
       "category": "commerce",
       "score": 75,
@@ -3942,7 +4236,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/printify.com.svg"
     },
     {
-      "rank": 276,
+      "rank": 297,
       "host": "scale.com",
       "category": "ai",
       "score": 75,
@@ -3956,7 +4250,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/scale.com.svg"
     },
     {
-      "rank": 277,
+      "rank": 298,
       "host": "searchabove.co.uk",
       "category": "community",
       "score": 75,
@@ -3970,7 +4264,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/searchabove.co.uk.svg"
     },
     {
-      "rank": 278,
+      "rank": 299,
       "host": "sourcegraph.com",
       "category": "ai",
       "score": 75,
@@ -3984,7 +4278,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/sourcegraph.com.svg"
     },
     {
-      "rank": 279,
+      "rank": 300,
       "host": "statsig.com",
       "category": "devtools",
       "score": 75,
@@ -3998,7 +4292,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/statsig.com.svg"
     },
     {
-      "rank": 280,
+      "rank": 301,
       "host": "storybook.js.org",
       "category": "devtools",
       "score": 75,
@@ -4012,7 +4306,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/storybook.js.org.svg"
     },
     {
-      "rank": 281,
+      "rank": 302,
       "host": "stripe.com",
       "category": "community",
       "score": 75,
@@ -4026,7 +4320,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/stripe.com.svg"
     },
     {
-      "rank": 282,
+      "rank": 303,
       "host": "target.com",
       "category": "commerce",
       "score": 75,
@@ -4040,7 +4334,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/target.com.svg"
     },
     {
-      "rank": 283,
+      "rank": 304,
       "host": "techcrunch.com",
       "category": "media",
       "score": 75,
@@ -4057,7 +4351,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/techcrunch.com.svg"
     },
     {
-      "rank": 284,
+      "rank": 305,
       "host": "todoist.com",
       "category": "saas",
       "score": 75,
@@ -4071,7 +4365,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/todoist.com.svg"
     },
     {
-      "rank": 285,
+      "rank": 306,
       "host": "together.ai",
       "category": "ai",
       "score": 75,
@@ -4085,7 +4379,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/together.ai.svg"
     },
     {
-      "rank": 286,
+      "rank": 307,
       "host": "udio.com",
       "category": "ai",
       "score": 75,
@@ -4099,7 +4393,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/udio.com.svg"
     },
     {
-      "rank": 287,
+      "rank": 308,
       "host": "vitest.dev",
       "category": "devtools",
       "score": 75,
@@ -4113,7 +4407,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/vitest.dev.svg"
     },
     {
-      "rank": 288,
+      "rank": 309,
       "host": "vmware.com",
       "category": "enterprise",
       "score": 75,
@@ -4127,7 +4421,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/vmware.com.svg"
     },
     {
-      "rank": 289,
+      "rank": 310,
       "host": "wandb.ai",
       "category": "ai",
       "score": 75,
@@ -4141,7 +4435,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/wandb.ai.svg"
     },
     {
-      "rank": 290,
+      "rank": 311,
       "host": "webflow.com",
       "category": "saas",
       "score": 75,
@@ -4155,7 +4449,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/webflow.com.svg"
     },
     {
-      "rank": 291,
+      "rank": 312,
       "host": "webpack.js.org",
       "category": "devtools",
       "score": 75,
@@ -4169,7 +4463,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/webpack.js.org.svg"
     },
     {
-      "rank": 292,
+      "rank": 313,
       "host": "weights.gg",
       "category": "ai",
       "score": 75,
@@ -4183,7 +4477,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/weights.gg.svg"
     },
     {
-      "rank": 293,
+      "rank": 314,
       "host": "wired.com",
       "category": "media",
       "score": 75,
@@ -4197,7 +4491,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/wired.com.svg"
     },
     {
-      "rank": 294,
+      "rank": 315,
       "host": "wise.com",
       "category": "commerce",
       "score": 75,
@@ -4211,7 +4505,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/wise.com.svg"
     },
     {
-      "rank": 295,
+      "rank": 316,
       "host": "workday.com",
       "category": "enterprise",
       "score": 75,
@@ -4225,7 +4519,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/workday.com.svg"
     },
     {
-      "rank": 296,
+      "rank": 317,
       "host": "workos.com",
       "category": "devtools",
       "score": 75,
@@ -4239,7 +4533,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/workos.com.svg"
     },
     {
-      "rank": 297,
+      "rank": 318,
       "host": "www.clickvisionmedia.co.uk",
       "category": "community",
       "score": 75,
@@ -4253,7 +4547,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/www.clickvisionmedia.co.uk.svg"
     },
     {
-      "rank": 298,
+      "rank": 319,
       "host": "www.spidersandmilk.com",
       "category": "community",
       "score": 75,
@@ -4267,7 +4561,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/www.spidersandmilk.com.svg"
     },
     {
-      "rank": 299,
+      "rank": 320,
       "host": "zed.dev",
       "category": "devtools",
       "score": 75,
@@ -4281,7 +4575,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/zed.dev.svg"
     },
     {
-      "rank": 300,
+      "rank": 321,
+      "host": "ansible.com",
+      "category": "enterprise",
+      "score": 67,
+      "passedCount": 8,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T05:30:08.537Z",
+      "certificateUrl": "https://zeusai.pro/cert/ansible.com",
+      "auditUrl": "https://zeusai.pro/audit/ansible.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/ansible.com.svg"
+    },
+    {
+      "rank": 322,
       "host": "atlassian.com",
       "category": "saas",
       "score": 67,
@@ -4295,7 +4603,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/atlassian.com.svg"
     },
     {
-      "rank": 301,
+      "rank": 323,
       "host": "bbc.com",
       "category": "media",
       "score": 67,
@@ -4314,7 +4622,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/bbc.com.svg"
     },
     {
-      "rank": 302,
+      "rank": 324,
       "host": "biomejs.dev",
       "category": "devtools",
       "score": 67,
@@ -4328,7 +4636,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/biomejs.dev.svg"
     },
     {
-      "rank": 303,
+      "rank": 325,
       "host": "box.com",
       "category": "saas",
       "score": 67,
@@ -4342,7 +4650,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/box.com.svg"
     },
     {
-      "rank": 304,
+      "rank": 326,
       "host": "bugsnag.com",
       "category": "devtools",
       "score": 67,
@@ -4356,7 +4664,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/bugsnag.com.svg"
     },
     {
-      "rank": 305,
+      "rank": 327,
       "host": "cerebras.ai",
       "category": "ai",
       "score": 67,
@@ -4370,7 +4678,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/cerebras.ai.svg"
     },
     {
-      "rank": 306,
+      "rank": 328,
       "host": "clearscope.io",
       "category": "saas",
       "score": 67,
@@ -4384,7 +4692,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/clearscope.io.svg"
     },
     {
-      "rank": 307,
+      "rank": 329,
       "host": "clickup.com",
       "category": "saas",
       "score": 67,
@@ -4398,7 +4706,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/clickup.com.svg"
     },
     {
-      "rank": 308,
+      "rank": 330,
       "host": "coolify.io",
       "category": "devtools",
       "score": 67,
@@ -4412,7 +4720,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/coolify.io.svg"
     },
     {
-      "rank": 309,
+      "rank": 331,
       "host": "crowdstrike.com",
       "category": "enterprise",
       "score": 67,
@@ -4426,7 +4734,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/crowdstrike.com.svg"
     },
     {
-      "rank": 310,
+      "rank": 332,
       "host": "databricks.com",
       "category": "enterprise",
       "score": 67,
@@ -4440,7 +4748,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/databricks.com.svg"
     },
     {
-      "rank": 311,
+      "rank": 333,
       "host": "deepmind.google",
       "category": "ai",
       "score": 67,
@@ -4454,7 +4762,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/deepmind.google.svg"
     },
     {
-      "rank": 312,
+      "rank": 334,
       "host": "deepseek.com",
       "category": "ai",
       "score": 67,
@@ -4468,7 +4776,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/deepseek.com.svg"
     },
     {
-      "rank": 313,
+      "rank": 335,
       "host": "docusign.com",
       "category": "saas",
       "score": 67,
@@ -4482,7 +4790,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/docusign.com.svg"
     },
     {
-      "rank": 314,
+      "rank": 336,
       "host": "figma.com",
       "category": "saas",
       "score": 67,
@@ -4499,7 +4807,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/figma.com.svg"
     },
     {
-      "rank": 315,
+      "rank": 337,
       "host": "fullstory.com",
       "category": "saas",
       "score": 67,
@@ -4513,7 +4821,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/fullstory.com.svg"
     },
     {
-      "rank": 316,
+      "rank": 338,
       "host": "fumadocs.vercel.app",
       "category": "devtools",
       "score": 67,
@@ -4527,7 +4835,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/fumadocs.vercel.app.svg"
     },
     {
-      "rank": 317,
+      "rank": 339,
       "host": "helpscout.com",
       "category": "saas",
       "score": 67,
@@ -4541,7 +4849,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/helpscout.com.svg"
     },
     {
-      "rank": 318,
+      "rank": 340,
       "host": "hoppscotch.io",
       "category": "devtools",
       "score": 67,
@@ -4555,7 +4863,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/hoppscotch.io.svg"
     },
     {
-      "rank": 319,
+      "rank": 341,
       "host": "hubspot.com",
       "category": "saas",
       "score": 67,
@@ -4569,7 +4877,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/hubspot.com.svg"
     },
     {
-      "rank": 320,
+      "rank": 342,
       "host": "insomnia.rest",
       "category": "devtools",
       "score": 67,
@@ -4583,7 +4891,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/insomnia.rest.svg"
     },
     {
-      "rank": 321,
+      "rank": 343,
       "host": "jina.ai",
       "category": "ai",
       "score": 67,
@@ -4597,7 +4905,38 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/jina.ai.svg"
     },
     {
-      "rank": 322,
+      "rank": 344,
+      "host": "ko-fi.com",
+      "category": "commerce",
+      "score": 67,
+      "passedCount": 8,
+      "checksTotal": 12,
+      "hasLlmsTxt": false,
+      "aiBotsBlocked": [
+        "claudebot",
+        "gptbot"
+      ],
+      "scannedAt": "2026-12-21T10:55:14.580Z",
+      "certificateUrl": "https://zeusai.pro/cert/ko-fi.com",
+      "auditUrl": "https://zeusai.pro/audit/ko-fi.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/ko-fi.com.svg"
+    },
+    {
+      "rank": 345,
+      "host": "kubernetes.io",
+      "category": "enterprise",
+      "score": 67,
+      "passedCount": 8,
+      "checksTotal": 12,
+      "hasLlmsTxt": false,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T05:30:04.777Z",
+      "certificateUrl": "https://zeusai.pro/cert/kubernetes.io",
+      "auditUrl": "https://zeusai.pro/audit/kubernetes.io",
+      "badgeSvgUrl": "https://zeusai.pro/badge/kubernetes.io.svg"
+    },
+    {
+      "rank": 346,
       "host": "langchain.com",
       "category": "ai",
       "score": 67,
@@ -4611,7 +4950,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/langchain.com.svg"
     },
     {
-      "rank": 323,
+      "rank": 347,
       "host": "later.com",
       "category": "saas",
       "score": 67,
@@ -4625,7 +4964,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/later.com.svg"
     },
     {
-      "rank": 324,
+      "rank": 348,
       "host": "microsoft.com",
       "category": "enterprise",
       "score": 67,
@@ -4639,7 +4978,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/microsoft.com.svg"
     },
     {
-      "rank": 325,
+      "rank": 349,
       "host": "neovim.io",
       "category": "devtools",
       "score": 67,
@@ -4653,7 +4992,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/neovim.io.svg"
     },
     {
-      "rank": 326,
+      "rank": 350,
       "host": "obsidian.md",
       "category": "saas",
       "score": 67,
@@ -4667,7 +5006,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/obsidian.md.svg"
     },
     {
-      "rank": 327,
+      "rank": 351,
+      "host": "opsgenie.com",
+      "category": "enterprise",
+      "score": 67,
+      "passedCount": 8,
+      "checksTotal": 12,
+      "hasLlmsTxt": true,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T02:00:00.608Z",
+      "certificateUrl": "https://zeusai.pro/cert/opsgenie.com",
+      "auditUrl": "https://zeusai.pro/audit/opsgenie.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/opsgenie.com.svg"
+    },
+    {
+      "rank": 352,
       "host": "pixles.co.uk",
       "category": "community",
       "score": 67,
@@ -4684,7 +5037,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/pixles.co.uk.svg"
     },
     {
-      "rank": 328,
+      "rank": 353,
       "host": "readme.com",
       "category": "devtools",
       "score": 67,
@@ -4698,7 +5051,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/readme.com.svg"
     },
     {
-      "rank": 329,
+      "rank": 354,
       "host": "roamresearch.com",
       "category": "saas",
       "score": 67,
@@ -4712,7 +5065,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/roamresearch.com.svg"
     },
     {
-      "rank": 330,
+      "rank": 355,
       "host": "sap.com",
       "category": "enterprise",
       "score": 67,
@@ -4726,7 +5079,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/sap.com.svg"
     },
     {
-      "rank": 331,
+      "rank": 356,
       "host": "sentry.io",
       "category": "devtools",
       "score": 67,
@@ -4740,7 +5093,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/sentry.io.svg"
     },
     {
-      "rank": 332,
+      "rank": 357,
       "host": "split.io",
       "category": "devtools",
       "score": 67,
@@ -4754,7 +5107,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/split.io.svg"
     },
     {
-      "rank": 333,
+      "rank": 358,
       "host": "swagger.io",
       "category": "devtools",
       "score": 67,
@@ -4768,7 +5121,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/swagger.io.svg"
     },
     {
-      "rank": 334,
+      "rank": 359,
       "host": "synthesia.io",
       "category": "ai",
       "score": 67,
@@ -4782,7 +5135,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/synthesia.io.svg"
     },
     {
-      "rank": 335,
+      "rank": 360,
       "host": "theverge.com",
       "category": "media",
       "score": 67,
@@ -4800,7 +5153,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/theverge.com.svg"
     },
     {
-      "rank": 336,
+      "rank": 361,
       "host": "ticktick.com",
       "category": "saas",
       "score": 67,
@@ -4814,7 +5167,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/ticktick.com.svg"
     },
     {
-      "rank": 337,
+      "rank": 362,
       "host": "trello.com",
       "category": "saas",
       "score": 67,
@@ -4828,7 +5181,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/trello.com.svg"
     },
     {
-      "rank": 338,
+      "rank": 363,
       "host": "typeform.com",
       "category": "saas",
       "score": 67,
@@ -4842,7 +5195,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/typeform.com.svg"
     },
     {
-      "rank": 339,
+      "rank": 364,
       "host": "visionsharp.co.uk",
       "category": "community",
       "score": 67,
@@ -4856,7 +5209,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/visionsharp.co.uk.svg"
     },
     {
-      "rank": 340,
+      "rank": 365,
       "host": "wayfair.com",
       "category": "commerce",
       "score": 67,
@@ -4870,7 +5223,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/wayfair.com.svg"
     },
     {
-      "rank": 341,
+      "rank": 366,
       "host": "wdseo.co.uk",
       "category": "community",
       "score": 67,
@@ -4884,7 +5237,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/wdseo.co.uk.svg"
     },
     {
-      "rank": 342,
+      "rank": 367,
       "host": "webzang.co.uk",
       "category": "community",
       "score": 67,
@@ -4898,7 +5251,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/webzang.co.uk.svg"
     },
     {
-      "rank": 343,
+      "rank": 368,
+      "host": "wireguard.com",
+      "category": "enterprise",
+      "score": 67,
+      "passedCount": 8,
+      "checksTotal": 12,
+      "hasLlmsTxt": false,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T06:30:04.083Z",
+      "certificateUrl": "https://zeusai.pro/cert/wireguard.com",
+      "auditUrl": "https://zeusai.pro/audit/wireguard.com",
+      "badgeSvgUrl": "https://zeusai.pro/badge/wireguard.com.svg"
+    },
+    {
+      "rank": 369,
       "host": "affirm.com",
       "category": "commerce",
       "score": 58,
@@ -4912,7 +5279,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/affirm.com.svg"
     },
     {
-      "rank": 344,
+      "rank": 370,
       "host": "aliexpress.com",
       "category": "commerce",
       "score": 58,
@@ -4926,7 +5293,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/aliexpress.com.svg"
     },
     {
-      "rank": 345,
+      "rank": 371,
       "host": "astro.build",
       "category": "devtools",
       "score": 58,
@@ -4940,7 +5307,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/astro.build.svg"
     },
     {
-      "rank": 346,
+      "rank": 372,
       "host": "chargebee.com",
       "category": "commerce",
       "score": 58,
@@ -4954,7 +5321,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/chargebee.com.svg"
     },
     {
-      "rank": 347,
+      "rank": 373,
       "host": "designedly.ie",
       "category": "community",
       "score": 58,
@@ -4968,7 +5335,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/designedly.ie.svg"
     },
     {
-      "rank": 348,
+      "rank": 374,
       "host": "docusaurus.io",
       "category": "devtools",
       "score": 58,
@@ -4982,7 +5349,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/docusaurus.io.svg"
     },
     {
-      "rank": 349,
+      "rank": 375,
       "host": "dropbox.com",
       "category": "saas",
       "score": 58,
@@ -4996,7 +5363,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/dropbox.com.svg"
     },
     {
-      "rank": 350,
+      "rank": 376,
       "host": "flowiseai.com",
       "category": "ai",
       "score": 58,
@@ -5010,7 +5377,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/flowiseai.com.svg"
     },
     {
-      "rank": 351,
+      "rank": 377,
       "host": "meta.com",
       "category": "enterprise",
       "score": 58,
@@ -5024,7 +5391,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/meta.com.svg"
     },
     {
-      "rank": 352,
+      "rank": 378,
       "host": "n8n.io",
       "category": "ai",
       "score": 58,
@@ -5038,7 +5405,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/n8n.io.svg"
     },
     {
-      "rank": 353,
+      "rank": 379,
       "host": "nike.com",
       "category": "commerce",
       "score": 58,
@@ -5052,7 +5419,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/nike.com.svg"
     },
     {
-      "rank": 354,
+      "rank": 380,
       "host": "posthog.com",
       "category": "devtools",
       "score": 58,
@@ -5066,7 +5433,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/posthog.com.svg"
     },
     {
-      "rank": 355,
+      "rank": 381,
       "host": "pratt-solutions.com",
       "category": "community",
       "score": 58,
@@ -5083,7 +5450,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/pratt-solutions.com.svg"
     },
     {
-      "rank": 356,
+      "rank": 382,
       "host": "react.dev",
       "category": "devtools",
       "score": 58,
@@ -5097,7 +5464,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/react.dev.svg"
     },
     {
-      "rank": 357,
+      "rank": 383,
       "host": "segment.com",
       "category": "devtools",
       "score": 58,
@@ -5111,7 +5478,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/segment.com.svg"
     },
     {
-      "rank": 358,
+      "rank": 384,
       "host": "sendgrid.com",
       "category": "devtools",
       "score": 58,
@@ -5125,7 +5492,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/sendgrid.com.svg"
     },
     {
-      "rank": 359,
+      "rank": 385,
       "host": "surferseo.com",
       "category": "saas",
       "score": 58,
@@ -5139,7 +5506,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/surferseo.com.svg"
     },
     {
-      "rank": 360,
+      "rank": 386,
       "host": "tailwindcss.com",
       "category": "devtools",
       "score": 58,
@@ -5153,7 +5520,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/tailwindcss.com.svg"
     },
     {
-      "rank": 361,
+      "rank": 387,
       "host": "wikipedia.org",
       "category": "media",
       "score": 58,
@@ -5167,7 +5534,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/wikipedia.org.svg"
     },
     {
-      "rank": 362,
+      "rank": 388,
       "host": "wrike.com",
       "category": "saas",
       "score": 58,
@@ -5181,7 +5548,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/wrike.com.svg"
     },
     {
-      "rank": 363,
+      "rank": 389,
       "host": "ycombinator.com",
       "category": "media",
       "score": 58,
@@ -5195,7 +5562,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/ycombinator.com.svg"
     },
     {
-      "rank": 364,
+      "rank": 390,
       "host": "amazon.com",
       "category": "commerce",
       "score": 50,
@@ -5214,7 +5581,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/amazon.com.svg"
     },
     {
-      "rank": 365,
+      "rank": 391,
       "host": "bitbucket.org",
       "category": "devtools",
       "score": 50,
@@ -5228,7 +5595,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/bitbucket.org.svg"
     },
     {
-      "rank": 366,
+      "rank": 392,
       "host": "bland.ai",
       "category": "ai",
       "score": 50,
@@ -5242,7 +5609,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/bland.ai.svg"
     },
     {
-      "rank": 367,
+      "rank": 393,
       "host": "bunny.net",
       "category": "devtools",
       "score": 50,
@@ -5256,7 +5623,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/bunny.net.svg"
     },
     {
-      "rank": 368,
+      "rank": 394,
       "host": "deel.com",
       "category": "commerce",
       "score": 50,
@@ -5270,7 +5637,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/deel.com.svg"
     },
     {
-      "rank": 369,
+      "rank": 395,
       "host": "demandforge.co.uk",
       "category": "community",
       "score": 50,
@@ -5284,7 +5651,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/demandforge.co.uk.svg"
     },
     {
-      "rank": 370,
+      "rank": 396,
       "host": "gusto.com",
       "category": "commerce",
       "score": 50,
@@ -5298,7 +5665,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/gusto.com.svg"
     },
     {
-      "rank": 371,
+      "rank": 397,
       "host": "ibm.com",
       "category": "enterprise",
       "score": 50,
@@ -5312,7 +5679,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/ibm.com.svg"
     },
     {
-      "rank": 372,
+      "rank": 398,
       "host": "intercom.com",
       "category": "saas",
       "score": 50,
@@ -5326,7 +5693,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/intercom.com.svg"
     },
     {
-      "rank": 373,
+      "rank": 399,
       "host": "lovable.dev",
       "category": "ai",
       "score": 50,
@@ -5340,7 +5707,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/lovable.dev.svg"
     },
     {
-      "rank": 374,
+      "rank": 400,
       "host": "pocketbase.io",
       "category": "devtools",
       "score": 50,
@@ -5354,7 +5721,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/pocketbase.io.svg"
     },
     {
-      "rank": 375,
+      "rank": 401,
       "host": "pusher.com",
       "category": "devtools",
       "score": 50,
@@ -5368,7 +5735,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/pusher.com.svg"
     },
     {
-      "rank": 376,
+      "rank": 402,
       "host": "runwayml.com",
       "category": "ai",
       "score": 50,
@@ -5382,7 +5749,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/runwayml.com.svg"
     },
     {
-      "rank": 377,
+      "rank": 403,
       "host": "shipbob.com",
       "category": "commerce",
       "score": 50,
@@ -5396,7 +5763,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/shipbob.com.svg"
     },
     {
-      "rank": 378,
+      "rank": 404,
       "host": "svelte.dev",
       "category": "devtools",
       "score": 50,
@@ -5410,7 +5777,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/svelte.dev.svg"
     },
     {
-      "rank": 379,
+      "rank": 405,
       "host": "typescriptlang.org",
       "category": "devtools",
       "score": 50,
@@ -5424,7 +5791,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/typescriptlang.org.svg"
     },
     {
-      "rank": 380,
+      "rank": 406,
       "host": "valoron.co.uk",
       "category": "community",
       "score": 50,
@@ -5438,7 +5805,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/valoron.co.uk.svg"
     },
     {
-      "rank": 381,
+      "rank": 407,
       "host": "x.ai",
       "category": "ai",
       "score": 50,
@@ -5452,7 +5819,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/x.ai.svg"
     },
     {
-      "rank": 382,
+      "rank": 408,
       "host": "akamai.com",
       "category": "devtools",
       "score": 42,
@@ -5466,7 +5833,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/akamai.com.svg"
     },
     {
-      "rank": 383,
+      "rank": 409,
       "host": "character.ai",
       "category": "ai",
       "score": 42,
@@ -5480,7 +5847,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/character.ai.svg"
     },
     {
-      "rank": 384,
+      "rank": 410,
       "host": "coinbase.com",
       "category": "crypto",
       "score": 42,
@@ -5494,7 +5861,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/coinbase.com.svg"
     },
     {
-      "rank": 385,
+      "rank": 411,
       "host": "coingecko.com",
       "category": "crypto",
       "score": 42,
@@ -5508,7 +5875,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/coingecko.com.svg"
     },
     {
-      "rank": 386,
+      "rank": 412,
       "host": "depop.com",
       "category": "commerce",
       "score": 42,
@@ -5522,7 +5889,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/depop.com.svg"
     },
     {
-      "rank": 387,
+      "rank": 413,
       "host": "expedia.com",
       "category": "commerce",
       "score": 42,
@@ -5536,7 +5903,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/expedia.com.svg"
     },
     {
-      "rank": 388,
+      "rank": 414,
       "host": "freshworks.com",
       "category": "saas",
       "score": 42,
@@ -5550,7 +5917,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/freshworks.com.svg"
     },
     {
-      "rank": 389,
+      "rank": 415,
       "host": "google.com",
       "category": "enterprise",
       "score": 42,
@@ -5564,7 +5931,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/google.com.svg"
     },
     {
-      "rank": 390,
+      "rank": 416,
       "host": "hellostorm.co.uk",
       "category": "community",
       "score": 42,
@@ -5578,7 +5945,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/hellostorm.co.uk.svg"
     },
     {
-      "rank": 391,
+      "rank": 417,
       "host": "ikea.com",
       "category": "commerce",
       "score": 42,
@@ -5592,7 +5959,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/ikea.com.svg"
     },
     {
-      "rank": 392,
+      "rank": 418,
       "host": "jdsdigitalhub.co.uk",
       "category": "community",
       "score": 42,
@@ -5606,7 +5973,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/jdsdigitalhub.co.uk.svg"
     },
     {
-      "rank": 393,
+      "rank": 419,
       "host": "news.ycombinator.com",
       "category": "community",
       "score": 42,
@@ -5620,7 +5987,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/news.ycombinator.com.svg"
     },
     {
-      "rank": 394,
+      "rank": 420,
       "host": "perplexity.ai",
       "category": "ai",
       "score": 42,
@@ -5634,7 +6001,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/perplexity.ai.svg"
     },
     {
-      "rank": 395,
+      "rank": 421,
       "host": "playwright.dev",
       "category": "devtools",
       "score": 42,
@@ -5648,7 +6015,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/playwright.dev.svg"
     },
     {
-      "rank": 396,
+      "rank": 422,
       "host": "producthunt.com",
       "category": "media",
       "score": 42,
@@ -5662,7 +6029,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/producthunt.com.svg"
     },
     {
-      "rank": 397,
+      "rank": 423,
       "host": "seoanddesign.co.uk",
       "category": "community",
       "score": 42,
@@ -5676,7 +6043,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/seoanddesign.co.uk.svg"
     },
     {
-      "rank": 398,
+      "rank": 424,
       "host": "servicenow.com",
       "category": "enterprise",
       "score": 42,
@@ -5690,7 +6057,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/servicenow.com.svg"
     },
     {
-      "rank": 399,
+      "rank": 425,
       "host": "wix.com",
       "category": "saas",
       "score": 42,
@@ -5704,7 +6071,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/wix.com.svg"
     },
     {
-      "rank": 400,
+      "rank": 426,
       "host": "asos.com",
       "category": "commerce",
       "score": 33,
@@ -5718,7 +6085,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/asos.com.svg"
     },
     {
-      "rank": 401,
+      "rank": 427,
       "host": "autogen.dev",
       "category": "ai",
       "score": 33,
@@ -5732,7 +6099,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/autogen.dev.svg"
     },
     {
-      "rank": 402,
+      "rank": 428,
       "host": "canva.com",
       "category": "saas",
       "score": 33,
@@ -5749,7 +6116,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/canva.com.svg"
     },
     {
-      "rank": 403,
+      "rank": 429,
       "host": "doordash.com",
       "category": "commerce",
       "score": 33,
@@ -5763,7 +6130,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/doordash.com.svg"
     },
     {
-      "rank": 404,
+      "rank": 430,
       "host": "drizzle.team",
       "category": "devtools",
       "score": 33,
@@ -5777,7 +6144,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/drizzle.team.svg"
     },
     {
-      "rank": 405,
+      "rank": 431,
       "host": "judgeip.com",
       "category": "community",
       "score": 33,
@@ -5794,7 +6161,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/judgeip.com.svg"
     },
     {
-      "rank": 406,
+      "rank": 432,
       "host": "mercari.com",
       "category": "commerce",
       "score": 33,
@@ -5808,7 +6175,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/mercari.com.svg"
     },
     {
-      "rank": 407,
+      "rank": 433,
       "host": "oracle.com",
       "category": "enterprise",
       "score": 33,
@@ -5822,7 +6189,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/oracle.com.svg"
     },
     {
-      "rank": 408,
+      "rank": 434,
       "host": "partykit.io",
       "category": "devtools",
       "score": 33,
@@ -5836,7 +6203,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/partykit.io.svg"
     },
     {
-      "rank": 409,
+      "rank": 435,
       "host": "paypal.com",
       "category": "commerce",
       "score": 33,
@@ -5850,7 +6217,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/paypal.com.svg"
     },
     {
-      "rank": 410,
+      "rank": 436,
       "host": "podia.com",
       "category": "commerce",
       "score": 33,
@@ -5864,7 +6231,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/podia.com.svg"
     },
     {
-      "rank": 411,
+      "rank": 437,
       "host": "poe.com",
       "category": "ai",
       "score": 33,
@@ -5878,7 +6245,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/poe.com.svg"
     },
     {
-      "rank": 412,
+      "rank": 438,
       "host": "screamingfrog.co.uk",
       "category": "saas",
       "score": 33,
@@ -5892,7 +6259,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/screamingfrog.co.uk.svg"
     },
     {
-      "rank": 413,
+      "rank": 439,
       "host": "sephora.com",
       "category": "commerce",
       "score": 33,
@@ -5906,7 +6273,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/sephora.com.svg"
     },
     {
-      "rank": 414,
+      "rank": 440,
       "host": "splunk.com",
       "category": "enterprise",
       "score": 33,
@@ -5920,7 +6287,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/splunk.com.svg"
     },
     {
-      "rank": 415,
+      "rank": 441,
       "host": "stockx.com",
       "category": "commerce",
       "score": 33,
@@ -5934,7 +6301,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/stockx.com.svg"
     },
     {
-      "rank": 416,
+      "rank": 442,
       "host": "zara.com",
       "category": "commerce",
       "score": 33,
@@ -5948,7 +6315,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/zara.com.svg"
     },
     {
-      "rank": 417,
+      "rank": 443,
       "host": "adept.ai",
       "category": "ai",
       "score": 25,
@@ -5956,13 +6323,13 @@
       "checksTotal": 12,
       "hasLlmsTxt": false,
       "aiBotsBlocked": [],
-      "scannedAt": "2026-12-12T03:32:13.911Z",
+      "scannedAt": "2026-12-21T13:40:55.467Z",
       "certificateUrl": "https://zeusai.pro/cert/adept.ai",
       "auditUrl": "https://zeusai.pro/audit/adept.ai",
       "badgeSvgUrl": "https://zeusai.pro/badge/adept.ai.svg"
     },
     {
-      "rank": 418,
+      "rank": 444,
       "host": "adidas.com",
       "category": "commerce",
       "score": 25,
@@ -5976,7 +6343,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/adidas.com.svg"
     },
     {
-      "rank": 419,
+      "rank": 445,
       "host": "booking.com",
       "category": "commerce",
       "score": 25,
@@ -5990,7 +6357,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/booking.com.svg"
     },
     {
-      "rank": 420,
+      "rank": 446,
       "host": "braintreepayments.com",
       "category": "commerce",
       "score": 25,
@@ -6004,7 +6371,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/braintreepayments.com.svg"
     },
     {
-      "rank": 421,
+      "rank": 447,
       "host": "buymeacoffee.com",
       "category": "commerce",
       "score": 25,
@@ -6018,7 +6385,21 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/buymeacoffee.com.svg"
     },
     {
-      "rank": 422,
+      "rank": 448,
+      "host": "cloudflare.net",
+      "category": "enterprise",
+      "score": 25,
+      "passedCount": 3,
+      "checksTotal": 12,
+      "hasLlmsTxt": false,
+      "aiBotsBlocked": [],
+      "scannedAt": "2026-12-22T07:00:03.735Z",
+      "certificateUrl": "https://zeusai.pro/cert/cloudflare.net",
+      "auditUrl": "https://zeusai.pro/audit/cloudflare.net",
+      "badgeSvgUrl": "https://zeusai.pro/badge/cloudflare.net.svg"
+    },
+    {
+      "rank": 449,
       "host": "cnn.com",
       "category": "media",
       "score": 25,
@@ -6032,7 +6413,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/cnn.com.svg"
     },
     {
-      "rank": 423,
+      "rank": 450,
       "host": "convertkit.com",
       "category": "saas",
       "score": 25,
@@ -6046,7 +6427,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/convertkit.com.svg"
     },
     {
-      "rank": 424,
+      "rank": 451,
       "host": "etsy.com",
       "category": "commerce",
       "score": 25,
@@ -6060,7 +6441,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/etsy.com.svg"
     },
     {
-      "rank": 425,
+      "rank": 452,
       "host": "example.com",
       "category": "community",
       "score": 25,
@@ -6068,13 +6449,13 @@
       "checksTotal": 12,
       "hasLlmsTxt": false,
       "aiBotsBlocked": [],
-      "scannedAt": "2026-12-21T05:56:23.418Z",
+      "scannedAt": "2026-12-22T02:48:08.836Z",
       "certificateUrl": "https://zeusai.pro/cert/example.com",
       "auditUrl": "https://zeusai.pro/audit/example.com",
       "badgeSvgUrl": "https://zeusai.pro/badge/example.com.svg"
     },
     {
-      "rank": 426,
+      "rank": 453,
       "host": "farfetch.com",
       "category": "commerce",
       "score": 25,
@@ -6088,7 +6469,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/farfetch.com.svg"
     },
     {
-      "rank": 427,
+      "rank": 454,
       "host": "hashicorp.com",
       "category": "enterprise",
       "score": 25,
@@ -6102,7 +6483,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/hashicorp.com.svg"
     },
     {
-      "rank": 428,
+      "rank": 455,
       "host": "instacart.com",
       "category": "commerce",
       "score": 25,
@@ -6116,7 +6497,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/instacart.com.svg"
     },
     {
-      "rank": 429,
+      "rank": 456,
       "host": "klarna.com",
       "category": "commerce",
       "score": 25,
@@ -6130,7 +6511,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/klarna.com.svg"
     },
     {
-      "rank": 430,
+      "rank": 457,
       "host": "midjourney.com",
       "category": "ai",
       "score": 25,
@@ -6144,7 +6525,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/midjourney.com.svg"
     },
     {
-      "rank": 431,
+      "rank": 458,
       "host": "nytimes.com",
       "category": "media",
       "score": 25,
@@ -6163,7 +6544,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/nytimes.com.svg"
     },
     {
-      "rank": 432,
+      "rank": 459,
       "host": "patreon.com",
       "category": "commerce",
       "score": 25,
@@ -6179,7 +6560,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/patreon.com.svg"
     },
     {
-      "rank": 433,
+      "rank": 460,
       "host": "phind.com",
       "category": "ai",
       "score": 25,
@@ -6193,7 +6574,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/phind.com.svg"
     },
     {
-      "rank": 434,
+      "rank": 461,
       "host": "revolut.com",
       "category": "commerce",
       "score": 25,
@@ -6207,7 +6588,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/revolut.com.svg"
     },
     {
-      "rank": 435,
+      "rank": 462,
       "host": "sebdigital.com",
       "category": "community",
       "score": 25,
@@ -6221,7 +6602,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/sebdigital.com.svg"
     },
     {
-      "rank": 436,
+      "rank": 463,
       "host": "sentinelone.com",
       "category": "enterprise",
       "score": 25,
@@ -6235,7 +6616,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/sentinelone.com.svg"
     },
     {
-      "rank": 437,
+      "rank": 464,
       "host": "snowflake.com",
       "category": "enterprise",
       "score": 25,
@@ -6249,7 +6630,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/snowflake.com.svg"
     },
     {
-      "rank": 438,
+      "rank": 465,
       "host": "stackoverflow.com",
       "category": "media",
       "score": 25,
@@ -6263,7 +6644,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/stackoverflow.com.svg"
     },
     {
-      "rank": 439,
+      "rank": 466,
       "host": "twogether-digital.co.uk",
       "category": "community",
       "score": 25,
@@ -6277,7 +6658,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/twogether-digital.co.uk.svg"
     },
     {
-      "rank": 440,
+      "rank": 467,
       "host": "ubereats.com",
       "category": "commerce",
       "score": 25,
@@ -6291,7 +6672,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/ubereats.com.svg"
     },
     {
-      "rank": 441,
+      "rank": 468,
       "host": "vultr.com",
       "category": "devtools",
       "score": 25,
@@ -6305,7 +6686,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/vultr.com.svg"
     },
     {
-      "rank": 442,
+      "rank": 469,
       "host": "38.242.241.144",
       "category": "community",
       "score": 17,
@@ -6319,7 +6700,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/38.242.241.144.svg"
     },
     {
-      "rank": 443,
+      "rank": 470,
       "host": "chewy.com",
       "category": "commerce",
       "score": 17,
@@ -6327,13 +6708,13 @@
       "checksTotal": 12,
       "hasLlmsTxt": false,
       "aiBotsBlocked": [],
-      "scannedAt": "2026-12-17T04:25:21.741Z",
+      "scannedAt": "2026-12-21T12:24:31.360Z",
       "certificateUrl": "https://zeusai.pro/cert/chewy.com",
       "auditUrl": "https://zeusai.pro/audit/chewy.com",
       "badgeSvgUrl": "https://zeusai.pro/badge/chewy.com.svg"
     },
     {
-      "rank": 444,
+      "rank": 471,
       "host": "contentful.com",
       "category": "saas",
       "score": 17,
@@ -6341,13 +6722,13 @@
       "checksTotal": 12,
       "hasLlmsTxt": false,
       "aiBotsBlocked": [],
-      "scannedAt": "2026-12-14T14:09:48.378Z",
+      "scannedAt": "2026-12-21T13:37:00.946Z",
       "certificateUrl": "https://zeusai.pro/cert/contentful.com",
       "auditUrl": "https://zeusai.pro/audit/contentful.com",
       "badgeSvgUrl": "https://zeusai.pro/badge/contentful.com.svg"
     },
     {
-      "rank": 445,
+      "rank": 472,
       "host": "ebay.com",
       "category": "commerce",
       "score": 17,
@@ -6357,13 +6738,13 @@
       "aiBotsBlocked": [
         "gptbot"
       ],
-      "scannedAt": "2026-12-10T21:03:06.723Z",
+      "scannedAt": "2026-12-21T10:58:36.867Z",
       "certificateUrl": "https://zeusai.pro/cert/ebay.com",
       "auditUrl": "https://zeusai.pro/audit/ebay.com",
       "badgeSvgUrl": "https://zeusai.pro/badge/ebay.com.svg"
     },
     {
-      "rank": 446,
+      "rank": 473,
       "host": "gelato.com",
       "category": "commerce",
       "score": 17,
@@ -6374,30 +6755,13 @@
         "claudebot",
         "gptbot"
       ],
-      "scannedAt": "2026-12-17T12:25:26.691Z",
+      "scannedAt": "2026-12-21T12:22:31.865Z",
       "certificateUrl": "https://zeusai.pro/cert/gelato.com",
       "auditUrl": "https://zeusai.pro/audit/gelato.com",
       "badgeSvgUrl": "https://zeusai.pro/badge/gelato.com.svg"
     },
     {
-      "rank": 447,
-      "host": "ko-fi.com",
-      "category": "commerce",
-      "score": 17,
-      "passedCount": 2,
-      "checksTotal": 12,
-      "hasLlmsTxt": false,
-      "aiBotsBlocked": [
-        "claudebot",
-        "gptbot"
-      ],
-      "scannedAt": "2026-12-17T18:58:12.914Z",
-      "certificateUrl": "https://zeusai.pro/cert/ko-fi.com",
-      "auditUrl": "https://zeusai.pro/audit/ko-fi.com",
-      "badgeSvgUrl": "https://zeusai.pro/badge/ko-fi.com.svg"
-    },
-    {
-      "rank": 448,
+      "rank": 474,
       "host": "pandadoc.com",
       "category": "saas",
       "score": 17,
@@ -6411,7 +6775,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/pandadoc.com.svg"
     },
     {
-      "rank": 449,
+      "rank": 475,
       "host": "scaleway.com",
       "category": "devtools",
       "score": 17,
@@ -6425,7 +6789,7 @@
       "badgeSvgUrl": "https://zeusai.pro/badge/scaleway.com.svg"
     },
     {
-      "rank": 450,
+      "rank": 476,
       "host": "solana.com",
       "category": "crypto",
       "score": 17,
@@ -6433,13 +6797,13 @@
       "checksTotal": 12,
       "hasLlmsTxt": false,
       "aiBotsBlocked": [],
-      "scannedAt": "2026-12-16T12:34:22.012Z",
+      "scannedAt": "2026-12-21T11:02:10.955Z",
       "certificateUrl": "https://zeusai.pro/cert/solana.com",
       "auditUrl": "https://zeusai.pro/audit/solana.com",
       "badgeSvgUrl": "https://zeusai.pro/badge/solana.com.svg"
     },
     {
-      "rank": 451,
+      "rank": 477,
       "host": "tripadvisor.com",
       "category": "commerce",
       "score": 17,
