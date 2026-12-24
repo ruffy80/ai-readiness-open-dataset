@@ -6,69 +6,69 @@
     <atom:link href="https://ruffy80.github.io/ai-readiness-open-dataset/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Daily open-data benchmark of global websites for ChatGPT Search, Perplexity, Claude &amp; Google AI Overviews. Source: https://zeusai.pro/research/state-of-ai-search</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:10:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:29:39 GMT</lastBuildDate>
     <item>
-      <title>State of AI-Search Readiness 2026 Snapshot (519 Live Domains · Mean 74.4/100)</title>
+      <title>State of AI-Search Readiness 2026 Snapshot (568 Live Domains · Mean 73.2/100)</title>
       <link>https://zeusai.pro/research/state-of-ai-search</link>
       <guid isPermaLink="true">https://zeusai.pro/research/state-of-ai-search</guid>
-      <description>CC-BY-4.0 empirical dataset covering 519 live websites: 63% publish /llms.txt, 173 brands reach Platinum (90-100/100).</description>
-      <pubDate>Wed, 23 Dec 2026 07:10:26 GMT</pubDate>
+      <description>CC-BY-4.0 empirical dataset covering 568 live websites: 60% publish /llms.txt, 180 brands reach Platinum (90-100/100).</description>
+      <pubDate>Thu, 24 Dec 2026 06:29:39 GMT</pubDate>
     </item>
     <item>
-      <title>AI Labs &amp; Foundation Models AI-Readiness Benchmark (86 Sites · Avg 80.8/100)</title>
+      <title>AI Labs &amp; Foundation Models AI-Readiness Benchmark (86 Sites · Avg 81/100)</title>
       <link>https://zeusai.pro/index/category/ai</link>
       <guid isPermaLink="true">https://zeusai.pro/index/category/ai</guid>
       <description>73% publish /llms.txt across 86 audited AI Labs &amp; Foundation Models domains.</description>
-      <pubDate>Wed, 23 Dec 2026 07:10:26 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 06:29:39 GMT</pubDate>
     </item>
     <item>
-      <title>Developer Tools &amp; Cloud Infrastructure AI-Readiness Benchmark (102 Sites · Avg 78.7/100)</title>
+      <title>Developer Tools &amp; Cloud Infrastructure AI-Readiness Benchmark (102 Sites · Avg 79.3/100)</title>
       <link>https://zeusai.pro/index/category/devtools</link>
       <guid isPermaLink="true">https://zeusai.pro/index/category/devtools</guid>
       <description>72% publish /llms.txt across 102 audited Developer Tools &amp; Cloud Infrastructure domains.</description>
-      <pubDate>Wed, 23 Dec 2026 07:10:26 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 06:29:39 GMT</pubDate>
     </item>
     <item>
-      <title>B2B SaaS &amp; Productivity Platforms AI-Readiness Benchmark (95 Sites · Avg 78.7/100)</title>
+      <title>B2B SaaS &amp; Productivity Platforms AI-Readiness Benchmark (95 Sites · Avg 79/100)</title>
       <link>https://zeusai.pro/index/category/saas</link>
       <guid isPermaLink="true">https://zeusai.pro/index/category/saas</guid>
       <description>66% publish /llms.txt across 95 audited B2B SaaS &amp; Productivity Platforms domains.</description>
-      <pubDate>Wed, 23 Dec 2026 07:10:26 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 06:29:39 GMT</pubDate>
     </item>
     <item>
       <title>Enterprise Software &amp; Cloud AI-Readiness Benchmark (69 Sites · Avg 75.7/100)</title>
       <link>https://zeusai.pro/index/category/enterprise</link>
       <guid isPermaLink="true">https://zeusai.pro/index/category/enterprise</guid>
       <description>67% publish /llms.txt across 69 audited Enterprise Software &amp; Cloud domains.</description>
-      <pubDate>Wed, 23 Dec 2026 07:10:26 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 06:29:39 GMT</pubDate>
     </item>
     <item>
-      <title>Crypto, Web3 &amp; Hardware Wallets AI-Readiness Benchmark (47 Sites · Avg 73.9/100)</title>
+      <title>Crypto, Web3 &amp; Hardware Wallets AI-Readiness Benchmark (56 Sites · Avg 73.8/100)</title>
       <link>https://zeusai.pro/index/category/crypto</link>
       <guid isPermaLink="true">https://zeusai.pro/index/category/crypto</guid>
-      <description>64% publish /llms.txt across 47 audited Crypto, Web3 &amp; Hardware Wallets domains.</description>
-      <pubDate>Wed, 23 Dec 2026 07:10:26 GMT</pubDate>
+      <description>68% publish /llms.txt across 56 audited Crypto, Web3 &amp; Hardware Wallets domains.</description>
+      <pubDate>Thu, 24 Dec 2026 06:29:39 GMT</pubDate>
     </item>
     <item>
-      <title>Community, Open-Source &amp; Audited Sites AI-Readiness Benchmark (43 Sites · Avg 70.4/100)</title>
+      <title>Community, Open-Source &amp; Audited Sites AI-Readiness Benchmark (43 Sites · Avg 70.6/100)</title>
       <link>https://zeusai.pro/index/category/community</link>
       <guid isPermaLink="true">https://zeusai.pro/index/category/community</guid>
       <description>42% publish /llms.txt across 43 audited Community, Open-Source &amp; Audited Sites domains.</description>
-      <pubDate>Wed, 23 Dec 2026 07:10:26 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 06:29:39 GMT</pubDate>
     </item>
     <item>
-      <title>E-Commerce &amp; Payments Platforms AI-Readiness Benchmark (67 Sites · Avg 58.5/100)</title>
+      <title>E-Commerce &amp; Payments Platforms AI-Readiness Benchmark (67 Sites · Avg 58.8/100)</title>
       <link>https://zeusai.pro/index/category/commerce</link>
       <guid isPermaLink="true">https://zeusai.pro/index/category/commerce</guid>
       <description>46% publish /llms.txt across 67 audited E-Commerce &amp; Payments Platforms domains.</description>
-      <pubDate>Wed, 23 Dec 2026 07:10:26 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 06:29:39 GMT</pubDate>
     </item>
     <item>
-      <title>Media, News &amp; Publishers AI-Readiness Benchmark (10 Sites · Avg 51.7/100)</title>
+      <title>Media, News &amp; Publishers AI-Readiness Benchmark (50 Sites · Avg 53.7/100)</title>
       <link>https://zeusai.pro/index/category/media</link>
       <guid isPermaLink="true">https://zeusai.pro/index/category/media</guid>
-      <description>10% publish /llms.txt across 10 audited Media, News &amp; Publishers domains.</description>
-      <pubDate>Wed, 23 Dec 2026 07:10:26 GMT</pubDate>
+      <description>22% publish /llms.txt across 50 audited Media, News &amp; Publishers domains.</description>
+      <pubDate>Thu, 24 Dec 2026 06:29:39 GMT</pubDate>
     </item>
   </channel>
 </rss>
